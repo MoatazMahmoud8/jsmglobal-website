@@ -10,7 +10,6 @@
   <title>Contact Us | JSM Global</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -452,9 +451,7 @@
       <div class="contact-info-group">
         <h3>🔗 Follow Us</h3>
         <div class="contact-methods">
-          <a href="#" class="contact-method-badge">Twitter/X</a>
-          <a href="#" class="contact-method-badge">LinkedIn</a>
-          <a href="#" class="contact-method-badge">GitHub</a>
+          <a href="https://github.com/MoatazMahmoud8" class="contact-method-badge" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
 
@@ -470,50 +467,15 @@
 
     </div>
 
-    <!-- Contact Form -->
+    <!-- Contact CTA -->
     <div class="contact-form-col">
       <h2>Send us a Message</h2>
-      
-      <div class="form-message" id="formMessage"></div>
-
-      <form id="contactForm">
-        <div class="form-group">
-          <label for="name">Full Name *</label>
-          <input type="text" id="name" name="from_name" placeholder="Your name" required>
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email Address *</label>
-          <input type="email" id="email" name="from_email" placeholder="your@email.com" required>
-        </div>
-
-        <div class="form-group">
-          <label for="category">Category *</label>
-          <select id="category" name="category" required>
-            <option value="">Select a category...</option>
-            <option value="app-support">App Support</option>
-            <option value="partnership">Partnership & Business</option>
-            <option value="feedback">Feedback & Suggestions</option>
-            <option value="bug-report">Bug Report</option>
-            <option value="other">Other</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="subject">Subject *</label>
-          <input type="text" id="subject" name="subject" placeholder="Brief description of your message" required>
-        </div>
-
-        <div class="form-group">
-          <label for="message">Message *</label>
-          <textarea id="message" name="message" placeholder="Tell us more about your inquiry..." required></textarea>
-        </div>
-
-        <button type="submit" class="submit-btn">Send Message ✉️</button>
-      </form>
-
+      <p>The fastest way to reach us is by email. Tell us which app your message is about, and include as much detail as you can &mdash; for bug reports, your device model, OS version, and what you were doing when the problem occurred.</p>
+      <p style="margin: 28px 0;">
+        <a href="mailto:support@jsmglobal.xyz" class="submit-btn" style="display: inline-block; text-decoration: none; text-align: center;">&#9993;&#65038; Email support@jsmglobal.xyz</a>
+      </p>
       <p style="font-size: 13px; color: var(--muted); margin-top: 20px;">
-        * Required fields. We'll review your message and respond within 1-2 business days.
+        We typically respond within 1-2 business days (Monday - Friday, 9:00 AM - 5:00 PM AEST).
       </p>
     </div>
 
@@ -521,7 +483,7 @@
 </section>
 
 <!-- ── FAQ Section ── -->
-<section class="faq-section">
+<section class="faq-section" id="faq">
   <h2 class="section-title">Frequently Asked Questions</h2>
 
   <div class="faq-grid">
@@ -542,7 +504,7 @@
         <div class="faq-toggle">▼</div>
       </div>
       <div class="faq-answer">
-        <p>Please use the contact form and select "Bug Report" as your category. Include as much detail as possible: which app, what device/OS you're using, what you were doing when the bug occurred, and if possible, screenshots or screen recordings. This helps us resolve issues quickly.</p>
+        <p>Please email us at <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a> with "Bug Report" in the subject line. Include as much detail as possible: which app, what device/OS you're using, what you were doing when the bug occurred, and if possible, screenshots or screen recordings. This helps us resolve issues quickly.</p>
       </div>
     </div>
 
@@ -552,7 +514,7 @@
         <div class="faq-toggle">▼</div>
       </div>
       <div class="faq-answer">
-        <p>Absolutely! We'd love to hear your feature requests. Use the contact form and select "Feedback & Suggestions". Tell us what feature you'd like to see and why it would be useful. Your feedback helps us improve our apps for the entire community.</p>
+        <p>Absolutely! We'd love to hear your feature requests. Email us at <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a> with "Feedback & Suggestions" in the subject line. Tell us what feature you'd like to see and why it would be useful. Your feedback helps us improve our apps for the entire community.</p>
       </div>
     </div>
 
@@ -562,7 +524,7 @@
         <div class="faq-toggle">▼</div>
       </div>
       <div class="faq-answer">
-        <p>Yes! We're interested in partnerships that align with our mission of helping Australian learners. Whether it's educational organizations, testing authorities, or brands relevant to our audience, contact us with your proposal using the "Partnership & Business" category.</p>
+        <p>Yes! We're interested in partnerships that align with our mission of helping Australian learners. Whether it's educational organizations, testing authorities, or brands relevant to our audience, email us your proposal at <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a> with "Partnership & Business" in the subject line.</p>
       </div>
     </div>
 
@@ -572,7 +534,7 @@
         <div class="faq-toggle">▼</div>
       </div>
       <div class="faq-answer">
-        <p>Your privacy is important to us. Any data you submit through this contact form is handled securely and in accordance with our privacy policies. We only use your information to respond to your inquiry and won't share it with third parties without your consent. See our privacy policies for more details.</p>
+        <p>Your privacy is important to us. Any personal information you send us by email is handled in accordance with our privacy policies. We only use your information to respond to your inquiry and won't share it with third parties without your consent. See our <a href="/dkt-privacy.html">DKT</a>, <a href="/ace-privacy.html">ACE</a> and <a href="/migration-privacy.html">MigrateAU</a> privacy policies for more details.</p>
       </div>
     </div>
 
@@ -582,7 +544,7 @@
         <div class="faq-toggle">▼</div>
       </div>
       <div class="faq-answer">
-        <p>For urgent matters, use the contact form and clearly mark your subject line with "[URGENT]". If it's a critical app issue affecting many users, also try reaching out via social media or alternative email if available. This ensures your message gets priority attention.</p>
+        <p>For urgent matters, email us at <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a> and clearly mark your subject line with "[URGENT]". This ensures your message gets priority attention.</p>
       </div>
     </div>
 
@@ -595,8 +557,8 @@
     <div class="footer-col">
       <h4>About</h4>
       <a href="index.html">Home</a>
-      <a href="#">About JSM Global</a>
-      <a href="#">Our Mission</a>
+      <a href="index.html">About JSM Global</a>
+      <a href="index.html">Our Mission</a>
     </div>
     <div class="footer-col">
       <h4>Apps</h4>
@@ -608,24 +570,21 @@
       <h4>Legal</h4>
       <a href="/dkt-privacy.html">DKT Privacy Policy</a>
       <a href="/ace-privacy.html">ACE Privacy Policy</a>
-      <a href="/australia-migration-guide-privacy.html">MigrateAU Privacy Policy</a>
+      <a href="/migration-privacy.html">MigrateAU Privacy Policy</a>
     </div>
     <div class="footer-col">
       <h4>Support</h4>
       <a href="contact.html">Contact Us</a>
       <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a>
-      <a href="#">FAQ</a>
+      <a href="#faq">FAQ</a>
     </div>
   </div>
   <div class="footer-bottom">
-    © 2026 JSM Global. All rights reserved. | <a href="#">Privacy</a> | <a href="#">Terms</a>
+    © 2026 JSM Global. All rights reserved.
   </div>
 </footer>
 
 <script>
-  // Initialize EmailJS
-  emailjs.init('YOUR_PUBLIC_KEY'); // Replace with your EmailJS Public Key
-
   // FAQ Accordion functionality
   document.querySelectorAll('.faq-item').forEach(item => {
     item.addEventListener('click', () => {
@@ -633,53 +592,6 @@
     });
   });
 
-  // Form handling with EmailJS
-  document.getElementById('contactForm').addEventListener('submit', async (e) => {
-    e.preventDefault();
-    
-    const formMessage = document.getElementById('formMessage');
-    const submitBtn = document.querySelector('.submit-btn');
-    const originalBtnText = submitBtn.textContent;
-    
-    // Disable button during submission
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Sending...';
-
-    try {
-      // Send email using EmailJS
-      const response = await emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', '#contactForm');
-      
-      // Show success message
-      formMessage.textContent = '✓ Message sent successfully! We\'ll get back to you soon.';
-      formMessage.classList.remove('error');
-      formMessage.classList.add('success');
-
-      // Reset form
-      document.getElementById('contactForm').reset();
-
-      // Hide message after 5 seconds
-      setTimeout(() => {
-        formMessage.classList.remove('success');
-      }, 5000);
-
-    } catch (error) {
-      console.error('Error sending email:', error);
-      
-      // Show error message
-      formMessage.textContent = '✗ Failed to send message. Please try again or email us directly.';
-      formMessage.classList.remove('success');
-      formMessage.classList.add('error');
-
-      // Hide message after 5 seconds
-      setTimeout(() => {
-        formMessage.classList.remove('error');
-      }, 5000);
-    } finally {
-      // Re-enable button
-      submitBtn.disabled = false;
-      submitBtn.textContent = originalBtnText;
-    }
-  });
 </script>
 
 </body>
