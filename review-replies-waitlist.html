@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="فكرة قيد الدراسة من JSM Global: أداة تساعد أصحاب الأعمال في أستراليا على قراءة تقييمات Google والرد عليها بلغتهم. سجّل اهتمامك — لا يوجد منتج بعد." />
+  <meta property="og:title" content="الرد على تقييمات Google بلغتك — فكرة قيد الدراسة | JSM Global" />
+  <meta property="og:description" content="لو أنت صاحب عمل في أستراليا وتقييمات Google بالإنجليزية عاملة لك صداع، سجّل اهتمامك بفكرة أداة تساعدك تقرأ التقييمات وترد عليها بلغتك." />
+  <meta property="og:type" content="website" />
+  <title>الرد على تقييمات Google بلغتك — قائمة اهتمام | JSM Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy-950: #060D1A; --navy-900: #0A1930; --navy-800: #0E2242;
+      --teal: #00C4A7; --teal-dark: #009E86; --amber: #F59E0B;
+      --ink: #0C1B2E; --slate: #4A5A6E; --slate-2: #7186A0;
+      --paper: #F6F9FB; --white: #FFFFFF; --line: #DFE9F0;
+      --radius: 20px; --shadow: 0 18px 45px rgba(6, 22, 44, .10);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Noto Kufi Arabic', 'Inter', system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.9; overflow-x: hidden; }
+    a { color: inherit; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(6,13,26,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.08); }
+    .nav-inner { max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 16px; direction: ltr; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark { width: 40px; height: 40px; border-radius: 11px; flex: none; background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; font-weight: 900; font-size: 14px; letter-spacing: .4px; display: grid; place-items: center; font-family: 'Inter', sans-serif; }
+    .brand-name { color: #fff; font-weight: 800; font-size: 17px; line-height: 1.15; font-family: 'Inter', sans-serif; }
+    .brand-sub { color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: 1.6px; font-family: 'Inter', sans-serif; }
+
+    .hero { background: radial-gradient(ellipse 75% 55% at 50% -5%, rgba(0,196,167,.20) 0%, transparent 60%), linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%); color: #fff; text-align: center; padding: 84px 24px 72px; }
+    .hero-eyebrow { display: inline-block; font-size: 13px; font-weight: 700; color: var(--teal); border: 1px solid rgba(0,196,167,.45); padding: 7px 16px; border-radius: 100px; margin-bottom: 26px; background: rgba(0,196,167,.08); }
+    .hero h1 { font-size: clamp(30px, 5.4vw, 50px); font-weight: 800; line-height: 1.5; max-width: 760px; margin: 0 auto 20px; }
+    .hero h1 span { color: var(--teal); }
+    .hero-sub { font-size: clamp(16px, 2.2vw, 19px); color: #B9C8DA; max-width: 640px; margin: 0 auto; }
+
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 40px 36px; margin: -36px auto 0; position: relative; }
+    .card h2 { font-size: 24px; font-weight: 800; margin-bottom: 14px; }
+    .card p { color: var(--slate); margin-bottom: 14px; font-size: 16px; }
+    .how { display: grid; gap: 12px; margin: 22px 0 8px; }
+    .how li { list-style: none; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; font-size: 15.5px; color: var(--ink); }
+    .how li strong { color: var(--teal-dark); }
+    .honest { background: #FFF7E8; border: 1px solid #F3DFAE; border-radius: 14px; padding: 16px 18px; font-size: 15px; color: #6B5310; margin: 22px 0 6px; }
+
+    form { margin-top: 26px; display: grid; gap: 16px; }
+    label { font-weight: 700; font-size: 15px; display: block; margin-bottom: 6px; }
+    .opt { color: var(--slate-2); font-weight: 500; font-size: 13px; }
+    input[type="text"], input[type="email"], select { width: 100%; padding: 13px 16px; border: 1.5px solid var(--line); border-radius: 12px; font: inherit; font-size: 15.5px; background: #fff; color: var(--ink); }
+    input:focus, select:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px rgba(0,196,167,.18); }
+    .check { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; color: var(--slate); }
+    .check input { margin-top: 7px; width: 18px; height: 18px; accent-color: var(--teal-dark); flex: none; }
+    .check label { font-weight: 500; margin: 0; font-size: 14.5px; }
+    button { background: var(--teal); color: #04241D; border: none; font: inherit; font-weight: 800; font-size: 17px; padding: 15px 22px; border-radius: 12px; cursor: pointer; transition: background .2s; }
+    button:hover { background: #22D3B8; }
+    button:disabled { opacity: .55; cursor: wait; }
+    .privacy { font-size: 13.5px; color: var(--slate-2); border-top: 1px solid var(--line); padding-top: 18px; margin-top: 6px; }
+    .privacy strong { color: var(--slate); }
+    .msg { display: none; border-radius: 12px; padding: 15px 18px; font-size: 15.5px; font-weight: 600; }
+    .msg.ok { display: block; background: #E7F9F4; border: 1px solid #9FE3D2; color: #065F4D; }
+    .msg.err { display: block; background: #FDECEC; border: 1px solid #F5B8B8; color: #7A1F1F; }
+
+    footer { background: var(--navy-950); color: #A9BCD2; padding: 54px 0 0; margin-top: 84px; direction: ltr; font-family: 'Inter', sans-serif; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding: 22px 0; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; font-size: 13px; max-width: 1180px; margin: 0 auto; }
+    .footer-inner { max-width: 1180px; margin: 0 auto; padding: 0 24px 30px; display: flex; flex-wrap: wrap; gap: 14px 40px; align-items: center; justify-content: space-between; }
+    footer a { color: #A9BCD2; text-decoration: none; font-size: 14px; }
+    footer a:hover { color: var(--teal); }
+    @media (max-width: 560px) { .card { padding: 30px 22px; } }
+  </style>
+</head>
+<body>
+
+<nav lang="en">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">JSM</span>
+      <span>
+        <span class="brand-name">JSM Global</span><br />
+        <span class="brand-sub">APP STUDIO · AUSTRALIA</span>
+      </span>
+    </a>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="hero-eyebrow">💡 فكرة قيد الدراسة — لسه ما اتبنتش</span>
+  <h1>تقييمات Google بالإنجليزية عاملة لك صداع؟ <span>تخيّل ترد عليها بلغتك.</span></h1>
+  <p class="hero-sub">إحنا في JSM Global بندرس فكرة أداة لأصحاب الأعمال العرب في أستراليا — وقبل ما نبني أي حاجة، عايزين نسمع منك.</p>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2>الفكرة باختصار</h2>
+    <p>كتير من أصحاب المحلات والمطاعم والورش في أستراليا بيجيلهم تقييمات على Google بالإنجليزية — بعضها حلو وبعضها شكاوى — والرد عليها بياخد وقت ومجهود، أو بيعدي من غير رد خالص. الفكرة اللي بندرسها:</p>
+    <ul class="how">
+      <li><strong>١.</strong> التقييم الجديد يوصلك مترجمًا للعربية، عشان تفهم العميل قال إيه بالظبط.</li>
+      <li><strong>٢.</strong> تلاقي مسودة رد جاهزة مكتوبة بأسلوب مهذب — تعدّلها أو توافق عليها بنفسك، ومفيش حاجة بتتنشر من غير موافقتك.</li>
+      <li><strong>٣.</strong> الرد بيتنشر بالإنجليزية، لغة عملائك، وإنت مرتاح البال.</li>
+    </ul>
+    <div class="honest">
+      <strong>بصراحة كاملة:</strong> مفيش منتج جاهز دلوقتي، ومفيش موعد إطلاق ومفيش أسعار. دي مجرد دراسة اهتمام: لو لقينا أصحاب أعمال كفاية مهتمين، هنبنيها — ولو لأ، مش هتتبني. تسجيلك هنا مش اشتراك ومش هيكلفك أي حاجة.
+    </div>
+
+    <form id="waitlist-form" novalidate>
+      <div>
+        <label for="f-name">الاسم <span class="opt">(اختياري)</span></label>
+        <input type="text" id="f-name" name="name" autocomplete="name" />
+      </div>
+      <div>
+        <label for="f-email">البريد الإلكتروني <span class="opt">(مطلوب)</span></label>
+        <input type="email" id="f-email" name="email" required autocomplete="email" dir="ltr" style="text-align:left" placeholder="you@example.com" />
+      </div>
+      <div>
+        <label for="f-type">نوع العمل <span class="opt">(اختياري)</span></label>
+        <select id="f-type" name="business_type">
+          <option value="">— اختر —</option>
+          <option>مطعم / كافيه / أكل جاهز</option>
+          <option>محل بقالة / سوبرماركت</option>
+          <option>صالون / حلاقة</option>
+          <option>ورشة / ميكانيكا / حرفي</option>
+          <option>تنظيف / خدمات</option>
+          <option>عمل آخر</option>
+        </select>
+      </div>
+      <div class="check">
+        <input type="checkbox" id="f-owner" name="business_owner" value="yes" />
+        <label for="f-owner">أنا صاحب عمل في أستراليا وبتعامل مع تقييمات Google</label>
+      </div>
+      <div class="check">
+        <input type="checkbox" id="f-consent" required />
+        <label for="f-consent">أوافق على استخدام بريدي الإلكتروني للتواصل معي بخصوص هذه الفكرة فقط، كما هو موضح في ملحوظة الخصوصية أسفله. <span class="opt">(مطلوب)</span></label>
+      </div>
+      <div class="msg" id="form-msg" role="status"></div>
+      <button type="submit" id="submit-btn">سجّل اهتمامي</button>
+      <div class="privacy">
+        <p style="margin-bottom:10px"><strong>ملحوظة الخصوصية — بنجمع إيه وليه:</strong> إحنا JSM Global Pty Ltd بنجمع بريدك الإلكتروني وأي بيانات اختيارية بتكتبها فوق لغرضين بس: قياس مدى الاهتمام بهذه الفكرة، والتواصل معك لو قررنا بناءها.</p>
+        <p style="margin-bottom:10px"><strong>مش بنعمل إيه:</strong> مش بنبيع بياناتك ولا بنشاركها مع أي حد لأغراض تسويقية. التسجيلات بتعدي عبر خدمة FormSubmit، وهي معالج خارجي بيستلم اسمك وبريدك لغرض توصيل التسجيل إلينا على support@jsmglobal.xyz، وقد تتم معالجة البيانات على خوادم خارج أستراليا.</p>
+        <p><strong>حقوقك:</strong> تقدر في أي وقت تطلب حذف بياناتك نهائياً أو إيقاف أي تواصل بمراسلتنا على نفس البريد، وهننفذ طلبك. وتقدر كمان تطلب الاطلاع على البيانات اللي عندنا عنك أو تصحيحها بمراسلتنا على نفس البريد. ولو ما قررناش نبني الفكرة خلال ١٢ شهراً من تسجيلك، هنحذف قائمة الانتظار كلها نهائياً — ومش هنستخدم بريدك في أي حاجة تانية.</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer lang="en">
+  <div style="max-width:1180px;margin:0 auto;padding:0 24px 6px;text-align:right" lang="ar" dir="rtl">
+    <p style="font-family:'Noto Kufi Arabic',sans-serif;font-size:14px;color:#A9BCD2">JSM Global — استوديو تطبيقات أسترالي، صانع تطبيقات ACE للجنسية وMigrateAU وPharmaPass.</p>
+  </div>
+  <div class="footer-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">JSM</span>
+      <span>
+        <span class="brand-name">JSM Global</span><br />
+        <span class="brand-sub">APP STUDIO · AUSTRALIA</span>
+      </span>
+    </a>
+    <span>
+      <a href="/">Home</a> &nbsp;·&nbsp;
+      <a href="/digital-products.html">Digital Products</a> &nbsp;·&nbsp;
+      <a href="/contact.html">Contact</a> &nbsp;·&nbsp;
+      <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a>
+    </span>
+  </div>
+  <div class="wrap" style="max-width:1180px">
+    <div class="footer-bottom">
+      <span>&copy; 2026 JSM Global Pty Ltd · ABN 42 692 719 789</span>
+      <span>Independent apps — not affiliated with the Australian Government.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var form = document.getElementById('waitlist-form');
+    var msg = document.getElementById('form-msg');
+    var btn = document.getElementById('submit-btn');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      msg.className = 'msg'; msg.textContent = '';
+      var email = document.getElementById('f-email').value.trim();
+      var consent = document.getElementById('f-consent').checked;
+      if (!email || email.indexOf('@') < 1) {
+        msg.className = 'msg err'; msg.textContent = 'من فضلك اكتب بريداً إلكترونياً صحيحاً.';
+        return;
+      }
+      if (!consent) {
+        msg.className = 'msg err'; msg.textContent = 'من فضلك علّم على موافقة التواصل عشان نقدر نسجّل اهتمامك.';
+        return;
+      }
+      btn.disabled = true; btn.textContent = 'جارٍ التسجيل…';
+      fetch('https://formsubmit.co/ajax/support@jsmglobal.xyz', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          _subject: 'IDEA1 waitlist signup — review replies inbox',
+          _template: 'table',
+          name: document.getElementById('f-name').value.trim(),
+          email: email,
+          business_type: document.getElementById('f-type').value,
+          business_owner: document.getElementById('f-owner').checked ? 'yes' : 'no',
+          consent: 'yes',
+          consent_at: new Date().toISOString(),
+          source: 'review-replies-waitlist page'
+        })
+      }).then(function (r) { return r.json(); }).then(function (data) {
+        if (data && (data.success === 'true' || data.success === true)) {
+          form.reset();
+          msg.className = 'msg ok';
+          msg.textContent = '✅ اتسجّل اهتمامك، شكراً لك. لو قررنا نبني الأداة، هنبعت لك على بريدك.';
+        } else {
+          msg.className = 'msg err';
+          msg.textContent = 'حصلت مشكلة في التسجيل. حاول مرة تانية، أو راسلنا على support@jsmglobal.xyz';
+        }
+      }).catch(function () {
+        msg.className = 'msg err';
+        msg.textContent = 'حصلت مشكلة في التسجيل. حاول مرة تانية، أو راسلنا على support@jsmglobal.xyz';
+      }).finally(function () {
+        btn.disabled = false; btn.textContent = 'سجّل اهتمامي';
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>

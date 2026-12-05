@@ -28,4 +28,9 @@
     <loc>https://jsmglobal.xyz/get/</loc>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://jsmglobal.xyz/review-replies-waitlist.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

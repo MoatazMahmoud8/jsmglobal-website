@@ -130,7 +130,7 @@
   <div class="app-badge">🛂 MigrateAU — Privacy Policy</div>
 
   <h1>Privacy Policy<br><span>MigrateAU</span></h1>
-  <p class="meta">Effective date: 27 April 2026 &nbsp;·&nbsp; Last updated: 5 December 2026</p>
+  <p class="meta">Effective date: 27 April 2026 &nbsp;·&nbsp; Last updated: 27 April 2026</p>
 
   <div class="highlight-box">
     <p>MigrateAU is developed and operated by <strong>JSM GLOBAL PTY LTD</strong> (ABN: 42 692 719 789), registered in Australia. This policy explains how we collect, use, and protect your information when you use the MigrateAU mobile application.</p>
@@ -139,14 +139,12 @@
   <h2>1. Information We Collect</h2>
   <p>We collect the following types of information:</p>
   <ul>
-    <li><strong>Anonymous identifiers:</strong> The app does not require you to create an account, and we do not collect your name, email address or phone number. When you use the app, anonymous identifiers are created automatically — one by Firebase Authentication and one by RevenueCat — so that your watchlist, notifications and subscription status can work. These identifiers are not linked to your identity.</li>
-    <li><strong>On-device data:</strong> Your profile (including your ANZSCO occupation code, states of interest and journey stage) and your journey-tracker entries are stored only on your device, in the app's local storage. They are never sent to or stored on our servers.</li>
-    <li><strong>Points calculator inputs:</strong> Age, English level, work experience, and the other fields you enter are processed and stored only on your device, including when you save your profile. They are never sent to or stored on our servers. Only the number of calculations you perform is counted (see "Usage counters" below).</li>
-    <li><strong>FCM token:</strong> A Firebase Cloud Messaging device token, stored on our servers together with your anonymous Firebase identifier, to deliver push notifications about state nominations and occupation alerts. Your device also subscribes to notification topics (for example, a state or an occupation code) that match your alert settings.</li>
-    <li><strong>Watchlist:</strong> The occupations and states you choose to track are stored on our servers (Google Firestore) so we can match them against new alerts.</li>
-    <li><strong>Subscription information:</strong> If you subscribe to Premium, your subscription state (plan, trial status and renewal date) is managed by RevenueCat and recorded on our servers under your anonymous RevenueCat identifier. We never receive or store your payment card details.</li>
-    <li><strong>Usage counters:</strong> To operate the free-tier limits, our servers keep simple counts of how often features are used — for example, the number of points calculations, AI assistant messages, PDF exports and occupation searches each month. These are counts only; the content of your calculations and searches is not stored. The app does not use Firebase Analytics.</li>
-    <li><strong>Crash and performance reports:</strong> If the app crashes or performs poorly, an anonymous diagnostic report (including device model, operating system and app version) is sent to Sentry, our crash-reporting provider. These reports are configured not to include personal data.</li>
+    <li><strong>Account information:</strong> Email address and display name when you create an account via Firebase Authentication (email/password or Google Sign-In).</li>
+    <li><strong>Profile data:</strong> Your ANZSCO occupation code and subscription status, stored to personalise your experience.</li>
+    <li><strong>Points calculator inputs:</strong> Age, English level, work experience, and other fields you enter. These are processed on-device and not stored on our servers unless you save your profile.</li>
+    <li><strong>FCM token:</strong> A Firebase Cloud Messaging device token to deliver push notifications about state nominations and occupation alerts.</li>
+    <li><strong>Usage analytics:</strong> Aggregated, anonymised usage data (e.g. screen views, feature usage) via Firebase Analytics to help us improve the app.</li>
+    <li><strong>Crash reports:</strong> Anonymised crash and performance data via Firebase Crashlytics.</li>
   </ul>
 
   <h2>2. How We Use Your Information</h2>
@@ -154,15 +152,14 @@
     <li>To operate and personalise the app (points calculator, state tracker, AI assistant).</li>
     <li>To send push notifications for occupation and state nomination updates you subscribe to.</li>
     <li>To process your Premium subscription via RevenueCat (we do not store your payment card details — these are handled by Apple App Store or Google Play Billing).</li>
-    <li>To provide context-aware responses from the AI assistant (Aria) — your messages, and the conversation so far, are sent through our servers to Google's Gemini API and are subject to <a href="https://ai.google.dev/terms" target="_blank" rel="noopener">Google's AI Terms of Service</a>. To answer repeat questions instantly, we keep a server-side cache of questions in a simplified text form (lowercased, with punctuation removed) together with their answers. The cache does not record who asked a question.</li>
-    <li>To operate the app's free-tier limits, using the usage counters described in Section 1.</li>
+    <li>To provide context-aware responses from the AI assistant (Aria) — your messages are sent to Google's Gemini API and are subject to <a href="https://ai.google.dev/terms" target="_blank" rel="noopener">Google's AI Terms of Service</a>.</li>
+    <li>To improve app features through anonymised analytics.</li>
   </ul>
 
   <h2>3. Third-Party Services</h2>
   <p>MigrateAU uses the following third-party services, each governed by their own privacy policies:</p>
   <ul>
-    <li><strong>Google Firebase</strong> (anonymous authentication, Firestore database, Firebase Cloud Messaging) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></li>
-    <li><strong>Sentry</strong> (crash and performance diagnostics) — <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy Policy</a></li>
+    <li><strong>Google Firebase</strong> (Auth, Firestore, FCM, Analytics, Crashlytics) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></li>
     <li><strong>Google Gemini API</strong> (AI assistant) — <a href="https://ai.google.dev/terms" target="_blank" rel="noopener">Google AI Terms</a></li>
     <li><strong>RevenueCat</strong> (subscription management) — <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy</a></li>
     <li><strong>Apple App Store</strong> (iOS subscription and payment processing) — <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
@@ -170,8 +167,8 @@
   </ul>
 
   <h2>4. Data Storage and Security</h2>
-  <p>Data held on our servers is stored in Google Firebase (Firestore). Data is encrypted in transit (TLS). We apply Firestore Security Rules so that each app install can only access its own data.</p>
-  <p>We do not collect your location, contacts, photos or advertising ID. We do not sell, trade, or rent your personal information to third parties, we do not share information with third parties for advertising, and the app contains no advertising or tracking technology.</p>
+  <p>Your data is stored in Google Firebase servers. Firebase uses industry-standard encryption in transit (TLS) and at rest. We apply Firestore Security Rules to ensure each user can only access their own data.</p>
+  <p>We do not sell, trade, or rent your personal information to third parties.</p>
 
   <h2>5. Push Notifications</h2>
   <p>If you enable push notifications, we send alerts about:</p>
@@ -193,15 +190,16 @@
   <ul>
     <li>Access the personal information we hold about you.</li>
     <li>Request correction of inaccurate data.</li>
-    <li>Request deletion of the data held in connection with your app install.</li>
+    <li>Request deletion of your account and associated data.</li>
+    <li>Opt out of analytics collection (via device settings).</li>
   </ul>
   <p>To exercise these rights, contact us at <a href="mailto:JSMglobalAU@gmail.com">JSMglobalAU@gmail.com</a>.</p>
 
   <h2>9. Data Retention</h2>
-  <p>The app has no user accounts, so there is no account to delete. If you contact us using the details in Section 8 and ask us to delete the data held for your app install, we will delete the server records tied to your install's anonymous identifiers from Firestore within 30 days of your request. The Aria question cache described in Section 2 contains no information identifying who asked a question.</p>
+  <p>We retain your account data for as long as your account is active. If you delete your account, your personal data is removed from Firestore within 30 days. Anonymised analytics data may be retained for up to 26 months per Google's Analytics data retention policy.</p>
 
   <h2>10. Changes to This Policy</h2>
-  <p>We may update this privacy policy from time to time. We will notify you of significant changes via an in-app notice. The "Last updated" date at the top of this page will always reflect the most recent revision.</p>
+  <p>We may update this privacy policy from time to time. We will notify you of significant changes via an in-app notice or email. The "Last updated" date at the top of this page will always reflect the most recent revision.</p>
 
   <h2>11. Contact Us</h2>
   <p>If you have any questions or concerns about this privacy policy or our data practices, please contact:</p>
