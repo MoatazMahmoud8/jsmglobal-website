@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DentReady AU — ADC Written Examination preparation app in development, launching January 2027. Join the waitlist and try a free 20-question mini-mock." />
+  <meta property="og:title" content="DentReady AU — ADC Written Exam Preparation | Waitlist Open" />
+  <meta property="og:description" content="An independent ADC written-exam preparation app in development by JSM Global. Launching January 2027. Join the waitlist and try a free 20-question mini-mock." />
+  <meta property="og:url" content="https://jsmglobal.xyz/dentready.html" />
+  <meta property="og:type" content="website" />
+  <title>DentReady AU — ADC Written Exam Preparation | Waitlist Open</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy-950: #060D1A; --navy-900: #0A1930; --navy-800: #0E2242;
+      --teal: #00C4A7; --teal-dark: #009E86; --amber: #F59E0B;
+      --ink: #0C1B2E; --slate: #4A5A6E; --slate-2: #7186A0;
+      --paper: #F6F9FB; --white: #FFFFFF; --line: #DFE9F0;
+      --radius: 20px; --shadow: 0 18px 45px rgba(6, 22, 44, .10);
+      --good: #0B7A55; --bad: #B3261E;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; overflow-x: hidden; }
+    a { color: inherit; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(6,13,26,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.08); }
+    .nav-inner { max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark { width: 40px; height: 40px; border-radius: 11px; flex: none; background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; font-weight: 900; font-size: 14px; letter-spacing: .4px; display: grid; place-items: center; }
+    .brand-name { color: #fff; font-weight: 800; font-size: 17px; line-height: 1.15; }
+    .brand-sub { color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: 1.6px; }
+    .nav-links { margin-left: auto; display: flex; align-items: center; gap: 24px; }
+    .nav-links a { color: #C7D3E2; text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav-links a:hover { color: #fff; }
+    .nav-cta { background: var(--teal); color: #04241D !important; padding: 9px 18px; border-radius: 10px; font-weight: 700 !important; }
+    @media (max-width: 760px) { .nav-links a:not(.nav-cta) { display: none; } }
+    .hero { background: radial-gradient(ellipse 75% 55% at 50% -5%, rgba(0,196,167,.20) 0%, transparent 60%), radial-gradient(ellipse 55% 40% at 88% 110%, rgba(245,158,11,.10) 0%, transparent 55%), linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%); color: #fff; text-align: center; padding: 96px 24px 84px; }
+    .hero-eyebrow { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 2.2px; color: var(--teal); border: 1px solid rgba(0,196,167,.45); padding: 7px 16px; border-radius: 100px; margin-bottom: 26px; }
+    .hero h1 { font-size: clamp(38px, 6vw, 58px); font-weight: 900; line-height: 1.08; letter-spacing: -1px; margin-bottom: 18px; }
+    .hero h1 .accent { color: var(--teal); }
+    .hero p.lede { font-size: 18px; color: #C7D3E2; max-width: 640px; margin: 0 auto 14px; }
+    .hero p.status { font-size: 15px; color: #fff; font-weight: 600; margin-bottom: 34px; }
+    .btn { display: inline-block; background: var(--teal); color: #04241D; font-weight: 800; font-size: 16px; padding: 15px 32px; border-radius: 12px; text-decoration: none; border: none; cursor: pointer; }
+    .btn:hover { background: #22D3B8; }
+    .btn.secondary { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.4); margin-left: 10px; }
+    section { padding: 72px 0 0; }
+    h2 { font-size: 30px; font-weight: 800; letter-spacing: -.5px; margin-bottom: 12px; }
+    .section-lede { color: var(--slate); margin-bottom: 28px; max-width: 680px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 32px; margin-bottom: 22px; }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .fact { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .fact .k { font-size: 12px; font-weight: 800; letter-spacing: 1.4px; color: var(--teal-dark); text-transform: uppercase; margin-bottom: 6px; }
+    .fact .v { font-weight: 700; font-size: 17px; }
+    .fact .n { color: var(--slate); font-size: 14px; margin-top: 4px; }
+    .how { color: var(--slate); font-size: 15px; margin-top: 16px; }
+    .how strong { color: var(--ink); }
+    .q { border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-bottom: 18px; background: var(--white); }
+    .q .cluster { font-size: 11px; font-weight: 800; letter-spacing: 1.3px; color: var(--teal-dark); text-transform: uppercase; margin-bottom: 8px; }
+    .q .stem { font-weight: 600; margin-bottom: 14px; }
+    .opt { display: block; width: 100%; text-align: left; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin-bottom: 8px; font: inherit; font-size: 15px; cursor: pointer; }
+    .opt:hover { border-color: var(--teal); }
+    .opt.correct { background: #E6F6F0; border-color: var(--good); color: var(--good); font-weight: 700; }
+    .opt.wrong { background: #FDECEA; border-color: var(--bad); color: var(--bad); }
+    .opt:disabled { cursor: default; opacity: .92; }
+    .expl { display: none; margin-top: 12px; background: #F0FAF7; border-left: 4px solid var(--teal); border-radius: 8px; padding: 14px 16px; font-size: 14.5px; color: var(--slate); }
+    .expl strong { color: var(--ink); }
+    .expl .ref { display: block; margin-top: 6px; font-size: 13px; color: var(--slate-2); }
+    #score { display: none; text-align: center; font-size: 19px; font-weight: 800; background: var(--navy-900); color: #fff; border-radius: 16px; padding: 24px; margin-bottom: 18px; }
+    .ar { direction: rtl; text-align: right; font-family: 'Noto Kufi Arabic', 'Inter', sans-serif; line-height: 1.95; }
+    .ar h2 { letter-spacing: 0; }
+    .ar .fact .k { letter-spacing: 0; }
+    .disclaimer { background: #FFF7E8; border: 1px solid #F3D9A4; border-radius: 16px; padding: 22px 26px; color: #6B5312; font-size: 14.5px; margin-top: 56px; }
+    footer { background: var(--navy-950); color: #A9BCD2; padding: 48px 0 36px; margin-top: 72px; font-size: 14px; }
+    footer a { color: #C7D3E2; }
+    .foot-inner { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="https://jsmglobal.xyz/">
+        <span class="brand-mark">JSM</span>
+        <span><span class="brand-name">JSM Global</span><br /><span class="brand-sub">AUSTRALIAN APP STUDIO</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#waitlist">Waitlist</a>
+        <a href="#mock">Free mini-mock</a>
+        <a href="#facts">Exam facts</a>
+        <a class="nav-cta" href="#waitlist">Join the waitlist</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <span class="hero-eyebrow">WAITLIST OPEN</span>
+    <h1>DentReady <span class="accent">AU</span></h1>
+    <p class="lede">ADC Written Examination preparation for overseas-qualified dentists — scenario-based practice questions written to the ADC blueprint, with a full practice question bank in production for launch.</p>
+    <p class="status">The app is in development and launches in January 2027. It is not available yet — join the waitlist to be notified at launch.</p>
+    <a class="btn" href="#waitlist">Join the waitlist</a>
+    <a class="btn secondary" href="#mock">Try the free mini-mock</a>
+  </header>
+
+  <main class="wrap">
+
+    <section id="waitlist">
+      <h2>Join the waitlist</h2>
+      <p class="section-lede">DentReady AU is an exam-preparation app currently in development by JSM Global. Waitlist members will be emailed when the app launches in January 2027.</p>
+      <div class="card">
+        <p style="margin-bottom:18px;">There is no sign-up form on this page. Clicking the button below opens <strong>your own email app</strong> with a message already addressed to us — you just press send.</p>
+        <a class="btn" href="mailto:support@jsmglobal.xyz?subject=DentReady%20AU%20waitlist&amp;body=Please%20add%20me%20to%20the%20DentReady%20AU%20waitlist.%20I%20understand%20the%20app%20is%20in%20development%20and%20launches%20in%20January%202027.">Join the waitlist — email us</a>
+        <p class="how"><strong>Exactly what happens:</strong> your email app opens a new message to <strong>support@jsmglobal.xyz</strong> with the subject <strong>&ldquo;DentReady AU waitlist&rdquo;</strong>. When you send it, your email address is added to the waitlist and we will email that address once, at launch. No account is created and nothing is charged. If the button does not open your email app, simply send an email with that subject to support@jsmglobal.xyz yourself.</p>
+      </div>
+    </section>
+
+    <section id="mock">
+      <h2>Free 20-question ADC mini-mock</h2>
+      <p class="section-lede">Twenty original, scenario-based single-best-answer questions written for this page to the ADC written-examination blueprint — five from each of the four blueprint clusters. They are practice questions written by JSM Global; they are not ADC examination questions. Click an answer to see the correct answer and a brief explanation.</p>
+      <div id="score" role="status"></div>
+      <div id="quiz"></div>
+    </section>
+
+    <section id="facts">
+      <h2>March 2027 sitting — key facts (English)</h2>
+      <p class="section-lede">Key dates and format facts for the next ADC written examination sitting. Always confirm dates and fees on the Australian Dental Council website before you apply, as they can change.</p>
+      <div class="facts">
+        <div class="fact"><div class="k">Applications open</div><div class="v">8–15 December 2026</div><div class="n">Application window for the March 2027 sitting.</div></div>
+        <div class="fact"><div class="k">Exam dates</div><div class="v">Wednesday 17 – Thursday 18 March 2027</div><div class="n">Held over two consecutive days.</div></div>
+        <div class="fact"><div class="k">Format</div><div class="v">280 scenario-based MCQs</div><div class="n">Single-best-answer questions delivered by computer over the two days.</div></div>
+        <div class="fact"><div class="k">Fee</div><div class="v">A$2,122</div><div class="n">Written examination fee for the sitting.</div></div>
+        <div class="fact"><div class="k">Sittings</div><div class="v">Two per year</div><div class="n">March and September.</div></div>
+      </div>
+
+      <div class="ar" lang="ar" style="margin-top:52px;">
+        <h2>دورة مارس 2027 — الحقائق الأساسية (بالعربية)</h2>
+        <p class="section-lede" style="max-width:none;">التواريخ الأساسية ومعلومات صيغة الامتحان لدورة امتحان المجلس الأسترالي لطب الأسنان (ADC) الكتابي القادمة. يُرجى دائماً تأكيد التواريخ والرسوم من الموقع الرسمي للمجلس الأسترالي لطب الأسنان قبل تقديم الطلب، لأنها قد تتغيّر.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">فتح باب التقديم</div><div class="v">8 – 15 ديسمبر 2026</div><div class="n">فترة التقديم لدورة مارس 2027.</div></div>
+          <div class="fact"><div class="k">موعد الامتحان</div><div class="v">الأربعاء 17 – الخميس 18 مارس 2027</div><div class="n">يُعقد الامتحان على مدى يومين متتاليين.</div></div>
+          <div class="fact"><div class="k">صيغة الامتحان</div><div class="v">280 سؤال اختيار من متعدد قائم على سيناريوهات</div><div class="n">أسئلة ذات إجابة واحدة هي الأفضل، تُقدَّم عبر الحاسوب على مدى اليومين.</div></div>
+          <div class="fact"><div class="k">الرسوم</div><div class="v">2,122 دولاراً أسترالياً</div><div class="n">رسوم الامتحان الكتابي لهذه الدورة.</div></div>
+          <div class="fact"><div class="k">عدد الدورات</div><div class="v">دورتان في السنة</div><div class="n">في مارس وسبتمبر.</div></div>
+        </div>
+        <p style="margin-top:24px; color:var(--slate);">تطبيق DentReady AU هو مصدر مستقل للتحضير للامتحان، وهو قيد التطوير حالياً وسيُطلق في يناير 2027. يمكنك الانضمام إلى قائمة الانتظار بإرسال بريد إلكتروني بعنوان «DentReady AU waitlist» إلى support@jsmglobal.xyz، وسنرسل إليك رسالة واحدة عند الإطلاق. جرّب أيضاً الاختبار التجريبي المجاني المكوّن من 20 سؤالاً في أعلى هذه الصفحة.</p>
+      </div>
+    </section>
+
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong> DentReady AU is an independent exam-preparation resource. It is <strong>not affiliated with or endorsed by the Australian Dental Council</strong>. DentReady AU does not guarantee any examination outcome. Examination dates, fees and format details are provided as general information only — confirm them with the Australian Dental Council. The app described on this page is in development and has not launched.
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <p><strong style="color:#fff;">DentReady AU</strong> — a JSM Global app in development. Contact: <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a> · <a href="https://jsmglobal.xyz/">jsmglobal.xyz</a></p>
+      <p style="margin-top:10px;">Independent exam-preparation resource — not affiliated with or endorsed by the Australian Dental Council.</p>
+    </div>
+  </footer>
+
+  <script>
+    var QUESTIONS = [
+      { c: "Cluster 1 · Professionalism & Health Promotion", s: "A competent adult patient declines your recommended extraction of a restorable but heavily broken-down molar, saying she wants to 'keep the tooth at all costs'. She understands the risks you explained, including pain, infection and eventual tooth loss. What is the most appropriate action?", o: ["Refuse to treat her until she accepts the extraction", "Respect her decision, document the discussion and her informed refusal, and agree a monitoring and review plan", "Ask a family member to persuade her to accept treatment", "Proceed with the extraction because it is clinically indicated"], a: 1, e: "A competent adult may refuse treatment even when the clinician disagrees. The correct response is to respect autonomy, ensure the refusal is informed, document it, and agree a review plan.", r: "AHPRA / Dental Board of Australia, Code of Conduct — shared decision-making and informed consent." },
+      { c: "Cluster 1 · Professionalism & Health Promotion", s: "A 6-year-old with several new carious lesions drinks sweetened soft drink most days, often sipped over an hour. Which single piece of advice is most likely to reduce his caries risk?", o: ["Brush twice daily but keep the same drinking pattern", "Reduce the frequency of free-sugar intake and confine sweet drinks to mealtimes", "Switch to a sugar-free (diet) soft drink and sip it freely all day", "Use a fluoride mouthwash instead of changing the diet"], a: 1, e: "Caries risk is driven by the frequency of free-sugar exposure. Confining sugary drinks to mealtimes and reducing frequency lowers the number of acid attacks; fluoride and hygiene remain supportive measures.", r: "Therapeutic Guidelines: Oral and Dental — prevention of dental caries; dietary free sugars and frequency of intake." },
+      { c: "Cluster 1 · Professionalism & Health Promotion", s: "You notice a colleague at your practice appears impaired by alcohol while treating patients. What is the most appropriate first course of action?", o: ["Ignore it, as it is not your patient", "Discuss it only with other colleagues informally", "Take steps to protect patients from harm, including raising the concern through your practice's reporting pathway and, where required, notifying the regulator", "Post about it on social media to warn patients"], a: 2, e: "Patient safety comes first. Practitioners have professional and, in defined circumstances, mandatory obligations to act on concerns about an impaired colleague, using proper reporting channels — never informal or public ones.", r: "Dental Board of Australia, Code of Conduct; AHPRA mandatory notification guidelines." },
+      { c: "Cluster 1 · Professionalism & Health Promotion", s: "A patient asks for a copy of his dental records to take to a new dentist. What should you do?", o: ["Refuse, because records belong to the practice", "Provide access to the records in accordance with privacy law, after verifying his identity", "Provide them only if he pays off an unrelated account balance first", "Send the originals and keep no copy"], a: 1, e: "Patients have a legal right to access their health information, subject to limited exceptions. Verify identity, provide access as required by privacy law, and retain the practice's records as required.", r: "Privacy Act 1988 (Cth) and Australian Privacy Principles — access to health information; Dental Board record-keeping obligations." },
+      { c: "Cluster 1 · Professionalism & Health Promotion", s: "A 45-year-old smoker is booked for periodontal surgery. He has never tried to quit. Which approach best supports smoking cessation at this visit?", o: ["Tell him surgery will be cancelled unless he quits today", "Say nothing, as smoking is a personal choice outside dentistry", "Use a brief intervention — ask about smoking, advise quitting, and offer referral to a support service such as Quitline", "Prescribe antibiotics to offset the smoking risk"], a: 2, e: "Brief intervention (Ask, Advise, Help) with an offer of referral is the evidence-based role of the dental team, and quitting improves periodontal and surgical outcomes.", r: "Therapeutic Guidelines: Oral and Dental — smoking and oral health; Australian brief-intervention (Ask, Advise, Help) model." },
+      { c: "Cluster 2 · Clinical Information Gathering", s: "A 68-year-old man attends for extraction of a lower molar. Before proceeding, which element of the medical history is most important to clarify first?", o: ["His preferred appointment time of day", "His history of ischaemic heart disease, current symptoms, and cardiac medications", "Whether he has ever had orthodontic treatment", "His occupation"], a: 1, e: "Cardiovascular history and current medications directly affect risk assessment, treatment timing and emergency preparedness for oral surgery, and must be clarified before proceeding.", r: "Therapeutic Guidelines: Oral and Dental — management of patients with cardiovascular disease." },
+      { c: "Cluster 2 · Clinical Information Gathering", s: "A patient presents with a facial swelling of 24 hours' duration and limited mouth opening. Which finding most urgently changes your management?", o: ["The swelling is on the left side", "Difficulty swallowing and a raised floor of mouth", "He has not eaten breakfast", "A similar swelling occurred two years ago"], a: 1, e: "Dysphagia with a raised floor of mouth signals a spreading deep-space infection with airway risk, requiring urgent escalation and hospital referral rather than routine dental management.", r: "Therapeutic Guidelines: Oral and Dental — management of odontogenic infections and spreading infection red flags." },
+      { c: "Cluster 2 · Clinical Information Gathering", s: "A patient tells you she takes warfarin and needs a dental extraction. Which information is most important to obtain before planning the procedure?", o: ["Her blood group", "A recent INR result and the reason warfarin was prescribed, liaising with her medical practitioner as needed", "Whether she bruises easily after gardening", "Her cholesterol level from five years ago"], a: 1, e: "A recent INR and the indication for anticoagulation determine peri-operative planning. Anticoagulants are generally not stopped for minor oral surgery without medical advice; local haemostatic measures are planned instead.", r: "Therapeutic Guidelines: Oral and Dental — peri-operative management of patients on anticoagulant therapy." },
+      { c: "Cluster 2 · Clinical Information Gathering", s: "A 60-year-old smoker reports an ulcer on the lateral border of the tongue that has been present for three weeks and is not healing. Which part of the examination is most important to complete at this visit?", o: ["Shade assessment of the anterior teeth", "Palpation of the cervical lymph nodes together with careful examination and documentation of the lesion", "A full orthodontic assessment", "Salivary flow testing only"], a: 1, e: "A non-healing ulcer beyond two to three weeks is a red flag for malignancy. Node palpation, careful lesion documentation and prompt referral for biopsy are essential.", r: "Therapeutic Guidelines: Oral and Dental — oral mucosal lesions and suspected oral cancer referral pathways." },
+      { c: "Cluster 2 · Clinical Information Gathering", s: "A 9-year-old at high caries risk attends for review. No radiographs have been taken for two years. Which radiographic approach is most appropriate?", o: ["A full-mouth series of periapical radiographs", "No radiographs, because radiation must always be avoided in children", "Bitewing radiographs, justified by his caries risk and the need to detect proximal caries", "A panoramic radiograph at every visit regardless of findings"], a: 2, e: "Radiographs are prescribed when clinically justified. For a high-caries-risk child, bitewings are the appropriate investigation for proximal caries that cannot be detected visually, consistent with ALARA principles.", r: "Therapeutic Guidelines: Oral and Dental — dental radiography and caries diagnosis; selection criteria based on individual risk." },
+      { c: "Cluster 3 · Diagnosis & Management Planning", s: "A 35-year-old woman describes spontaneous pain from a lower molar that wakes her at night and lingers for several minutes after cold drinks. The tooth has a deep restoration and responds with lingering pain to cold testing. What is the most likely diagnosis?", o: ["Reversible pulpitis", "Symptomatic irreversible pulpitis", "Dentine hypersensitivity", "Chronic apical periodontitis"], a: 1, e: "Spontaneous, nocturnal pain that lingers after a thermal stimulus is characteristic of symptomatic irreversible pulpitis, which requires endodontic treatment or extraction.", r: "Therapeutic Guidelines: Oral and Dental — diagnosis of pulpal disease." },
+      { c: "Cluster 3 · Diagnosis & Management Planning", s: "A periapical radiograph shows a well-defined radiolucency at the apex of an upper lateral incisor. The tooth does not respond to pulp testing and is asymptomatic. What is the most likely diagnosis?", o: ["Acute apical abscess", "Chronic apical periodontitis", "Vertical root fracture", "Normal anatomical variation only"], a: 1, e: "An asymptomatic, non-vital tooth with a periapical radiolucency is most consistent with chronic apical periodontitis (a periapical granuloma/cyst cannot be distinguished radiographically alone).", r: "Therapeutic Guidelines: Oral and Dental — periapical disease and endodontic diagnosis." },
+      { c: "Cluster 3 · Diagnosis & Management Planning", s: "Three days after extraction of a lower molar, a patient returns with severe throbbing pain radiating to the ear, an unpleasant taste, and an empty socket with exposed bone. What is the most likely diagnosis?", o: ["Acute osteomyelitis", "Alveolar osteitis (dry socket)", "Retained root fragment with acute abscess", "Trigeminal neuralgia"], a: 1, e: "Onset two to three days after extraction, severe pain, halitosis/bad taste and a socket that has lost its clot with exposed bone are the classic features of alveolar osteitis.", r: "Therapeutic Guidelines: Oral and Dental — post-extraction complications: alveolar osteitis." },
+      { c: "Cluster 3 · Diagnosis & Management Planning", s: "A 22-year-old student presents with painful, bleeding gums, 'punched-out' interdental papillae covered by a greyish slough, and strong halitosis. She is under examination stress and smokes. What is the most likely diagnosis?", o: ["Chronic periodontitis", "Necrotising gingivitis", "Herpetic gingivostomatitis", "Desquamative gingivitis"], a: 1, e: "Painful necrosis of the interdental papillae with pseudomembrane and fetor, in a stressed smoker, is characteristic of necrotising gingivitis.", r: "Therapeutic Guidelines: Oral and Dental — necrotising periodontal diseases." },
+      { c: "Cluster 3 · Diagnosis & Management Planning", s: "A patient reports a sharp pain from a lower premolar when biting on hard food, worst on release of biting pressure. The tooth has a large amalgam restoration, looks intact, and pain is reproduced when biting on a cotton roll over one cusp. What is the most likely diagnosis?", o: ["Cracked tooth", "Reversible pulpitis", "Occlusal trauma from a high contact only", "Periapical periodontitis"], a: 0, e: "Pain on release of biting, localised to one cusp on bite testing, in a heavily restored tooth is the classic presentation of a cracked tooth.", r: "Therapeutic Guidelines: Oral and Dental — cracked tooth diagnosis and management." },
+      { c: "Cluster 4 · Clinical Treatment & Evaluation", s: "A 10-year-old knocks out a permanent upper central incisor on the playground. The tooth is found intact. What is the best immediate management?", o: ["Wrap the tooth in tissue and review next week", "Hold the tooth by the crown, rinse briefly if dirty, replant it as soon as possible and seek immediate dental care", "Scrub the root clean before replanting", "Discard the tooth, as replantation is not recommended in children"], a: 1, e: "Prognosis for an avulsed permanent tooth depends on extra-oral time and root-surface handling: hold by the crown, do not scrub the root, replant immediately where possible (or store in milk/saline) and seek urgent dental care.", r: "Therapeutic Guidelines: Oral and Dental — management of dental trauma: avulsion; International Association of Dental Traumatology guidelines." },
+      { c: "Cluster 4 · Clinical Treatment & Evaluation", s: "A patient on warfarin has persistent oozing six hours after a dental extraction. His INR was in the therapeutic range. What is the most appropriate first management?", o: ["Advise him to stop warfarin for one week", "Apply local measures — firm pressure with gauze, and if needed suturing and local haemostatic agents — and review", "Send him home and review in one month", "Prescribe oral antibiotics"], a: 1, e: "Post-extraction bleeding in an anticoagulated patient is managed first with local haemostatic measures. Warfarin should not be stopped without medical advice because of thromboembolic risk.", r: "Therapeutic Guidelines: Oral and Dental — management of bleeding after dental procedures in patients on anticoagulants." },
+      { c: "Cluster 4 · Clinical Treatment & Evaluation", s: "During administration of an inferior alveolar nerve block, a patient suddenly reports a metallic taste and becomes agitated and tremulous, and you suspect intravascular injection of local anaesthetic. What is the most appropriate immediate action?", o: ["Continue the injection to finish the block", "Stop the injection, reassure and monitor the patient, and be prepared to manage local anaesthetic systemic toxicity and call for emergency assistance if symptoms progress", "Give another cartridge to complete anaesthesia", "Ask the patient to drive home and rest"], a: 1, e: "Stop injecting, monitor, and escalate appropriately. Early recognition and supportive management of local anaesthetic systemic toxicity, with emergency assistance when needed, is the safe response.", r: "Therapeutic Guidelines: Oral and Dental — local anaesthesia complications and medical emergencies in dental practice." },
+      { c: "Cluster 4 · Clinical Treatment & Evaluation", s: "A root-filled upper molar treated two years ago now has a persistent periapical radiolucency. The tooth is restorable, the existing root filling is short of the apex, and there is no root fracture. What is generally the preferred first treatment option?", o: ["Extract the tooth in all cases", "Non-surgical endodontic retreatment", "Leave it indefinitely without review", "Prescribe repeated courses of antibiotics"], a: 1, e: "Where a tooth is restorable and the previous root filling is deficient, orthograde retreatment addresses the likely cause (persistent intraradicular infection) and is generally preferred before surgery or extraction. Antibiotics do not resolve this.", r: "Therapeutic Guidelines: Oral and Dental — management of post-treatment endodontic disease." },
+      { c: "Cluster 4 · Clinical Treatment & Evaluation", s: "A patient with periodontitis has completed non-surgical periodontal therapy (oral hygiene instruction and subgingival instrumentation). When and how should the response to treatment be evaluated?", o: ["Immediately at the same visit, by probing depths alone", "At a re-evaluation visit after healing (commonly around 4–8 weeks), reassessing probing depths, bleeding on probing and plaque control before planning further care", "Never — proceed directly to surgery for all sites", "By radiographs alone at 12 months"], a: 1, e: "Periodontal tissues need time to heal before re-assessment. Re-evaluation of probing depths, bleeding on probing and plaque control after an appropriate interval guides whether maintenance, further instrumentation or referral/surgery is indicated.", r: "Therapeutic Guidelines: Oral and Dental — periodontitis management and re-evaluation." }
+    ];
+    var answered = 0, correctCount = 0;
+    var quiz = document.getElementById('quiz');
+    QUESTIONS.forEach(function (q, qi) {
+      var box = document.createElement('div'); box.className = 'q';
+      var html = '<div class="cluster">Question ' + (qi + 1) + ' of 20 · ' + q.c + '</div><p class="stem">' + q.s + '</p>';
+      q.o.forEach(function (opt, oi) { html += '<button type="button" class="opt" data-q="' + qi + '" data-o="' + oi + '">' + 'ABCD'[oi] + '. ' + opt + '</button>'; });
+      html += '<div class="expl"><strong>Correct answer: ' + 'ABCD'[q.a] + '.</strong> ' + q.e + '<span class="ref">Reference: ' + q.r + '</span></div>';
+      box.innerHTML = html; quiz.appendChild(box);
+    });
+    quiz.addEventListener('click', function (ev) {
+      var btn = ev.target.closest('.opt'); if (!btn || btn.disabled) return;
+      var qi = +btn.getAttribute('data-q'), oi = +btn.getAttribute('data-o'), q = QUESTIONS[qi];
+      var box = btn.closest('.q');
+      box.querySelectorAll('.opt').forEach(function (b) { b.disabled = true; });
+      box.querySelectorAll('.opt')[q.a].classList.add('correct');
+      if (oi === q.a) { correctCount++; } else { btn.classList.add('wrong'); }
+      box.querySelector('.expl').style.display = 'block';
+      answered++;
+      if (answered === QUESTIONS.length) {
+        var sc = document.getElementById('score');
+        sc.style.display = 'block';
+        sc.textContent = 'Mini-mock complete — you scored ' + correctCount + ' / ' + QUESTIONS.length + '. This is a practice exercise only and does not predict any examination result.';
+        sc.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    });
+  </script>
+</body>
+</html>
