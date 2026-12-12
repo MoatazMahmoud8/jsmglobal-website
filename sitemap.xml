@@ -33,6 +33,26 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://jsmglobal.xyz/ace/</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jsmglobal.xyz/amg/</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jsmglobal.xyz/forklift/</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jsmglobal.xyz/dentready/</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jsmglobal.xyz/bandello/</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://jsmglobal.xyz/review-replies-waitlist.html</loc>
     <priority>0.6</priority>
   </url>
