@@ -1400,6 +1400,30 @@
       .nav-cta { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
     }
   </style>
+
+  <!-- Services section 2026-12-16 -->
+  <style>
+    .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    @media (max-width: 900px) { .services-grid { grid-template-columns: minmax(0, 1fr); } }
+    .service-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 32px 28px; display: flex; flex-direction: column; min-width: 0;
+    }
+    .service-card .s-icon {
+      width: 50px; height: 50px; border-radius: 14px; margin-bottom: 18px;
+      background: rgba(0,196,167,.12); color: var(--teal-dark);
+      display: grid; place-items: center;
+    }
+    .service-card .s-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .service-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 10px; letter-spacing: -.3px; }
+    .service-card p { color: var(--slate); font-size: 15px; line-height: 1.7; }
+    .service-card .s-includes { list-style: none; margin: 14px 0 4px; display: flex; flex-direction: column; gap: 7px; }
+    .service-card .s-includes li { color: var(--slate); font-size: 14.5px; padding-left: 22px; position: relative; }
+    .service-card .s-includes li::before { content: "\2713"; position: absolute; left: 0; color: var(--teal-dark); font-weight: 800; }
+    .service-price { margin-top: 18px; font-weight: 800; color: var(--navy-900); font-size: 15.5px; }
+    .service-cta { margin-top: 10px; color: var(--teal-dark); font-weight: 700; text-decoration: none; font-size: 15px; }
+    .service-cta:hover { text-decoration: underline; }
+  </style>
 </head>
 <body>
 
@@ -1416,6 +1440,7 @@
     <div class="nav-links">
       <a href="#apps">Our Apps</a>
       <a href="digital-products.html">Digital Products</a>
+      <a href="#services">Services</a>
       <a href="cyber-security.html">Cyber Security</a>
       <a href="#standards">Our Standards</a>
       <a href="#about">About</a>
@@ -1590,6 +1615,52 @@
   </div>
 </section>
 
+
+<!-- ── Services ── -->
+<section id="services" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-eyebrow">Our Services</div>
+      <h2>Services for Australian businesses</h2>
+      <p>Alongside our apps, JSM Global provides hands-on services for businesses — security testing, cloud solutions, and a plain-English check of how AI platforms talk about your business.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/></svg></div>
+        <h3>Cyber Security Testing</h3>
+        <p>Authorised testing of your website, app, network or cloud environment — find out where your systems can be broken into, in a written report with findings ranked by risk.</p>
+        <ul class="s-includes">
+          <li>Penetration Testing</li>
+          <li>Vulnerability Scanning &amp; Verification</li>
+          <li>Cloud Penetration Testing</li>
+          <li>Retest / Fix Verification</li>
+        </ul>
+        <div class="service-price">Priced by quotation</div>
+        <a class="service-cta" href="cyber-security.html">Explore cyber security services &rarr;</a>
+      </article>
+
+      <article class="service-card">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 0 0 .4-8.98 6 6 0 0 0-11.7 1.62A4 4 0 0 0 7 19z"/></svg></div>
+        <h3>AWS Cloud Solutions</h3>
+        <p>Design, build and migration of AWS cloud solutions — accounts, networking, storage and applications structured properly from the start, delivered by an AWS Certified Solutions Architect &ndash; Associate.</p>
+        <div class="service-price">Priced by quotation</div>
+        <a class="service-cta" href="contact.html">Request a quote &rarr;</a>
+      </article>
+
+      <article class="service-card">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h3>AI Visibility Audit</h3>
+        <p>We ask ChatGPT, Google AI, Gemini and Perplexity 20 real buying questions for your industry and area, and show you whether your business — or your competitors — comes up. Written report and basic fixes included.</p>
+        <div class="service-price">A$590 one-off — no subscription</div>
+        <a class="service-cta" href="ai-visibility-audit.html">See how the audit works &rarr;</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
 <!-- ── Standards ── -->
 <section class="standards" id="standards">
   <div class="wrap">
@@ -1682,6 +1753,8 @@
       <div class="footer-col">
         <h4>Company</h4>
         <a href="#about">About JSM Global</a>
+        <a href="#services">Our Services</a>
+        <a href="ai-visibility-audit.html">AI Visibility Audit</a>
         <a href="cyber-security.html">Cyber Security Services</a>
         <a href="contact.html">Contact Us</a>
         <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a>
