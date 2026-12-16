@@ -98,9 +98,9 @@
   <p id="status" class="note" hidden></p>
 
   <div class="stores">
-    <a id="ios" class="btn" href="#" rel="noopener">
+    <a id="ios" class="btn disabled" href="#" rel="noopener" aria-disabled="true">
       <svg viewBox="0 0 24 24"><path d="M16.37 12.6c.02 2.86 2.5 3.8 2.53 3.82-.02.07-.4 1.36-1.3 2.7-.79 1.15-1.6 2.3-2.9 2.32-1.26.02-1.67-.75-3.12-.75s-1.9.73-3.1.77c-1.24.05-2.19-1.25-2.98-2.4-1.63-2.36-2.88-6.66-1.2-9.57a4.64 4.64 0 0 1 3.92-2.38c1.22-.02 2.37.82 3.12.82.74 0 2.14-1.02 3.6-.87.62.03 2.35.25 3.46 1.88-.09.06-2.07 1.21-2.03 3.66M13.98 4.9c.66-.8 1.1-1.9.98-3-.95.04-2.1.63-2.78 1.43-.61.7-1.15 1.84-1 2.92 1.06.08 2.14-.54 2.8-1.35"/></svg>
-      Download on the App Store
+      App Store — iOS in review
     </a>
     <a id="android" class="btn" href="#" rel="noopener">
       <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
@@ -131,8 +131,12 @@
   var campaign = q.get('utm_campaign') || 'smartlink';
   var content  = q.get('utm_content')  || '';
 
+  // iOS is in App Review (verified 16 Dec 2026: the App Store listing
+  // returns 404). Do not send iPhone visitors to a dead listing — the iOS
+  // button stays disabled until the listing is live again.
+  var IOS_LIVE = false;
   var iosUrl = IOS_BASE;
-  if (APPLE_PT !== 'APPLE_PROVIDER_TOKEN') {
+  if (IOS_LIVE && APPLE_PT !== 'APPLE_PROVIDER_TOKEN') {
     iosUrl += (iosUrl.indexOf('?') === -1 ? '?' : '&') + 'pt=' + encodeURIComponent(APPLE_PT) + '&ct=' + encodeURIComponent(source + (content ? '-' + content : '')) + '&mt=8';
   }
   var playRef = 'utm_source=' + source + '&utm_medium=' + medium + '&utm_campaign=' + campaign + (content ? '&utm_content=' + content : '');
@@ -140,7 +144,7 @@
 
   var ios = document.getElementById('ios');
   var and = document.getElementById('android');
-  ios.href = iosUrl;
+  if (IOS_LIVE) { ios.href = iosUrl; } else { ios.removeAttribute('href'); }
   and.href = playUrl;
 
   // ---- Device detection --------------------------------------------
@@ -148,7 +152,7 @@
   var isAndroid = /Android/i.test(ua);
   var isIOS = !isAndroid && (/iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
   var platform = isIOS ? 'ios' : isAndroid ? 'android' : 'desktop';
-  if (isIOS) ios.classList.add('primary');
+  if (isIOS && IOS_LIVE) ios.classList.add('primary');
   if (isAndroid) and.classList.add('primary');
 
   // ---- Tracking ----------------------------------------------------
@@ -163,7 +167,11 @@
 
   // ---- Phones: beacon the click, then go straight to the store -----
   var status = document.getElementById('status');
-  if (isIOS || isAndroid) {
+  if (isIOS && !IOS_LIVE) {
+    status.textContent = 'Forklift is live on Google Play — the iOS version is in review.';
+    status.hidden = false;
+  }
+  if (isAndroid || (isIOS && IOS_LIVE)) {
     document.body.classList.add('redirecting');
     var target = isIOS ? iosUrl : playUrl;
     status.textContent = 'Opening ' + (isIOS ? 'the App Store' : 'Google Play') + '\u2026';

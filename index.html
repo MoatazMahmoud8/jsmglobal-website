@@ -133,9 +133,17 @@
     .section-head p { color: var(--slate); margin-top: 14px; font-size: 16.5px; }
 
     /* ── Product cards ── */
-    .products { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-    @media (max-width: 900px) { .products { grid-template-columns: 1fr; } }
+    .products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+    @media (max-width: 900px) { .products { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 560px) {
+      .card { padding: 26px 20px; }
+      .wrap { padding: 0 16px; }
+      .nav-inner { padding: 10px 14px; }
+      section { padding: 56px 0; }
+      .hero { padding: 64px 16px 56px; }
+    }
     .card {
+      min-width: 0;
       background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
       padding: 40px; box-shadow: 0 4px 18px rgba(6,22,44,.04);
       display: flex; flex-direction: column;
@@ -143,7 +151,9 @@
     }
     .card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
     .card.featured { grid-column: 1 / -1; background: linear-gradient(135deg, var(--navy-900), var(--navy-800)); color: #fff; border: none; }
-    .card-top { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 18px; }
+    .card-top { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 18px; flex-wrap: wrap; }
+    .card-top > div { min-width: 0; }
+    .card h3 { overflow-wrap: break-word; }
     .app-icon {
       width: 62px; height: 62px; border-radius: 16px; flex: none;
       display: grid; place-items: center; color: #fff;
@@ -194,7 +204,7 @@
 
     /* ── Standards ── */
     .standards { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
     @media (max-width: 900px) { .pillars { grid-template-columns: 1fr; } }
     .pillar { padding: 8px 4px; }
     .pillar .p-icon {
@@ -1376,6 +1386,20 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Mobile fix 2026-12-16: no element may force horizontal scrolling; header fits 360px -->
+  <style>
+    html, body { overflow-x: hidden; }
+    img, svg, video, iframe, table { max-width: 100%; }
+    @media (max-width: 480px) {
+      .nav-inner { padding: 10px 14px; gap: 10px; }
+      .brand { gap: 8px; min-width: 0; }
+      .brand-name { font-size: 15px; white-space: nowrap; }
+      .brand-sub { font-size: 9px; letter-spacing: 1px; }
+      .nav-links { gap: 10px; }
+      .nav-cta { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+    }
+  </style>
 </head>
 <body>
 
@@ -1480,6 +1504,14 @@
           <li>Free to start — 50 questions included</li>
         </ul>
         <div class="card-actions">
+          <a class="store-btn" href="https://apps.apple.com/au/app/pharmapass-au-opra-exam-prep/id6843360559" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16.37 12.6c.02 2.86 2.5 3.8 2.53 3.82-.02.07-.4 1.36-1.3 2.7-.79 1.15-1.6 2.3-2.9 2.32-1.26.02-1.67-.75-3.12-.75s-1.9.73-3.1.77c-1.24.05-2.19-1.25-2.98-2.4-1.63-2.36-2.88-6.66-1.2-9.57a4.64 4.64 0 0 1 3.92-2.38c1.22-.02 2.37.82 3.12.82.74 0 2.14-1.02 3.6-.87.62.03 2.35.25 3.46 1.88-.09.06-2.07 1.21-2.03 3.66M13.98 4.9c.66-.8 1.1-1.9.98-3-.95.04-2.1.63-2.78 1.43-.61.7-1.15 1.84-1 2.92 1.06.08 2.14-.54 2.8-1.35"/></svg>
+            Download on the App Store
+          </a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.jsmglobal.pharmapassau" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+            Get it on Google Play
+          </a>
           <span class="price-note">A$19.99/month · A$44.99 for 3 months</span>
         </div>
         <p class="micro">OPRA&reg; is a registered trade mark of the Australian Pharmacy Council Ltd (APC). PharmaPass AU is an independent educational app and is not affiliated with or endorsed by the APC or the Pharmacy Board of Australia.</p>
@@ -1507,6 +1539,10 @@
           <li>Timed mock exams with wrong-answer review</li>
         </ul>
         <div class="card-actions">
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.jsmglobal.forkliftlicenceau" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+            Get it on Google Play
+          </a>
           <span class="price-note">A$19.99 — live on Google Play · iOS in review</span>
         </div>
         <div class="legal-links">
@@ -1532,6 +1568,17 @@
           <li>Change alerts when government information is updated</li>
           <li>Invitation round history and trends</li>
         </ul>
+        <div class="card-actions">
+          <a class="store-btn" href="https://apps.apple.com/au/app/id6771335489" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16.37 12.6c.02 2.86 2.5 3.8 2.53 3.82-.02.07-.4 1.36-1.3 2.7-.79 1.15-1.6 2.3-2.9 2.32-1.26.02-1.67-.75-3.12-.75s-1.9.73-3.1.77c-1.24.05-2.19-1.25-2.98-2.4-1.63-2.36-2.88-6.66-1.2-9.57a4.64 4.64 0 0 1 3.92-2.38c1.22-.02 2.37.82 3.12.82.74 0 2.14-1.02 3.6-.87.62.03 2.35.25 3.46 1.88-.09.06-2.07 1.21-2.03 3.66M13.98 4.9c.66-.8 1.1-1.9.98-3-.95.04-2.1.63-2.78 1.43-.61.7-1.15 1.84-1 2.92 1.06.08 2.14-.54 2.8-1.35"/></svg>
+            Download on the App Store
+          </a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.jsmglobal.migration_au" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+            Get it on Google Play
+          </a>
+          <span class="price-note">Free on both stores</span>
+        </div>
         <p class="micro">MigrateAU provides general information only. It is not a registered migration agent and does not provide migration advice. Always check details with the Department of Home Affairs or a registered migration agent before making visa decisions.</p>
         <div class="legal-links">
           <a href="/australia-migration-guide-privacy.html">Privacy Policy</a>

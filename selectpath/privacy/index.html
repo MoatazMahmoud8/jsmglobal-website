@@ -23,6 +23,13 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Layout fix 2026-12-16 (CSS only — no content change): wide tables scroll inside their box on phones -->
+  <style>
+    html, body { overflow-x: hidden; }
+    img, svg, video, iframe { max-width: 100%; }
+    table { display: block; overflow-x: auto; max-width: 100%; }
+  </style>
 </head>
 <body>
 <nav><a class="brand" href="/">JSM Global</a><a href="/">← Back to Apps</a></nav>
