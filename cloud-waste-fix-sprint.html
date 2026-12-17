@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Paying for AWS or Azure cloud you don't use? The Cloud Waste Fix Sprint finds the waste in your account, shows you the headline result before you pay, and fixes the safe part — one fixed fee of A$1,999 incl. GST for Australian businesses." />
+  <meta property="og:title" content="Cloud Waste Fix Sprint — Cut AWS & Azure Cloud Costs | JSM Global" />
+  <meta property="og:description" content="We find the cloud spend you're wasting on AWS or Azure, show you the result first, and fix the safe part. One fixed fee of A$1,999 incl. GST. Read-only access — you stay in control." />
+  <meta property="og:url" content="https://jsmglobal.xyz/cloud-waste-fix-sprint.html" />
+  <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="JSM Global" />
+    <meta property="og:locale" content="en_AU" />
+    <meta property="og:image" content="https://jsmglobal.xyz/images/og-home.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="JSM Global — Apps. Cloud. Security." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cloud Waste Fix Sprint — Cut AWS & Azure Cloud Costs | JSM Global" />
+    <meta name="twitter:description" content="We find the cloud spend you're wasting on AWS or Azure, show you the result first, and fix the safe part. One fixed fee of A$1,999 incl. GST. Read-only access — you stay in control." />
+    <meta name="twitter:image" content="https://jsmglobal.xyz/images/og-home.jpg" />
+    <meta name="theme-color" content="#060D1A" />
+  <link rel="canonical" href="https://jsmglobal.xyz/cloud-waste-fix-sprint.html" />
+  <title>Cloud Waste Fix Sprint — Cut AWS &amp; Azure Cloud Costs | JSM Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy-950: #060D1A;
+      --navy-900: #0A1930;
+      --navy-800: #0E2242;
+      --navy-700: #16305C;
+      --teal:     #00C4A7;
+      --teal-dark:#009E86;
+      --amber:    #F59E0B;
+      --ink:      #0C1B2E;
+      --slate:    #4A5A6E;
+      --slate-2:  #7186A0;
+      --paper:    #F6F9FB;
+      --white:    #FFFFFF;
+      --line:     #DFE9F0;
+      --radius:   20px;
+      --shadow:   0 18px 45px rgba(6, 22, 44, .10);
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── Nav (same as homepage) ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(6, 13, 26, .92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner {
+      max-width: 1180px; margin: 0 auto; padding: 14px 24px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 11px; flex: none;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: #fff; font-weight: 900; font-size: 14px; letter-spacing: .4px;
+      display: grid; place-items: center;
+    }
+    .brand-name { color: #fff; font-weight: 800; font-size: 17px; line-height: 1.15; }
+    .brand-sub { color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: 1.6px; }
+    .nav-links { margin-left: auto; display: flex; align-items: center; gap: 30px; }
+    .nav-links a {
+      color: #C7D3E2; text-decoration: none; font-size: 14px; font-weight: 600;
+      transition: color .2s;
+      position: relative;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a:not(.nav-cta)::after {
+      content: ''; position: absolute; left: 0; bottom: -5px; height: 2px; width: 100%;
+      background: var(--teal); transform: scaleX(0); transform-origin: left;
+      transition: transform .18s ease;
+    }
+    .nav-links a:not(.nav-cta):hover::after { transform: scaleX(1); }
+    .nav-cta {
+      background: var(--teal); color: #04241D !important; padding: 9px 18px;
+      border-radius: 10px; font-weight: 700 !important;
+    }
+    .nav-cta:hover { background: #22D3B8; }
+
+
+    /* ── Hero ── */
+    .hero {
+      background:
+        radial-gradient(ellipse 75% 55% at 50% -5%, rgba(0,196,167,.20) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 40% at 88% 110%, rgba(245,158,11,.10) 0%, transparent 55%),
+        linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%);
+      color: #fff; text-align: center;
+      padding: 104px 24px 92px;
+    }
+    .hero-eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 2.2px;
+      color: var(--teal); border: 1px solid rgba(0,196,167,.45);
+      padding: 7px 16px; border-radius: 100px; margin-bottom: 28px;
+      background: rgba(0,196,167,.08);
+    }
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px); font-weight: 900; line-height: 1.07;
+      letter-spacing: -1.4px; max-width: 860px; margin: 0 auto 22px;
+    }
+    .hero h1 span { color: var(--teal); }
+    .hero-sub {
+      font-size: clamp(16px, 2.2vw, 19px); color: #B9C8DA;
+      max-width: 700px; margin: 0 auto 18px; line-height: 1.7;
+    }
+    .hero-delivery { color: #8FA5BF; font-size: 15px; font-weight: 600; margin-bottom: 40px; }
+    .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 14px 26px; border-radius: 12px; text-decoration: none;
+      font-size: 15px; font-weight: 700; transition: transform .2s, box-shadow .2s, background .2s;
+      min-height: 48px;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-teal { background: var(--teal); color: #04241D; box-shadow: 0 8px 24px rgba(0,196,167,.30); }
+    .btn-teal:hover { background: #22D3B8; }
+    .btn-ghost { background: rgba(255,255,255,.06); color: #fff; border: 1px solid rgba(255,255,255,.22); }
+    .btn-ghost:hover { background: rgba(255,255,255,.12); }
+    .btn-navy { background: var(--navy-900); color: #fff; }
+    .btn-navy:hover { background: var(--navy-700); }
+    .hero-trust { margin-top: 34px; color: #8FA5BF; font-size: 13.5px; font-weight: 600; max-width: 640px; margin-left: auto; margin-right: auto; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-eyebrow, .hero h1, .hero-sub, .hero-delivery, .hero-ctas, .hero-trust {
+      animation: fadeUp .55s ease-out both;
+    }
+    .hero h1 { animation-delay: .08s; }
+    .hero-sub { animation-delay: .16s; }
+    .hero-delivery { animation-delay: .22s; }
+    .hero-ctas { animation-delay: .28s; }
+    .hero-trust { animation-delay: .34s; }
+
+    /* ── Sections ── */
+    section { padding: 92px 0; }
+    .section-head { text-align: center; max-width: 700px; margin: 0 auto 56px; }
+    .section-eyebrow {
+      font-size: 12px; font-weight: 800; letter-spacing: 2px; color: #065F4D;
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .section-head h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 900; letter-spacing: -.8px; line-height: 1.15; }
+    .section-head p { color: var(--slate); margin-top: 14px; font-size: 16.5px; }
+    .section-white { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+    /* Scroll reveal — only hides content when JS is running (html.js) */
+    .js [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity .45s ease, transform .45s ease; }
+    .js [data-reveal].revealed { opacity: 1; transform: none; }
+
+    /* ── Service cards ── */
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    @media (max-width: 900px) { .services { grid-template-columns: 1fr; } }
+    .svc-card {
+      position: relative; background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 32px;
+      transition: transform .25s, border-color .25s;
+    }
+    .svc-card::after {
+      content: ''; position: absolute; inset: 0; border-radius: var(--radius);
+      box-shadow: var(--shadow); opacity: 0; transition: opacity .25s; pointer-events: none;
+    }
+    .svc-card:hover { transform: translateY(-5px); border-color: rgba(0,196,167,.55); }
+    .svc-card:hover::after { opacity: 1; }
+    .svc-icon {
+      width: 50px; height: 50px; border-radius: 14px; margin-bottom: 18px;
+      background: rgba(0,196,167,.12); color: var(--teal-dark);
+      display: grid; place-items: center; transition: transform .25s;
+    }
+    .svc-card:hover .svc-icon { transform: scale(1.03); }
+    .svc-icon svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-card h3 { font-size: 21px; font-weight: 900; letter-spacing: -.3px; margin-bottom: 10px; }
+    .svc-card p { color: var(--slate); font-size: 15.5px; line-height: 1.7; }
+    .svc-card p + p { margin-top: 12px; }
+    .svc-card a { color: #065F4D; font-weight: 700; }
+
+    /* ── Steps ── */
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+    .steps-3 { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 1000px) { .steps, .steps-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .steps, .steps-3 { grid-template-columns: 1fr; } }
+    .step { padding: 6px 2px; }
+    .step-num {
+      width: 46px; height: 46px; border-radius: 50%; margin-bottom: 16px;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #04241D;
+      display: grid; place-items: center; font-weight: 900; font-size: 17px;
+    }
+    .step h3 { font-size: 16.5px; font-weight: 800; margin-bottom: 8px; }
+    .step p { color: var(--slate); font-size: 14.5px; line-height: 1.65; }
+
+    /* ── Experience / long-form panels ── */
+    .exp-panel {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 40px; max-width: 860px; margin: 0 auto;
+    }
+    .exp-panel + .exp-panel { margin-top: 28px; }
+    .exp-panel h3 { font-size: 19px; font-weight: 900; letter-spacing: -.3px; margin-bottom: 12px; }
+    .exp-panel p { color: var(--slate); font-size: 16px; line-height: 1.75; margin-bottom: 18px; }
+    .exp-panel p:last-child { margin-bottom: 0; }
+    .exp-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .exp-list li { display: flex; gap: 11px; font-size: 15.5px; align-items: baseline; }
+    .exp-list li::before { content: '✓'; color: var(--teal-dark); font-weight: 900; flex: none; }
+    .exp-list .exp-note { color: var(--slate-2); font-size: 14px; }
+    .panel-stack { max-width: 860px; margin: 56px auto 0; }
+
+    /* ── Never list ── */
+    .excluded-list { list-style: none; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .excluded-list li { font-size: 15.5px; color: var(--slate); display: flex; gap: 10px; align-items: baseline; line-height: 1.7; }
+    .excluded-list li::before { content: '✕'; color: #B45309; font-weight: 900; flex: none; font-size: 12px; }
+
+    /* ── Price panel ── */
+    .price-panel {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      border-radius: 26px; padding: 48px 40px; text-align: center; color: #fff;
+      max-width: 860px; margin: 0 auto;
+    }
+    .price-panel .price-big { font-size: clamp(34px, 5vw, 48px); font-weight: 900; letter-spacing: -1px; margin-bottom: 14px; }
+    .price-panel .price-big span { color: var(--teal); }
+    .price-panel p { color: #B9C8DA; max-width: 640px; margin: 0 auto; font-size: 16px; line-height: 1.75; }
+
+    /* ── FAQ ── */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .faq-item { border: 1px solid var(--line); border-radius: 14px; background: var(--white); overflow: hidden; }
+    .faq-item summary {
+      cursor: pointer; list-style: none; padding: 18px 20px; min-height: 48px;
+      font-size: 15.5px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '▾'; color: #065F4D; font-weight: 900; flex: none; }
+    .faq-item .faq-answer { padding: 0 20px 18px; color: var(--slate); font-size: 14.5px; line-height: 1.7; }
+
+    /* ── CTA band ── */
+    .cta-band {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      border-radius: 26px; padding: 56px 40px; text-align: center; color: #fff;
+    }
+    .cta-band h2 { font-size: clamp(25px, 3.6vw, 34px); font-weight: 900; letter-spacing: -.6px; margin-bottom: 14px; }
+    .cta-band p { color: #B9C8DA; max-width: 540px; margin: 0 auto 30px; font-size: 16px; }
+    .cta-contact { margin-top: 22px; color: #B9C8DA; font-size: 15px; }
+    .cta-contact a { color: var(--teal); font-weight: 700; text-decoration: none; }
+    .page-date { text-align: center; color: var(--slate-2); font-size: 13px; margin-top: 28px; }
+
+    /* ── Footer (same as homepage) ── */
+    footer { background: var(--navy-950); color: #A9BCD2; padding: 70px 0 0; margin-top: 0; }
+    .footer-inner {
+      display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1fr; gap: 40px; padding-bottom: 48px;
+    }
+    @media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .footer-inner { grid-template-columns: 1fr; } }
+    footer h4 { color: #fff; font-size: 13px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 18px; }
+    .footer-col a { display: block; color: #A9BCD2; text-decoration: none; font-size: 14px; margin-bottom: 11px; }
+    .footer-col a:hover { color: var(--teal); }
+    .footer-brand p { font-size: 14px; line-height: 1.7; margin-top: 16px; max-width: 300px; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.09); padding: 22px 0;
+      font-size: 13px; color: #7288A3; display: flex; gap: 10px 26px; flex-wrap: wrap;
+    }
+
+    /* ── Reduced motion (mandatory) ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    }
+
+    /* ── Mobile menu (teams polish 2026-12-16) ── */
+    .nav-toggle { display: none; margin-left: auto; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.06); border-radius: 10px; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; flex: none; }
+    .nav-toggle span { display: block; width: 20px; height: 2px; background: #fff; border-radius: 2px; }
+    .nav-links a[aria-current="page"] { color: #fff; box-shadow: inset 0 -2px 0 var(--teal); }
+    @media (max-width: 1100px) {
+      .nav-toggle { display: flex; }
+      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; margin-left: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--navy-950); padding: 10px 16px 16px; border-top: 1px solid rgba(255,255,255,.08); box-shadow: 0 18px 30px rgba(3,8,18,.35); z-index: 60; }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 13px 10px; font-size: 15px; }
+      .nav-links a.nav-cta { text-align: center; margin-top: 8px; padding: 13px 10px; }
+    }
+
+    /* ── Footer tap targets (teams polish 2026-12-16) ── */
+    .footer-col a { padding-top: 10px; padding-bottom: 10px; }
+
+    /* ── Mobile rhythm (teams polish 2026-12-16) ── */
+    @media (max-width: 560px) {
+      section { padding: 56px 0; }
+      .hero, .page-hero { padding: 64px 16px 56px; }
+      .wrap { padding: 0 16px; }
+      .cta-band { padding: 36px 20px; }
+      .price-panel { padding: 36px 20px; }
+      .svc-card, .panel, .exp-panel, .form-panel { padding: 24px 20px; }
+      .cert-card { padding: 20px; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jsmglobal.xyz/#org",
+      "name": "JSM Global Pty Ltd",
+      "url": "https://jsmglobal.xyz/",
+      "email": "support@jsmglobal.xyz"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://jsmglobal.xyz/cloud-waste-fix-sprint.html#sprint",
+      "name": "Cloud Waste Fix Sprint",
+      "serviceType": "Cloud cost optimisation",
+      "provider": { "@id": "https://jsmglobal.xyz/#org" },
+      "areaServed": { "@type": "Country", "name": "Australia" },
+      "description": "A fixed-fee review of an AWS or Azure account that finds wasted cloud spend, shows the headline result before payment, and implements the safe fixes the customer approves in writing — with a 30-day bill check.",
+      "offers": { "@type": "Offer", "price": "1999", "priceCurrency": "AUD" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jsmglobal.xyz/cloud-waste-fix-sprint.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is read-only access really safe?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes — it is the same kind of access businesses routinely give their accountants for billing platforms. It can view cost, usage and billing details only. It cannot touch a single running system, and you can delete it yourself at any time." }
+        },
+        {
+          "@type": "Question",
+          "name": "What if you find almost nothing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "That is exactly why you see the headline result before paying. If the waste we find wouldn't comfortably cover the fee, we'll tell you not to proceed." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The review and headline result: typically within 5 business days of access being granted and your cost data being visible to us — if your account needs cost reporting switched on first, AWS can take 24–48 hours to populate it and that adds a day or two; we'll tell you straight away. Fixes are scheduled with you once approved. The bill check follows 30 days after implementation." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which clouds?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AWS and Microsoft Azure. If you're on Google Cloud, ask us — we'll tell you honestly whether we can help." }
+        },
+        {
+          "@type": "Question",
+          "name": "Who does the work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The review is performed by JSM Global's cloud team, led by an AWS certified engineer." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jsmglobal.xyz/" },
+        { "@type": "ListItem", "position": 2, "name": "Cloud Waste Fix Sprint", "item": "https://jsmglobal.xyz/cloud-waste-fix-sprint.html" }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Mobile fix 2026-12-16: no element may force horizontal scrolling; header fits 360px -->
+  <style>
+    html, body { overflow-x: hidden; }
+    img, svg, video, iframe, table { max-width: 100%; }
+    @media (max-width: 480px) {
+      .nav-inner { padding: 10px 14px; gap: 10px; }
+      .brand { gap: 8px; min-width: 0; }
+      .brand-name { font-size: 15px; white-space: nowrap; }
+      .brand-sub { font-size: 10px; letter-spacing: 1px; }
+      .nav-links { gap: 10px; }
+      .nav-cta { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="57" height="40" style="width:auto;height:40px;flex:none;display:block" />
+      <span>
+        <span class="brand-name">JSM Global</span><br />
+        <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="/#apps">Our Apps</a>
+      <a href="digital-products.html">Digital Products</a>
+      <a href="cyber-security.html">Cyber Security</a>
+      <a href="/#standards">Our Standards</a>
+      <a href="/#about">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="contact.html">Get a Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<header class="hero">
+  <span class="hero-eyebrow">CLOUD WASTE FIX SPRINT &middot; AWS &amp; AZURE</span>
+  <h1>Cloud Waste Fix Sprint — <span>AWS &amp; Azure</span></h1>
+  <p class="hero-sub">Industry research (Flexera 2025 State of the Cloud) estimates <strong>27% of cloud spend is wasted</strong>, and 84% of organisations say managing cloud spend is their top cloud challenge. Idle servers, orphaned disks and snapshots, test systems running all weekend, instances sized for a peak that passed two years ago — it adds up quietly, every month.</p>
+  <p class="hero-delivery">One fixed fee of A$1,999 (including GST). No hourly rate. No lock-in. No percentage-of-savings games.</p>
+  <div class="hero-ctas">
+    <a class="btn btn-teal" href="mailto:support@jsmglobal.xyz">Book the free 15-minute bill check</a>
+    <a class="btn btn-ghost" href="#how">How the sprint works</a>
+  </div>
+  <p class="hero-trust">The Cloud Waste Fix Sprint finds that spend in your AWS or Azure account, shows you exactly what it is worth, and fixes the safe part. Read-only access first — you see the headline result before you pay anything.</p>
+</header>
+
+<!-- ── Who this is for ── -->
+<section id="who">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Who It&rsquo;s For</div>
+      <h2>Who is the Cloud Waste Fix Sprint for?</h2>
+    </div>
+    <div class="exp-panel" data-reveal>
+      <p>Australian businesses spending roughly <strong>A$3,000–A$20,000 per month</strong> on AWS or Azure that have never had an independent cost review — or haven&rsquo;t had one in the last 12 months.</p>
+      <p>If you spend less than A$3,000 a month, or your account was reviewed in the last 6 months, we will tell you honestly on the free check call that this is probably not worth A$1,999 for you. We would rather decline the work than sell you a report that finds less than it costs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Access ── -->
+<section class="section-white" id="access">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Read-Only Access</div>
+      <h2>How does the access work — and why is it safe?</h2>
+      <p>You do <strong>not</strong> give us your password, your root login, or your owner account. Ever.</p>
+    </div>
+    <div class="exp-panel" data-reveal>
+      <p>Instead, you create a <strong>read-only access role</strong> in your own AWS or Azure account, using step-by-step instructions we send you (it takes about 10 minutes):</p>
+      <ul class="exp-list">
+        <li><span><strong>AWS:</strong> an IAM role with the AWS managed policy <strong>AWSBillingReadOnlyAccess</strong> — billing and Cost Explorer, view only.</span></li>
+        <li><span><strong>Azure:</strong> the built-in <strong>Cost Management Reader</strong> role on your subscription. (Because we are outside your organisation, Azure adds our reviewer as a guest in your Microsoft Entra ID when you assign the role — we accept the invitation at our end, and if you later delete the guest as well as the role, nothing of ours remains in your directory.)</span></li>
+      </ul>
+      <p style="margin-top:18px;">This access can <strong>see</strong> your costs and usage — and, on the billing side, your invoices, the payment method on file (view only — it cannot be changed or used by this access), and tax registration details. It <strong>cannot</strong> change, stop, restart, resize or delete anything in your cloud. It cannot change payment methods, buy anything, or open your data (no files, no databases, no emails). One honest footnote for Azure: like most Azure reader roles, Cost Management Reader technically includes Microsoft&rsquo;s support-ticket permission, so it could open a Microsoft support request. We will never do that under this review — and removing the role removes that too.</p>
+      <p><strong>You stay in control:</strong> you create the access, you name it, and you can revoke it yourself at any time — before, during or after the sprint — without telling us. The moment you delete the role, no new access is possible, and any session already running expires within the hour.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── How the sprint works ── -->
+<section id="how">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">The Sprint</div>
+      <h2>How does the sprint work?</h2>
+    </div>
+    <div class="steps steps-3">
+      <div class="step" data-reveal>
+        <div class="step-num">1</div>
+        <h3>Free 15-minute bill check</h3>
+        <p>A short call first. We look at your monthly spend together and tell you honestly whether a sprint is likely to pay for itself. If it isn&rsquo;t, we say so and there is no charge and no follow-up sales pitch.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">2</div>
+        <h3>You grant read-only access — we show you the result first</h3>
+        <p>You create the read-only role (instructions provided, help available on the call). We review the account and come back to you with the headline result first: <strong>what you&rsquo;re spending, where we can see likely waste, and our estimated monthly saving — labelled as an estimate</strong>, with the findings we could confirm separated from the ones we&rsquo;d need to verify with you. Before you have paid anything.</p>
+        <p style="margin-top:10px;">Confirming individual resources — for example whether a disk is truly unattached or a server is truly idle — needs a second, still read-only set of permissions (resource status and usage metrics; it still cannot change anything and cannot open your data). If you proceed after the headline result, we will ask for that separately, in writing, and it is just as revocable as the first role.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">3</div>
+        <h3>You decide — payment unlocks the detail and the fixes</h3>
+        <p>If the result is worth chasing, you pay the fixed <strong>A$1,999 including GST</strong> (tax invoice provided) — and payment unlocks the full report, the fixes you approve, and the 30-day bill check, detailed below.</p>
+      </div>
+    </div>
+
+    <div class="panel-stack">
+      <div class="exp-panel" data-reveal>
+        <h3>What payment unlocks</h3>
+        <ul class="exp-list">
+          <li><span>The full written report: every confirmed finding, resource by resource, priced in A$/month, ordered by saving vs risk — plus a short list of suspects we could not confirm and what it would take to check them.</span></li>
+          <li><span>Implementation of the safe fixes <strong>you approve in writing, one by one</strong>:
+            <ul class="exp-list" style="margin-top:10px;">
+              <li><span>Scheduling systems off out of hours — only the ones you confirm with us are non-production, and only after we&rsquo;ve checked what runs on them overnight (backups, batch jobs, integrations).</span></li>
+              <li><span>Rightsizing instances that are oversized on a full month of usage data — peaks, not just averages — done in an agreed window with a backup taken first, and sized back up just as fast if performance suffers.</span></li>
+              <li><span>Moving data that hasn&rsquo;t been accessed in over a year to cheaper storage tiers — with the trade-off stated up front: cheaper per month, but getting it back takes hours, not seconds, and archive tiers carry minimum storage periods and retrieval fees. We show that maths before you approve.</span></li>
+            </ul>
+          </span></li>
+          <li><span>A <strong>30-day bill check</strong>: a month later we re-measure the exact resources we changed and report what they cost before and after — what fell, what didn&rsquo;t, and where we can and can&rsquo;t explain the difference. We don&rsquo;t take credit for falls we didn&rsquo;t cause. (Your whole-bill movement is reported separately, because your own usage changes affect it.)</span></li>
+        </ul>
+      </div>
+
+      <div class="exp-panel" data-reveal>
+        <h3>Deleting is different — and we treat it that way</h3>
+        <p>Deleting a volume or snapshot is <strong>permanent and cannot be undone</strong>, so: (1) we tag and rename anything we believe is orphaned and leave it untouched for at least 7 days, so anyone who still needs it can speak up; (2) on the deletion day we first take a snapshot or copy and keep it for 30 days, at your cost (we tell you that cost first — it is normally small); (3) we delete only after your written approval for that specific item; (4) the safety copy is itself deleted after 30 days only with your written OK. If you need the item back inside those 30 days, we restore it from the safety copy. Nothing is deleted on the first pass.</p>
+      </div>
+
+      <div class="exp-panel" data-reveal>
+        <h3>One honest point about access</h3>
+        <p>The read-only role can never make a change, so it cannot do the fixes. When we get to fixes, you choose one of two ways, in writing, before anything changes: (1) you or your IT person make each approved change while we direct you step by step and check the result, or (2) you give us a separate, temporary change role that only covers the specific fixes you approved, and you delete it as soon as the fixes are done. We never keep standing write access to your account.</p>
+        <p><strong>How approval works:</strong> you approve from a written fix list, not in conversation. Each line names the exact resource, what we will do, what it saves, the risk, whether anything stops, how we undo it if needed, and when we propose to do it. You tick and sign only the lines you want, and you tell us who at your business is authorised to approve changes. We keep that signed list as the record of the work — if it is not on your signed list, we do not do it.</p>
+        <p><strong>How fixes are run:</strong> fixes that touch a running system are done in a time window you choose — out of hours if that is safer for you. Before we start, we confirm the system is healthy and that we have a phone number for someone at your business who can be reached during the window. After each fix, on the same day, we check the system is back up and working as expected, and we send you a short note of what was changed and what we checked. If anything looks different from what the review showed, we stop and call you — we do not improvise extra changes.</p>
+        <p><strong>What if a fix causes a problem?</strong> We plan every fix so it can be undone, we do running-system fixes in a window you choose, and someone from your business is contactable while we work. If something goes wrong, our first job is to put it back — restoring from the safety copy or reversing the change — before anything else, and we will tell you straight away what happened, what we did, and what it affected. We stay on it with you until the system is back or you tell us to stop. No fix is risk-free, and we won&rsquo;t pretend otherwise — what we can promise is a plan to undo it, and that we deal with it openly and immediately.</p>
+        <p>If you don&rsquo;t proceed after seeing the headline result, you pay nothing, you keep the headline result, and you revoke the access. That&rsquo;s the deal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── What we never do ── -->
+<section class="section-white" id="never">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Our Limits</div>
+      <h2>What do we never do?</h2>
+    </div>
+    <div class="exp-panel" data-reveal>
+      <ul class="excluded-list">
+        <li>We never ask for your password, root login or owner account.</li>
+        <li>We never change anything in your account before payment <strong>and</strong> your written approval of each individual fix.</li>
+        <li>We never buy Reserved Instances or Savings Plans in your name — if a purchase would save you money, we show you the maths and you make the purchase yourself.</li>
+        <li>We never redesign or migrate your architecture under this service. If that&rsquo;s what you need, we&rsquo;ll say so and quote it separately.</li>
+        <li>No lock-in, no retainer unless you ask for one. About your cost data: we use it only for your review, and we never sell it or share it. We keep the reports and cost exports from your sprint for 90 days after your final report, so we can answer questions and complete the 30-day check, and then we delete them. If you want them deleted sooner, tell us and we will confirm in writing when it is done. The final report itself is yours to keep.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Price ── -->
+<section id="price">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Price</div>
+      <h2>How much does it cost?</h2>
+    </div>
+    <div class="price-panel" data-reveal>
+      <div class="price-big">A$1,999 <span>including GST — fixed</span></div>
+      <p>Covers one AWS account/organisation (the review covers your organisation&rsquo;s bill as billed through the management account), or one Azure subscription — or the subscriptions under one management group where that route applies (see the access guide). If your setup is bigger than that — multiple organisations, or AWS and Azure both — we&rsquo;ll tell you on the free check call what the extra scope would cost before you commit to anything. Payable only after you have seen the headline result and decided to proceed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="section-white" id="faq">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">FAQ</div>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" data-reveal>
+        <summary>Is read-only access really safe?</summary>
+        <div class="faq-answer"><p>Yes — it is the same kind of access businesses routinely give their accountants for billing platforms. It can view cost, usage and billing details only. It cannot touch a single running system, and you can delete it yourself at any time.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>What if you find almost nothing?</summary>
+        <div class="faq-answer"><p>That is exactly why you see the headline result before paying. If the waste we find wouldn&rsquo;t comfortably cover the fee, we&rsquo;ll tell you not to proceed.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>How long does it take?</summary>
+        <div class="faq-answer"><p>The review and headline result: typically within 5 business days of access being granted and your cost data being visible to us — if your account needs cost reporting switched on first, AWS can take 24–48 hours to populate it and that adds a day or two; we&rsquo;ll tell you straight away. Fixes are scheduled with you once approved. The bill check follows 30 days after implementation.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Which clouds?</summary>
+        <div class="faq-answer"><p>AWS and Microsoft Azure. If you&rsquo;re on Google Cloud, ask us — we&rsquo;ll tell you honestly whether we can help.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Who does the work?</summary>
+        <div class="faq-answer"><p>The review is performed by JSM Global&rsquo;s cloud team, led by an AWS certified engineer.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA band ── -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-band" data-reveal>
+      <h2>Get started</h2>
+      <p>Book the free 15-minute bill check: email <strong>support@jsmglobal.xyz</strong> with your cloud provider (AWS or Azure) and your approximate monthly spend. We&rsquo;ll reply with call times and, if it makes sense to proceed, the step-by-step access instructions.</p>
+      <a class="btn btn-teal" href="mailto:support@jsmglobal.xyz">Email us to book your free bill check</a>
+      <p class="cta-contact">Prefer to browse first? <a href="/#services">See all our services</a></p>
+    </div>
+    <p class="page-date">Last updated: 17 December 2026</p>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="/">
+          <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="57" height="40" style="width:auto;height:40px;flex:none;display:block" />
+          <span>
+            <span class="brand-name">JSM Global</span><br />
+            <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+          </span>
+        </a>
+        <p>Focused Australian apps for citizenship, professional exams, migration planning and licence preparation.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Apps</h4>
+        <a href="/#apps">ACE — Aus Citizenship</a>
+        <a href="/#apps">PharmaPass AU</a>
+        <a href="/#migrate">MigrateAU</a>
+        <a href="/#apps">Forklift Licence Test Prep AU</a>
+        <a href="/digital-products.html">Digital Products &amp; Templates</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/ace-privacy.html">ACE Privacy Policy</a>
+        <a href="/pharmapass-privacy.html">PharmaPass AU Privacy Policy</a>
+        <a href="/pharmapass-terms.html">PharmaPass AU Terms</a>
+        <a href="/forklift-privacy.html">Forklift Privacy Policy</a>
+        <a href="/forklift-terms.html">Forklift Terms</a>
+        <a href="/australia-migration-guide-privacy.html">MigrateAU Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/#about">About JSM Global</a>
+        <a href="/#services">Our Services</a>
+        <a href="cloud-waste-fix-sprint.html">Cloud Waste Fix Sprint</a>
+        <a href="ai-visibility-audit.html">AI Visibility Audit</a>
+        <a href="cyber-security.html">Cyber Security Services</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 JSM Global Pty Ltd · ABN 42 692 719 789</span>
+      <span>Independent apps — not affiliated with the Australian Government.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal — skipped entirely for reduced-motion users; content is
+  // visible without JS because the hidden state requires the html.js class
+  // AND this observer to have run (elements start visible if JS fails after
+  // the class is added only when IntersectionObserver exists).
+  (function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var items = document.querySelectorAll('[data-reveal]');
+    if (reduce || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('revealed'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+    document.addEventListener('focusin', function (e) {
+      var el = e.target.closest ? e.target.closest('[data-reveal]') : null;
+      if (el) { el.classList.add('revealed'); io.unobserve(el); }
+    });
+  })();
+</script>
+
+<script>
+(function(){var t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-links');if(!t||!m)return;t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');t.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');t.setAttribute('aria-expanded','false');}});})();
+</script>
+</body>
+</html>
