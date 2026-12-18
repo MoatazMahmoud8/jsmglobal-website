@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jsmglobal.xyz/sitemap.xml
+Sitemap: https://jsmglobal.xyz/sitemap2.xml

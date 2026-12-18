@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="We ask ChatGPT, Google AI, Gemini and Perplexity the 20 questions your customers ask — and show you whether your business or your competitors come up. One-off audit, A$590, written report and basic fixes included." />
+  <meta property="og:title" content="AI Visibility Audit for Australian Businesses | JSM Global" />
+  <meta property="og:description" content="We ask ChatGPT, Google AI, Gemini and Perplexity the 20 questions your customers ask — and show you whether your business or your competitors come up. One-off audit, A$590, written report and basic fixes included." />
+  <meta property="og:url" content="https://jsmglobal.xyz/ai-visibility-audit.html" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://jsmglobal.xyz/ai-visibility-audit.html" />
+  <title>AI Visibility Audit for Australian Businesses | JSM Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy-950: #060D1A;
+      --navy-900: #0A1930;
+      --navy-800: #0E2242;
+      --navy-700: #16305C;
+      --teal:     #00C4A7;
+      --teal-dark:#009E86;
+      --amber:    #F59E0B;
+      --ink:      #0C1B2E;
+      --slate:    #4A5A6E;
+      --slate-2:  #7186A0;
+      --paper:    #F6F9FB;
+      --white:    #FFFFFF;
+      --line:     #DFE9F0;
+      --radius:   20px;
+      --shadow:   0 18px 45px rgba(6, 22, 44, .10);
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── Nav (same as homepage) ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(6, 13, 26, .92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner {
+      max-width: 1180px; margin: 0 auto; padding: 14px 24px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 11px; flex: none;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: #fff; font-weight: 900; font-size: 14px; letter-spacing: .4px;
+      display: grid; place-items: center;
+    }
+    .brand-name { color: #fff; font-weight: 800; font-size: 17px; line-height: 1.15; }
+    .brand-sub { color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: 1.6px; }
+    .nav-links { margin-left: auto; display: flex; align-items: center; gap: 30px; }
+    .nav-links a {
+      color: #C7D3E2; text-decoration: none; font-size: 14px; font-weight: 600;
+      transition: color .2s;
+      position: relative;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a:not(.nav-cta)::after {
+      content: ''; position: absolute; left: 0; bottom: -5px; height: 2px; width: 100%;
+      background: var(--teal); transform: scaleX(0); transform-origin: left;
+      transition: transform .18s ease;
+    }
+    .nav-links a:not(.nav-cta):hover::after { transform: scaleX(1); }
+    .nav-cta {
+      background: var(--teal); color: #04241D !important; padding: 9px 18px;
+      border-radius: 10px; font-weight: 700 !important;
+    }
+    .nav-cta:hover { background: #22D3B8; }
+    @media (max-width: 760px) { .nav-links a:not(.nav-cta) { display: none; } }
+
+    /* ── Hero ── */
+    .hero {
+      background:
+        radial-gradient(ellipse 75% 55% at 50% -5%, rgba(0,196,167,.20) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 40% at 88% 110%, rgba(245,158,11,.10) 0%, transparent 55%),
+        linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%);
+      color: #fff; text-align: center;
+      padding: 104px 24px 92px;
+    }
+    .hero-eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 2.2px;
+      color: var(--teal); border: 1px solid rgba(0,196,167,.45);
+      padding: 7px 16px; border-radius: 100px; margin-bottom: 28px;
+      background: rgba(0,196,167,.08);
+    }
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px); font-weight: 900; line-height: 1.07;
+      letter-spacing: -1.4px; max-width: 860px; margin: 0 auto 22px;
+    }
+    .hero h1 span { color: var(--teal); }
+    .hero-sub {
+      font-size: clamp(16px, 2.2vw, 19px); color: #B9C8DA;
+      max-width: 700px; margin: 0 auto 18px; line-height: 1.7;
+    }
+    .hero-delivery { color: #8FA5BF; font-size: 15px; font-weight: 600; margin-bottom: 40px; }
+    .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 14px 26px; border-radius: 12px; text-decoration: none;
+      font-size: 15px; font-weight: 700; transition: transform .2s, box-shadow .2s, background .2s;
+      min-height: 48px;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-teal { background: var(--teal); color: #04241D; box-shadow: 0 8px 24px rgba(0,196,167,.30); }
+    .btn-teal:hover { background: #22D3B8; }
+    .btn-ghost { background: rgba(255,255,255,.06); color: #fff; border: 1px solid rgba(255,255,255,.22); }
+    .btn-ghost:hover { background: rgba(255,255,255,.12); }
+    .btn-navy { background: var(--navy-900); color: #fff; }
+    .btn-navy:hover { background: var(--navy-700); }
+    .hero-trust { margin-top: 34px; color: #8FA5BF; font-size: 13.5px; font-weight: 600; max-width: 640px; margin-left: auto; margin-right: auto; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-eyebrow, .hero h1, .hero-sub, .hero-delivery, .hero-ctas, .hero-trust {
+      animation: fadeUp .55s ease-out both;
+    }
+    .hero h1 { animation-delay: .08s; }
+    .hero-sub { animation-delay: .16s; }
+    .hero-delivery { animation-delay: .22s; }
+    .hero-ctas { animation-delay: .28s; }
+    .hero-trust { animation-delay: .34s; }
+
+    /* ── Sections ── */
+    section { padding: 92px 0; }
+    .section-head { text-align: center; max-width: 700px; margin: 0 auto 56px; }
+    .section-eyebrow {
+      font-size: 12px; font-weight: 800; letter-spacing: 2px; color: var(--teal-dark);
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .section-head h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 900; letter-spacing: -.8px; line-height: 1.15; }
+    .section-head p { color: var(--slate); margin-top: 14px; font-size: 16.5px; }
+    .section-white { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+    /* Scroll reveal — only hides content when JS is running (html.js) */
+    .js [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity .45s ease, transform .45s ease; }
+    .js [data-reveal].revealed { opacity: 1; transform: none; }
+
+    /* ── Service cards ── */
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    @media (max-width: 900px) { .services { grid-template-columns: 1fr; } }
+    .svc-card {
+      position: relative; background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 36px;
+      transition: transform .25s, border-color .25s;
+    }
+    .svc-card::after {
+      content: ''; position: absolute; inset: 0; border-radius: var(--radius);
+      box-shadow: var(--shadow); opacity: 0; transition: opacity .25s; pointer-events: none;
+    }
+    .svc-card:hover { transform: translateY(-5px); border-color: rgba(0,196,167,.55); }
+    .svc-card:hover::after { opacity: 1; }
+    .svc-icon {
+      width: 52px; height: 52px; border-radius: 14px; margin-bottom: 18px;
+      background: rgba(0,196,167,.12); color: var(--teal-dark);
+      display: grid; place-items: center; transition: transform .25s;
+    }
+    .svc-card:hover .svc-icon { transform: scale(1.03); }
+    .svc-icon svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-card h3 { font-size: 21px; font-weight: 900; letter-spacing: -.3px; margin-bottom: 10px; }
+    .svc-card p { color: var(--slate); font-size: 15.5px; line-height: 1.7; }
+
+    /* ── Steps ── */
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; }
+    @media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+    .step { padding: 6px 2px; }
+    .step-num {
+      width: 46px; height: 46px; border-radius: 50%; margin-bottom: 16px;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff;
+      display: grid; place-items: center; font-weight: 900; font-size: 17px;
+    }
+    .step h3 { font-size: 16.5px; font-weight: 800; margin-bottom: 8px; }
+    .step p { color: var(--slate); font-size: 14.5px; line-height: 1.65; }
+
+    /* ── Experience ── */
+    .exp-panel {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 40px; max-width: 860px; margin: 0 auto;
+    }
+    .exp-panel p { color: var(--slate); font-size: 16px; line-height: 1.75; margin-bottom: 18px; }
+    .exp-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .exp-list li { display: flex; gap: 11px; font-size: 15.5px; align-items: baseline; }
+    .exp-list li::before { content: '✓'; color: var(--teal-dark); font-weight: 900; flex: none; }
+    .exp-list .exp-note { color: var(--slate-2); font-size: 14px; }
+
+    /* ── Certifications (navy) ── */
+    .certs { background: linear-gradient(180deg, var(--navy-950), var(--navy-900)); color: #fff; }
+    .certs .section-head p { color: #B9C8DA; }
+    .certs .section-eyebrow { color: var(--teal); }
+    .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 1020px; margin: 0 auto; }
+    @media (max-width: 900px) { .cert-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .cert-grid { grid-template-columns: 1fr; } }
+    .cert-card {
+      background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.13);
+      border-radius: 16px; padding: 26px;
+    }
+    .cert-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
+    .cert-card p { color: #B9C8DA; font-size: 14px; line-height: 1.6; }
+    .cert-subhead { max-width: 1020px; margin: 44px auto 18px; text-align: left; }
+    .cert-subhead h3 { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
+    .cert-subhead p { color: #B9C8DA; font-size: 14px; line-height: 1.6; }
+    .cert-note { max-width: 860px; margin: 34px auto 0; color: #8FA5BF; font-size: 13px; line-height: 1.7; text-align: center; }
+
+    /* ── Quotation form ── */
+    .form-panel {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 40px; max-width: 860px; margin: 0 auto; box-shadow: 0 4px 18px rgba(6,22,44,.04);
+    }
+    @media (max-width: 560px) { .form-panel { padding: 26px 20px; } }
+    .form-intro { color: var(--slate); font-size: 15.5px; line-height: 1.7; margin-bottom: 8px; }
+    .form-important {
+      background: rgba(245,158,11,.10); border: 1px solid rgba(245,158,11,.45);
+      color: #7A5200; border-radius: 12px; padding: 13px 16px;
+      font-size: 14px; font-weight: 600; margin: 18px 0 26px; line-height: 1.6;
+    }
+    fieldset { border: 1px solid var(--line); border-radius: 14px; padding: 24px; margin-bottom: 24px; }
+    legend { font-size: 15px; font-weight: 800; padding: 0 8px; }
+    .fieldset-help { color: var(--slate); font-size: 14px; line-height: 1.65; margin-bottom: 18px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 700px) { .form-row { grid-template-columns: 1fr; } }
+    .form-group { margin-bottom: 18px; }
+    .form-group label, .group-label { display: block; font-size: 13.5px; font-weight: 700; margin-bottom: 7px; }
+    .form-group input[type="text"], .form-group input[type="email"], .form-group input[type="tel"],
+    .form-group select, .form-group textarea {
+      width: 100%; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 11px;
+      font: inherit; font-size: 15px; color: var(--ink); background: var(--white);
+      transition: border-color .18s;
+    }
+    .form-group textarea { min-height: 96px; resize: vertical; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none; border-color: var(--teal);
+    }
+    .check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 18px; margin-bottom: 18px; }
+    @media (max-width: 560px) { .check-grid { grid-template-columns: 1fr; } }
+    .check-item { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; min-height: 24px; }
+    .check-item input { width: 19px; height: 19px; margin-top: 2px; flex: none; accent-color: var(--teal-dark); }
+    .radio-row { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
+    .excluded-list { list-style: none; margin: 0 0 18px; display: flex; flex-direction: column; gap: 8px; }
+    .excluded-list li { font-size: 14.5px; color: var(--slate); display: flex; gap: 10px; align-items: baseline; }
+    .excluded-list li::before { content: '✕'; color: #B45309; font-weight: 900; flex: none; font-size: 12px; }
+    .gate-box { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 14px; }
+    .gate-box .check-item { font-size: 14.5px; line-height: 1.6; }
+    .submit-btn {
+      background: var(--teal); color: #04241D; border: none; cursor: pointer;
+      padding: 15px 30px; border-radius: 12px; font: inherit; font-size: 15.5px; font-weight: 800;
+      min-height: 52px; transition: background .2s, transform .2s; width: 100%;
+    }
+    .submit-btn:hover { background: #22D3B8; transform: translateY(-1px); }
+    .form-message { display: none; padding: 13px 16px; border-radius: 11px; font-size: 14px; font-weight: 600; margin-bottom: 18px; line-height: 1.6; }
+    .form-message.show { display: block; background: rgba(0,196,167,.12); color: #065F4D; border: 1px solid rgba(0,196,167,.4); }
+    .form-message.error { background: rgba(245,158,11,.14); color: #7A5200; border-color: rgba(245,158,11,.5); }
+    .form-note { font-size: 13px; color: var(--slate-2); margin-top: 16px; line-height: 1.6; }
+    .form-fallback { font-size: 14.5px; margin-top: 14px; }
+    .form-fallback a { color: var(--teal-dark); font-weight: 700; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+    /* ── FAQ ── */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .faq-item { border: 1px solid var(--line); border-radius: 14px; background: var(--white); overflow: hidden; }
+    .faq-item summary {
+      cursor: pointer; list-style: none; padding: 18px 20px; min-height: 48px;
+      font-size: 15.5px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '▾'; color: var(--teal-dark); font-weight: 900; flex: none; }
+    .faq-item .faq-answer { padding: 0 20px 18px; color: var(--slate); font-size: 14.5px; line-height: 1.7; }
+
+    /* ── CTA band ── */
+    .cta-band {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      border-radius: 26px; padding: 56px 40px; text-align: center; color: #fff;
+    }
+    .cta-band h2 { font-size: clamp(25px, 3.6vw, 34px); font-weight: 900; letter-spacing: -.6px; margin-bottom: 14px; }
+    .cta-band p { color: #B9C8DA; max-width: 540px; margin: 0 auto 30px; font-size: 16px; }
+    .cta-contact { margin-top: 22px; color: #B9C8DA; font-size: 15px; }
+    .cta-contact a { color: var(--teal); font-weight: 700; text-decoration: none; }
+    .page-date { text-align: center; color: var(--slate-2); font-size: 13px; margin-top: 28px; }
+
+    /* ── Footer (same as homepage) ── */
+    footer { background: var(--navy-950); color: #A9BCD2; padding: 70px 0 0; margin-top: 92px; }
+    .footer-inner {
+      display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1fr; gap: 40px; padding-bottom: 48px;
+    }
+    @media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .footer-inner { grid-template-columns: 1fr; } }
+    footer h4 { color: #fff; font-size: 13px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 18px; }
+    .footer-col a { display: block; color: #A9BCD2; text-decoration: none; font-size: 14px; margin-bottom: 11px; }
+    .footer-col a:hover { color: var(--teal); }
+    .footer-brand p { font-size: 14px; line-height: 1.7; margin-top: 16px; max-width: 300px; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.09); padding: 22px 0;
+      font-size: 13px; color: #7288A3; display: flex; gap: 10px 26px; flex-wrap: wrap;
+    }
+
+    /* ── Reduced motion (mandatory) ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jsmglobal.xyz/#org",
+      "name": "JSM Global Pty Ltd",
+      "url": "https://jsmglobal.xyz/",
+      "email": "support@jsmglobal.xyz"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://jsmglobal.xyz/ai-visibility-audit.html#audit",
+      "name": "AI Visibility Audit",
+      "serviceType": "AI visibility audit",
+      "provider": { "@id": "https://jsmglobal.xyz/#org" },
+      "areaServed": { "@type": "Country", "name": "Australia" },
+      "description": "We test 20 real buying questions across ChatGPT, Google AI, Gemini and Perplexity and report, in plain English, whether your business appears, who appears instead, and what can be fixed. One-off audit with a written report and basic fixes included.",
+      "offers": { "@type": "Offer", "price": "590", "priceCurrency": "AUD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jsmglobal.xyz/" },
+        { "@type": "ListItem", "position": 2, "name": "AI Visibility Audit", "item": "https://jsmglobal.xyz/ai-visibility-audit.html" }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Mobile fix 2026-12-16: no element may force horizontal scrolling; header fits 360px -->
+  <style>
+    html, body { overflow-x: hidden; }
+    img, svg, video, iframe, table { max-width: 100%; }
+    @media (max-width: 480px) {
+      .nav-inner { padding: 10px 14px; gap: 10px; }
+      .brand { gap: 8px; min-width: 0; }
+      .brand-name { font-size: 15px; white-space: nowrap; }
+      .brand-sub { font-size: 9px; letter-spacing: 1px; }
+      .nav-links { gap: 10px; }
+      .nav-cta { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="40" height="40" style="width:40px;height:40px;flex:none;display:block" />
+      <span>
+        <span class="brand-name">JSM Global</span><br />
+        <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="/#apps">Our Apps</a>
+      <a href="digital-products.html">Digital Products</a>
+      <a href="/#services">Services</a>
+      <a href="cyber-security.html">Cyber Security</a>
+      <a href="/#standards">Our Standards</a>
+      <a href="/#about">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="contact.html">Get a Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<header class="hero">
+  <span class="hero-eyebrow">AI VISIBILITY AUDIT &middot; ONE-OFF SERVICE</span>
+  <h1>When customers ask AI about your industry, <span>does your business come up — or your competitors?</span></h1>
+  <p class="hero-sub">More Australians are asking ChatGPT, Google AI, Gemini and Perplexity who to buy from, book or call. Our AI Visibility Audit tests 20 real buying questions across all four platforms and shows you, in plain English, whether your business appears, who appears instead, and what can be fixed.</p>
+  <p class="hero-delivery">A$590 one-off. No subscription. No lock-in. One audit, one written report, basic fixes included.</p>
+  <div class="hero-ctas">
+    <a class="btn btn-teal" href="contact.html">Request your audit</a>
+    <a class="btn btn-ghost" href="mailto:support@jsmglobal.xyz">Email us</a>
+  </div>
+  <p class="hero-trust">Delivery timeframe is confirmed when you enquire — we agree the 20 questions with you before any testing starts.</p>
+</header>
+
+<!-- ── What's included ── -->
+<section id="included">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">What&rsquo;s Included</div>
+      <h2>One fixed-price audit</h2>
+      <p>One audit, one written report — here is exactly what the A$590 covers.</p>
+    </div>
+    <div class="services">
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h3>20 buying questions, agreed with you first</h3>
+        <p>The questions your customers actually ask AI when they are ready to buy, book or hire in your industry and area — for example &ldquo;best [service] near [suburb]&rdquo; or &ldquo;who should I call for&hellip;&rdquo;. We draft the list and confirm it with you before testing starts.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+        <h3>Tested across 4 AI platforms</h3>
+        <p>ChatGPT, Google AI, Gemini and Perplexity — each question asked the same way on each platform, under consistent conditions, with every answer recorded word for word and evidenced.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/></svg></div>
+        <h3>Competitor comparison</h3>
+        <p>For every question, we record whether your business appeared, whether a competitor appeared instead, and who is being recommended in your place.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+        <h3>A written report</h3>
+        <p>A plain-English scorecard and a question-by-question breakdown of what AI is telling your potential customers today — plus clear recommendations for next steps, labelled as recommendations.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></div>
+        <h3>Basic fixes included</h3>
+        <p>Where we find simple, correctable issues — for example incomplete or inconsistent business details across your public listings and website — we apply the basic fixes as part of the audit fee. Bigger work, if any is needed, is quoted separately, and only if you ask.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── How it works ── -->
+<section class="section-white" id="process">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">How It Works</div>
+      <h2>Four steps, no surprises</h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal>
+        <div class="step-num">1</div>
+        <h3>Enquire</h3>
+        <p>Send the enquiry form or email us with your business name, website and what you sell.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">2</div>
+        <h3>Agree the 20 questions</h3>
+        <p>We draft the 20 buying questions for your industry and area, and confirm them with you before testing starts.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">3</div>
+        <h3>We test</h3>
+        <p>Each question is asked on ChatGPT, Google AI, Gemini and Perplexity under consistent conditions, and every answer is logged and evidenced.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">4</div>
+        <h3>You get the report</h3>
+        <p>Scorecard, question-by-question results, competitor comparison, the basic fixes we applied, and clear recommendations for next steps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Who it's for / cost / honest expectations ── -->
+<section id="details">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Details</div>
+      <h2>Who it&rsquo;s for — and what it costs</h2>
+    </div>
+    <div class="services">
+      <div class="svc-card" data-reveal>
+        <h3>Who it&rsquo;s for</h3>
+        <p>Australian businesses that get customers from search and word of mouth — trades, clinics, professional services, local retail, hospitality and service businesses. Especially owners who keep hearing &ldquo;I found you on ChatGPT&rdquo; from some customers, and wonder how many others were sent to a competitor.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <h3>What it costs</h3>
+        <p><strong>A$590 one-off.</strong> That is the full price for the audit, the written report and the basic fixes described above. There is no ongoing fee, because there is no ongoing product — if you would like a fresh audit later, you can book another one.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <h3>Honest expectations</h3>
+        <p>We cannot guarantee that your business will appear in AI answers, move up in any ranking, or gain customers from an audit — no one can honestly promise that. Basic fixes address simple, correctable issues we find; they may help AI platforms describe your business more accurately, but outcomes are not guaranteed.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <h3>A snapshot, not a subscription</h3>
+        <p>This is a one-off audit, not a monitoring subscription or a software platform. AI platforms change their answers frequently and answers vary between users; your report reflects the answers recorded during your audit, evidenced question by question.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="section-white" id="faq">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">FAQ</div>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" data-reveal>
+        <summary>Is this a subscription?</summary>
+        <div class="faq-answer"><p>No. It is a one-off audit for a one-off fee of A$590. There is no platform to log into and no ongoing monitoring product.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Which AI platforms do you test?</summary>
+        <div class="faq-answer"><p>ChatGPT, Google AI, Gemini and Perplexity — the four your customers are most likely to ask.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Where do the 20 questions come from?</summary>
+        <div class="faq-answer"><p>We draft them from your industry, services and service area, then confirm the final list with you before testing, so the audit tests what your buyers actually ask.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>What are the &ldquo;basic fixes&rdquo;?</summary>
+        <div class="faq-answer"><p>Simple corrections to your public business information — for example inconsistent names, addresses, categories or service descriptions across your listings and website. If we find something bigger, we will tell you in the report; fixing it is quoted separately and only done with your approval.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Will this get my business recommended by ChatGPT?</summary>
+        <div class="faq-answer"><p>We can&rsquo;t promise that, and you should be wary of anyone who does. The audit shows you where you stand, who is being recommended instead, what we fixed, and what we would recommend next.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>How do I pay and get started?</summary>
+        <div class="faq-answer"><p>Send the enquiry form or email support@jsmglobal.xyz and we will confirm the details and payment arrangements before any work starts. The delivery timeframe is confirmed at enquiry.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA band ── -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-band" data-reveal>
+      <h2>Not sure what AI says about your business? Find out.</h2>
+      <p>One audit, one written report, basic fixes included — A$590 one-off, no subscription.</p>
+      <a class="btn btn-teal" href="contact.html">Request your audit</a>
+      <p class="cta-contact">Prefer email? <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a></p>
+    </div>
+    <p class="page-date">Last updated: 16 December 2026</p>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="/">
+          <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="40" height="40" style="width:40px;height:40px;flex:none;display:block" />
+          <span>
+            <span class="brand-name">JSM Global</span><br />
+            <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+          </span>
+        </a>
+        <p>Focused Australian apps for citizenship, professional exams, migration planning and licence preparation.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Apps</h4>
+        <a href="/#apps">ACE — Aus Citizenship</a>
+        <a href="/#apps">PharmaPass AU</a>
+        <a href="/#migrate">MigrateAU</a>
+        <a href="/#apps">Forklift Licence Test Prep AU</a>
+        <a href="/digital-products.html">Digital Products &amp; Templates</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/ace-privacy.html">ACE Privacy Policy</a>
+        <a href="/pharmapass-privacy.html">PharmaPass AU Privacy Policy</a>
+        <a href="/pharmapass-terms.html">PharmaPass AU Terms</a>
+        <a href="/forklift-privacy.html">Forklift Privacy Policy</a>
+        <a href="/forklift-terms.html">Forklift Terms</a>
+        <a href="/australia-migration-guide-privacy.html">MigrateAU Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/#about">About JSM Global</a>
+        <a href="/#services">Our Services</a>
+        <a href="ai-visibility-audit.html">AI Visibility Audit</a>
+        <a href="cyber-security.html">Cyber Security Services</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 JSM Global Pty Ltd · ABN 42 692 719 789</span>
+      <span>Independent apps — not affiliated with the Australian Government.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal — skipped entirely for reduced-motion users; content is
+  // visible without JS because the hidden state requires the html.js class
+  // AND this observer to have run (elements start visible if JS fails after
+  // the class is added only when IntersectionObserver exists).
+  (function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var items = document.querySelectorAll('[data-reveal]');
+    if (reduce || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('revealed'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+    document.addEventListener('focusin', function (e) {
+      var el = e.target.closest ? e.target.closest('[data-reveal]') : null;
+      if (el) { el.classList.add('revealed'); io.unobserve(el); }
+    });
+  })();
+</script>
+</body>
+</html>

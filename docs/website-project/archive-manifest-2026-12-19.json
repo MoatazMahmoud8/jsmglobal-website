@@ -1,0 +1,2237 @@
+[
+ {
+  "dest": "goal/GOAL.md",
+  "bytes": 495,
+  "md5": "0be8c8b0a4a475f7a409c8a18e805583"
+ },
+ {
+  "dest": "goal/crons/monthly/jsm-website-monthly-audit__monthly@1-09:02:11_user_current.md",
+  "bytes": 7658,
+  "md5": "8afb98656b10411277d98e19bcc702eb"
+ },
+ {
+  "dest": "goal/files/logos/LOGO-AUDIT-2026-12-13.md",
+  "bytes": 6617,
+  "md5": "83594b1fb82f5e9ba2d7b504f6ed6267"
+ },
+ {
+  "dest": "goal/files/logos/app-icons-website-ready/ace-concept3-approved-direction-512.png",
+  "bytes": 22549,
+  "md5": "ef2fcb04e524153975607310da826504"
+ },
+ {
+  "dest": "goal/files/logos/app-icons-website-ready/ace-current-store-compass-512.png",
+  "bytes": 347848,
+  "md5": "554790177ebc9508e3733ed461c035f4"
+ },
+ {
+  "dest": "goal/files/logos/app-icons-website-ready/amg-migrateau-store-512.png",
+  "bytes": 23146,
+  "md5": "0ee534f604fa75f56cd18c96bec7fa38"
+ },
+ {
+  "dest": "goal/files/logos/app-icons-website-ready/bandello-rising-steps-store-512.png",
+  "bytes": 132106,
+  "md5": "e929ec9398966ccdb077b065e948019e"
+ },
+ {
+  "dest": "goal/files/logos/app-icons-website-ready/forklift-from-aab-192-upscaled-512.png",
+  "bytes": 46568,
+  "md5": "43d73818d0434e175b860732be82b2ad"
+ },
+ {
+  "dest": "goal/files/logos/app-icons-website-ready/pharmapass-fixed-master-512.png",
+  "bytes": 22497,
+  "md5": "c404a9f74d0591e4f0f9913a8b4530c3"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-a-monogram-navy-teal-avatar-512.png",
+  "bytes": 62408,
+  "md5": "64fa8fdb570856baede0a0b71aef284f"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-a-monogram-navy-teal.png",
+  "bytes": 197196,
+  "md5": "2254bcad7caf863066967f34b89113b3"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-a-monogram-navy-teal.webp",
+  "bytes": 87942,
+  "md5": "94ada34050dbebdc01b41905877438cb"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-b-steps-globe-light-avatar-512.png",
+  "bytes": 124640,
+  "md5": "0db70e47d48269dcc625af25ae319ae3"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-b-steps-globe-light.png",
+  "bytes": 396278,
+  "md5": "3a6206c8250ca1b055ddca1abed3d863"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-b-steps-globe-light.webp",
+  "bytes": 134024,
+  "md5": "9e133a6a4e6fdbbe03519a6648049614"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-c-gold-emblem-dark-avatar-512.png",
+  "bytes": 129928,
+  "md5": "75bc39add15d6d69edc348a670e314e9"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-c-gold-emblem-dark.png",
+  "bytes": 394928,
+  "md5": "7d1763ebe4371bc666f1a5b251bb3518"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/concept-c-gold-emblem-dark.webp",
+  "bytes": 138762,
+  "md5": "566d89651b270d23aa00a4afc7086b35"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/media-generation-premium-professional-logo-design-flat-ve-1797142717.json",
+  "bytes": 402,
+  "md5": "bcdf782d294b0f93244e37e9445f1a94"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/media-generation-professional-corporate-logo-design-flat-1797142717.json",
+  "bytes": 402,
+  "md5": "7558612bfff4af179a952bbb16e398f5"
+ },
+ {
+  "dest": "goal/files/logos/jsm-concepts/media-generation-professional-corporate-logo-design-flat-1797142718.json",
+  "bytes": 402,
+  "md5": "96b796e28607320e4abf7daff9051ae0"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/BRAND-NOTE.md",
+  "bytes": 4214,
+  "md5": "6849faff31f0c8fa4a00a6b537bf167a"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/build_pack.py",
+  "bytes": 6068,
+  "md5": "2d1311014552690271752d060e77264f"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/favicon-16.png",
+  "bytes": 760,
+  "md5": "3a3dada65b3b939ca65ca11d2c9d6600"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/favicon-180.png",
+  "bytes": 11006,
+  "md5": "39c04c660707525eea558529d20a20cf"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/favicon-32.png",
+  "bytes": 1753,
+  "md5": "54e4420d8920c547ab02b7c08f7cf75c"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/favicon-48.png",
+  "bytes": 2665,
+  "md5": "11b96c4aea843fa4a9c888e5f431005f"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/favicon.ico",
+  "bytes": 5232,
+  "md5": "27d3bc931f506e631dc9fd89c259dad6"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-avatar-navy-1024.png",
+  "bytes": 32983,
+  "md5": "3f9ec135d916f777ed0e2761dd499c74"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-avatar-navy-512.png",
+  "bytes": 14536,
+  "md5": "c57c1b866e8e0e300aa0af8b1472a3e9"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-black-1024.png",
+  "bytes": 17262,
+  "md5": "3720c9d5b946ca290460b88054f30995"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-black-1024.webp",
+  "bytes": 8276,
+  "md5": "75b3457f61bb02cc4373cd89e31f2271"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-black-512.png",
+  "bytes": 7900,
+  "md5": "9ebaa8364b22be5c22c111cd5d0fe1c8"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-black-512.webp",
+  "bytes": 4020,
+  "md5": "ad436f2aa42733b7c0bfcd02ce29f456"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-black.svg",
+  "bytes": 4273,
+  "md5": "0fd8a68275da2bc8487c837dad70ef31"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-navy-1024.png",
+  "bytes": 25616,
+  "md5": "68ea02e3014db24e7d53137f8a76bcbd"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-navy-1024.webp",
+  "bytes": 15240,
+  "md5": "8e915840c6557c6f5d2cb7658e092ee8"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-navy-512.png",
+  "bytes": 12274,
+  "md5": "4afabcc55f153df312287ea1f9d0fe35"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-navy-512.webp",
+  "bytes": 7700,
+  "md5": "8f04fce21ec2ee0f3b020a66014732e9"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-navy.svg",
+  "bytes": 4273,
+  "md5": "857ab2722e56e358e61fb11e4742e514"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-white-1024.png",
+  "bytes": 19620,
+  "md5": "bbf4de1f3551afdbb3bbfea62e6a0011"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-white-1024.webp",
+  "bytes": 8970,
+  "md5": "67a6692fe3a2d764f25865d661ea17fa"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-white-512.png",
+  "bytes": 9138,
+  "md5": "b05056466bf3db658e496287ac101634"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-white-512.webp",
+  "bytes": 4268,
+  "md5": "0c32ef4dd45f3c7e4717057fed352737"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-all-white.svg",
+  "bytes": 4273,
+  "md5": "69420a92a597e670d2485070dd727ce4"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-on-light-1024.png",
+  "bytes": 26808,
+  "md5": "63e691ecf5208210667629c047926667"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-on-light-1024.webp",
+  "bytes": 16468,
+  "md5": "27f39a2913ab5a8f317838c4272c30b3"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-on-light-512.png",
+  "bytes": 12840,
+  "md5": "00145811ef1704f7a4afb0267399fe2d"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-on-light-512.webp",
+  "bytes": 8362,
+  "md5": "6dd60d720db4bc64cda98225b377cbb9"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-on-light.svg",
+  "bytes": 4062,
+  "md5": "e2bc6bcb506d4dfd280cf981616a0d2a"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-primary-on-dark-1024.png",
+  "bytes": 21773,
+  "md5": "eb0759554484f413f4c31e1bf86df0b5"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-primary-on-dark-1024.webp",
+  "bytes": 11510,
+  "md5": "74292edbfa9474d7704331a66ea9fc27"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-primary-on-dark-512.png",
+  "bytes": 10381,
+  "md5": "7c97e630d334695766e4e1457aed5c9e"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-primary-on-dark-512.webp",
+  "bytes": 5770,
+  "md5": "63643dde0595f5e94a74feb58bc0bd53"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-global-logo-primary-on-dark.svg",
+  "bytes": 4062,
+  "md5": "8f88d21d69adbdd3e8f834ef269af0fe"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-black-1024.png",
+  "bytes": 20565,
+  "md5": "50b1aabdf3ca7521a6e30453810614ea"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-black-1024.webp",
+  "bytes": 8950,
+  "md5": "326b03bddb69be353558ad151f5c4a87"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-black-512.png",
+  "bytes": 8734,
+  "md5": "cd32f03541ccf2e15d5daf496487511d"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-black-512.webp",
+  "bytes": 4192,
+  "md5": "1ed9a07283d4fd3fa88394447e722195"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-black.svg",
+  "bytes": 859,
+  "md5": "a1ec1d18462924f77dcfe7e492ac6867"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-navy-1024.png",
+  "bytes": 27983,
+  "md5": "c4ce8eb173686c4955a39f03fb139a3e"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-navy-1024.webp",
+  "bytes": 15864,
+  "md5": "fda157838af62272f455e0b09cb07565"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-navy-512.png",
+  "bytes": 11985,
+  "md5": "e8bb34cda5f060a3c43b38199855658b"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-navy-512.webp",
+  "bytes": 7798,
+  "md5": "1fe2e36cc65a3c2b7bbab64055b66135"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-navy.svg",
+  "bytes": 859,
+  "md5": "80d704f0ffad3af5ccf92d6531334248"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-white-1024.png",
+  "bytes": 22838,
+  "md5": "eb40e01966fd411cef4ed078f35ee2f7"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-white-1024.webp",
+  "bytes": 9776,
+  "md5": "b739e67e225861972c7f7a4616defa29"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-white-512.png",
+  "bytes": 9664,
+  "md5": "75bc8222bf9c3d6da6537062b1881726"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-white-512.webp",
+  "bytes": 4580,
+  "md5": "bdf5c5e12f436fa740697f149121cb2a"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-all-white.svg",
+  "bytes": 859,
+  "md5": "3126cf0a7b0741d63f52539bf1a7fd00"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-on-light-1024.png",
+  "bytes": 30715,
+  "md5": "d8f5cefc10f6c9843ac69091c02344de"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-on-light-1024.webp",
+  "bytes": 18804,
+  "md5": "98216f12507e0f81c965639716b024c1"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-on-light-512.png",
+  "bytes": 12903,
+  "md5": "557b0e03fc5536eefbdc9d64e99c2796"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-on-light-512.webp",
+  "bytes": 9280,
+  "md5": "033a54ea0c1e252a09bf1475bec8a6dd"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-on-light.svg",
+  "bytes": 648,
+  "md5": "910c8e99c58914f87ef0534968731157"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-primary-on-dark-1024.png",
+  "bytes": 27830,
+  "md5": "829381590f8fd77c235f38aab9e2bca5"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-primary-on-dark-1024.webp",
+  "bytes": 15768,
+  "md5": "98f31dfcde2d8c064c6cd37c71db21b0"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-primary-on-dark-512.png",
+  "bytes": 11640,
+  "md5": "2d785705570d44877a4eec7c5dbfd562"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-primary-on-dark-512.webp",
+  "bytes": 7746,
+  "md5": "90bd13f265f2a91d25a0b4d27cee84bc"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/jsm-mark-primary-on-dark.svg",
+  "bytes": 648,
+  "md5": "3dc9e720ecb6d0a65775c62996bde1da"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/proof-sheet.png",
+  "bytes": 257636,
+  "md5": "0fe204b48474bb4bb22e7782100194c2"
+ },
+ {
+  "dest": "goal/files/logos/final-pack/slogan-proof.png",
+  "bytes": 80807,
+  "md5": "4e8a8f666a65b26f6ee709c659bf855b"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/TEAMS-VERDICT.md",
+  "bytes": 2476,
+  "md5": "e74f0928b2c4bc3b4682e695110039b4"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/b-original-reference.png",
+  "bytes": 357926,
+  "md5": "c12f40e0c2a654c72942662adb3a8e48"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/build_variants.py",
+  "bytes": 9871,
+  "md5": "1876f6571218d2407014c1bcfd198383"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/c-original-reference.png",
+  "bytes": 274757,
+  "md5": "dab83cb5f24194330fba049186bae7fc"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/comparison-sheet.png",
+  "bytes": 686401,
+  "md5": "9c49265c85a781fab428b494836b2e09"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/small-size-row.png",
+  "bytes": 37573,
+  "md5": "8a721a2a5507e0206c8d1962226b2c98"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v1-a-shape-a-colours-on-dark.png",
+  "bytes": 23362,
+  "md5": "1306a27511a549b3bce5554ca9474343"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v1-a-shape-a-colours-on-light.png",
+  "bytes": 23457,
+  "md5": "d16cc9f365330df519fd242365ce7012"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v2-a-shape-c-colours-on-dark.png",
+  "bytes": 21908,
+  "md5": "648aa21bacdbba28aea33f022357e70b"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v2-a-shape-c-colours-on-light.png",
+  "bytes": 23458,
+  "md5": "e91680879954f4b8178f0d3e221d547f"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v3-a-shape-fresh-colours-on-dark.png",
+  "bytes": 23407,
+  "md5": "f45d8a114d6affc5f2e237532f066647"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v3-a-shape-fresh-colours-on-light.png",
+  "bytes": 23421,
+  "md5": "14a39007e657ce559a7a655c6bc94886"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v4-b-shape-a-colours.png",
+  "bytes": 335887,
+  "md5": "eda9a8b0e40987b77a4aed13bc976ef9"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v5-c-shape-a-colours.png",
+  "bytes": 277640,
+  "md5": "cf5f94647e4652cf0bf0f448074e270a"
+ },
+ {
+  "dest": "goal/files/logos/variants-study/v6-b-shape-c-colours.png",
+  "bytes": 332694,
+  "md5": "fb8c26f07be1416e661932e2af6f03f0"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/SYMBOLIC-STUDY-NOTE.md",
+  "bytes": 2887,
+  "md5": "3a2bd98accb68bb48f68104722f54fed"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/TEAMS-VERDICT.md",
+  "bytes": 2043,
+  "md5": "0845bc566912b8c6a008daa844bcecbc"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/comparison-sheet.png",
+  "bytes": 334846,
+  "md5": "7af144c727720b644164c382455e8f08"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/media-generation-clean-flat-vector-style-corpor-0-44133099-742a-4ebf-8dc6-6a7ce9b44259.webp",
+  "bytes": 96138,
+  "md5": "4dd2e6cf1d4a2dec47a3f15a05a10c45"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/media-generation-clean-flat-vector-style-corpor-0-a5972c33-8fba-454c-bbb8-db438abbde56.webp",
+  "bytes": 86042,
+  "md5": "dab98c0f63cb6cfc24435c263bc1077b"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/media-generation-clean-flat-vector-style-corpor-0-be9cc204-0a56-4ba3-8914-3d7b767a65f2.webp",
+  "bytes": 82124,
+  "md5": "589c81059d09eb85b5bd3b757024afab"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/media-generation-clean-flat-vector-style-corpor-0-c7bf7b3b-7a08-411f-8d30-78b9bcf37d93.webp",
+  "bytes": 112288,
+  "md5": "b87af1f513af0daa8f2330af89507a6e"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/media-generation-clean-flat-vector-style-corporate-logo-d-1797144009.json",
+  "bytes": 402,
+  "md5": "dd4302673ffe7c98e29b61d069ea6c05"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/media-generation-clean-flat-vector-style-corporate-logo-d-1797144010.json",
+  "bytes": 402,
+  "md5": "0620432cf0437963238f841fd07d7209"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/s1-tick-steps.png",
+  "bytes": 180407,
+  "md5": "a120556ce88977d4a4a96351b18bf159"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/s2-australia-steps-path.png",
+  "bytes": 227114,
+  "md5": "f81f91fb14658de3fd6c32316befa4de"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/s3-guiding-star-arrow.png",
+  "bytes": 225679,
+  "md5": "3a1ac363d0ce49739b1e604d04ace763"
+ },
+ {
+  "dest": "goal/files/logos/symbolic-study/s4-doorway-threshold-steps.png",
+  "bytes": 352667,
+  "md5": "b2b604781ba8e68df8e351b42119766a"
+ },
+ {
+  "dest": "goal/files/ai-visibility-audit/AUDIT-METHODOLOGY-AND-REPORT-TEMPLATE.md",
+  "bytes": 7114,
+  "md5": "5f36fc6e59a6b73a93dabfd3b388765c"
+ },
+ {
+  "dest": "goal/files/ai-visibility-audit/INBOUND-ROUTE.md",
+  "bytes": 3160,
+  "md5": "bbf4e2edf7b6ce68472a8e5c5a2ee0c0"
+ },
+ {
+  "dest": "goal/files/ai-visibility-audit/SERVICE-PAGE-DRAFT.md",
+  "bytes": 6837,
+  "md5": "bd6a0d4aea321e2a70ee3df28deac2a5"
+ },
+ {
+  "dest": "goal/files/ai-visibility-audit/ai-visibility-audit-MOCK.html",
+  "bytes": 6717,
+  "md5": "16424fa40410daf1f1c8ffda0f205dfc"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/RELEASE-NOTE-2026-12-16.md",
+  "bytes": 3070,
+  "md5": "3ad6e66b5e72420fa0241b00e5ddd084"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/live-homepage-amg-desktop.png",
+  "bytes": 105541,
+  "md5": "1908eb2907ffd2f59db78fa1bcb4cf60"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/live-homepage-apps-desktop.png",
+  "bytes": 298771,
+  "md5": "d0c3155c45c444c9635aa6c547d7dbdd"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/live-homepage-apps-mobile.png",
+  "bytes": 133925,
+  "md5": "bc9529d280ce6ea310fa6332bb3a013a"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/live-homepage-cards2-desktop.png",
+  "bytes": 172984,
+  "md5": "8c5f973c1ffba6b78dccdd88ef51efb5"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/live-homepage-desktop.png",
+  "bytes": 193254,
+  "md5": "23af4fb088ba2ecd8be96760d6a2d82b"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/live-homepage-footer-desktop.png",
+  "bytes": 170792,
+  "md5": "85fa47e9bb9c67dc98c458089a57f70f"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/live-homepage-mobile.png",
+  "bytes": 112412,
+  "md5": "0cfef9470073f9c82480aad680dacf8b"
+ },
+ {
+  "dest": "goal/files/live-logo-swap/render-checks.json",
+  "bytes": 1447,
+  "md5": "84ed1a9ed1a9dfedf85a96aa156cda6c"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/FIX-NOTE-2026-12-16.md",
+  "bytes": 6158,
+  "md5": "2639e1e08b0f1aeeaa618372bffea5bd"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/live-amg-page-360.png",
+  "bytes": 99698,
+  "md5": "670c0c2ee471254f404f43cef78270e4"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/live-forklift-page-390.png",
+  "bytes": 95712,
+  "md5": "ab1b7f7b0262918b9cf2a5c8441653f9"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/live-home-360.png",
+  "bytes": 277108,
+  "md5": "b8c34ae1d2fbe9191bbaa2414fdf0a1a"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/live-home-390.png",
+  "bytes": 282130,
+  "md5": "41c6f39648a6eb99af1a4cb06d12eb7b"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/live-home-amg-390.png",
+  "bytes": 155096,
+  "md5": "36cc93490e8f7eb0a6e93c7657574337"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/live-home-amg-buttons-390.png",
+  "bytes": 140929,
+  "md5": "86afa22a5a6d552f4351929f4ce19b28"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/local-home-360.png",
+  "bytes": 277108,
+  "md5": "b8c34ae1d2fbe9191bbaa2414fdf0a1a"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/local-home-390.png",
+  "bytes": 282130,
+  "md5": "41c6f39648a6eb99af1a4cb06d12eb7b"
+ },
+ {
+  "dest": "goal/files/mobile-fix-2026-12-16/local-home-amg-390.png",
+  "bytes": 153500,
+  "md5": "3b1e25f705685ae042bb4b921146e3fd"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/CHECK-NOTE-2026-12-16.md",
+  "bytes": 3272,
+  "md5": "82fd50423d5fc8534093de0a5f999ec0"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/apple-touch-icon.png",
+  "bytes": 11006,
+  "md5": "39c04c660707525eea558529d20a20cf"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/bundles.html",
+  "bytes": 27103,
+  "md5": "bf7f437a118c04ffd7c16a05d34514fe"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/contact.html",
+  "bytes": 19254,
+  "md5": "9cf7e56aedae99fa945f5a64a2126643"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/cyber-security.html",
+  "bytes": 61542,
+  "md5": "63f987bbd5b6d0520c66d642d902fb32"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/dentready.html",
+  "bytes": 31011,
+  "md5": "af0e8a96e700b83a7591ffe3edc88113"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/digital-products.html",
+  "bytes": 66758,
+  "md5": "6bf2cc14efab791002010879978f6371"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/favicon-16.png",
+  "bytes": 760,
+  "md5": "3a3dada65b3b939ca65ca11d2c9d6600"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/favicon-32.png",
+  "bytes": 1753,
+  "md5": "54e4420d8920c547ab02b7c08f7cf75c"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/favicon.ico",
+  "bytes": 5232,
+  "md5": "27d3bc931f506e631dc9fd89c259dad6"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/index.html",
+  "bytes": 76557,
+  "md5": "7b3746e9548db2afe1ad9231e40c2828"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/ndis-budget-tracker.html",
+  "bytes": 22808,
+  "md5": "497f347f8f3f8adc62d4f61d8972f49b"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/review-replies-waitlist.html",
+  "bytes": 17223,
+  "md5": "57089052f2d1d6a8e8cc5b57452a9a1b"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/ace/index.html",
+  "bytes": 10201,
+  "md5": "32a502e67f3ba4c612bead6915786122"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/amg/index.html",
+  "bytes": 10280,
+  "md5": "fd9572fdc0cb7a80102524b2b10da4d8"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/pharmapass/index.html",
+  "bytes": 10400,
+  "md5": "96fe84452b3b5e6b9097bf9775250e12"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/forklift/index.html",
+  "bytes": 10892,
+  "md5": "9cc614a7aa003ae5f7273b20d2243246"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/dentready/index.html",
+  "bytes": 7673,
+  "md5": "cba871257c6ef4afae0c7416ecadca58"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/bandello/index.html",
+  "bytes": 7454,
+  "md5": "ccf856ac49290574628ec411485f7401"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/get/index.html",
+  "bytes": 1733,
+  "md5": "435dd21da20ad314b31c3975bcd6a190"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/images/jsm-mark-primary-on-dark-512.png",
+  "bytes": 11640,
+  "md5": "2d785705570d44877a4eec7c5dbfd562"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/images/apps/ace.png",
+  "bytes": 111379,
+  "md5": "588299ea8997de5a547debf47fadd11f"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/images/apps/amg.png",
+  "bytes": 11034,
+  "md5": "7bfe89d9326023f9592bfc3890f2458d"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/images/apps/forklift.png",
+  "bytes": 17842,
+  "md5": "19a6cbf78ddba77f6002d696beca187f"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/mirror/images/apps/pharmapass.png",
+  "bytes": 10795,
+  "md5": "57eb969678855847cc0e1a44cff52137"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/after-home-360-apps-section.png",
+  "bytes": 342727,
+  "md5": "c9aef2a495a74592227f716e2086d4fa"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/after-home-360-top.png",
+  "bytes": 112786,
+  "md5": "04a7bd55df99bd3f254deba890265bd7"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/after-home-390-top.png",
+  "bytes": 125079,
+  "md5": "3dd6698b968c6923e4f2915d8f088af0"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/contact-360-top.png",
+  "bytes": 58044,
+  "md5": "4303965564edb02c6bb125706780e3f5"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/cyber-360-top.png",
+  "bytes": 143513,
+  "md5": "0e0a623ba0eaebcd5b6bb284e1281c1d"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/dentready-360-top.png",
+  "bytes": 94777,
+  "md5": "d2bdc77aca0d0122df970b35b85e563f"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/home-360-hero-full.png",
+  "bytes": 210319,
+  "md5": "3b3fce8646a47a9858848335b3f1d631"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/home-360-top.png",
+  "bytes": 112786,
+  "md5": "04a7bd55df99bd3f254deba890265bd7"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/home-390-top.png",
+  "bytes": 125079,
+  "md5": "3dd6698b968c6923e4f2915d8f088af0"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/home-desktop-top.png",
+  "bytes": 190265,
+  "md5": "58046ccd4d1d795db87f1e5d668d27c6"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/shots/review-replies-360-top.png",
+  "bytes": 73097,
+  "md5": "acf3616e76d56ae919acc90f0a3a9c95"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/bundles.html",
+  "bytes": 27103,
+  "md5": "bf7f437a118c04ffd7c16a05d34514fe"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/contact.html",
+  "bytes": 19254,
+  "md5": "9cf7e56aedae99fa945f5a64a2126643"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/cyber-security.html",
+  "bytes": 61542,
+  "md5": "63f987bbd5b6d0520c66d642d902fb32"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/dentready.html",
+  "bytes": 31011,
+  "md5": "af0e8a96e700b83a7591ffe3edc88113"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/digital-products.html",
+  "bytes": 66758,
+  "md5": "6bf2cc14efab791002010879978f6371"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/index.html",
+  "bytes": 76557,
+  "md5": "7b3746e9548db2afe1ad9231e40c2828"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/ndis-budget-tracker.html",
+  "bytes": 22808,
+  "md5": "497f347f8f3f8adc62d4f61d8972f49b"
+ },
+ {
+  "dest": "goal/files/tip-banner-check-2026-12-16/fixed/review-replies-waitlist.html",
+  "bytes": 17223,
+  "md5": "57089052f2d1d6a8e8cc5b57452a9a1b"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/FIX-NOTE-2026-12-16.md",
+  "bytes": 2874,
+  "md5": "4e1c38236ab2d03d05cc3d50ee7644fd"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/cyber-security-360-header.png",
+  "bytes": 111743,
+  "md5": "1be4cb0dfb0dfffdcea970afbfad6fc1"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/home-360-header.png",
+  "bytes": 103900,
+  "md5": "2eff5e55561e3a2d4804cc15ecfd9c14"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/publish.py",
+  "bytes": 3038,
+  "md5": "e0681756e613ca622618eeac5b51bcc8"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/scan-results.json",
+  "bytes": 10450,
+  "md5": "a7f8235f55a7010d53afbd5101c5449a"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/scan.py",
+  "bytes": 2967,
+  "md5": "2a932e809337ab3385ca87eaec0108b0"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/shots.py",
+  "bytes": 1339,
+  "md5": "c5bc4829cddfb65fb88c94cf82197774"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/bundles.html",
+  "bytes": 27114,
+  "md5": "1a746f2df035f4e3b4b6895be82b28e8"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/contact.html",
+  "bytes": 19265,
+  "md5": "3e94645366ad0a1acf0e8a4f8f073fa1"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/cyber-security.html",
+  "bytes": 61553,
+  "md5": "d1da4ca24f67dd585bc8b553bc0d1896"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/dentready.html",
+  "bytes": 31011,
+  "md5": "af0e8a96e700b83a7591ffe3edc88113"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/digital-products.html",
+  "bytes": 66769,
+  "md5": "df86ad5238e84ad41c43ac634243d8c0"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/index.html",
+  "bytes": 76568,
+  "md5": "b6c9be12429a35c227b7765a20f4c70d"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/ndis-budget-tracker.html",
+  "bytes": 22819,
+  "md5": "d2743ddcddc40754ce4e0ed4faa1c0fe"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/work/review-replies-waitlist.html",
+  "bytes": 17223,
+  "md5": "57089052f2d1d6a8e8cc5b57452a9a1b"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/apple-touch-icon.png",
+  "bytes": 11006,
+  "md5": "39c04c660707525eea558529d20a20cf"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/bundles.html",
+  "bytes": 27114,
+  "md5": "1a746f2df035f4e3b4b6895be82b28e8"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/contact.html",
+  "bytes": 19265,
+  "md5": "3e94645366ad0a1acf0e8a4f8f073fa1"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/cyber-security.html",
+  "bytes": 61553,
+  "md5": "d1da4ca24f67dd585bc8b553bc0d1896"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/dentready.html",
+  "bytes": 31011,
+  "md5": "af0e8a96e700b83a7591ffe3edc88113"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/digital-products.html",
+  "bytes": 66769,
+  "md5": "df86ad5238e84ad41c43ac634243d8c0"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/favicon-16.png",
+  "bytes": 760,
+  "md5": "3a3dada65b3b939ca65ca11d2c9d6600"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/favicon-32.png",
+  "bytes": 1753,
+  "md5": "54e4420d8920c547ab02b7c08f7cf75c"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/favicon.ico",
+  "bytes": 5232,
+  "md5": "27d3bc931f506e631dc9fd89c259dad6"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/index.html",
+  "bytes": 76568,
+  "md5": "b6c9be12429a35c227b7765a20f4c70d"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/ndis-budget-tracker.html",
+  "bytes": 22819,
+  "md5": "d2743ddcddc40754ce4e0ed4faa1c0fe"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/review-replies-waitlist.html",
+  "bytes": 17223,
+  "md5": "57089052f2d1d6a8e8cc5b57452a9a1b"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/ace/index.html",
+  "bytes": 10201,
+  "md5": "32a502e67f3ba4c612bead6915786122"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/amg/index.html",
+  "bytes": 10280,
+  "md5": "fd9572fdc0cb7a80102524b2b10da4d8"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/pharmapass/index.html",
+  "bytes": 10400,
+  "md5": "96fe84452b3b5e6b9097bf9775250e12"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/forklift/index.html",
+  "bytes": 10892,
+  "md5": "9cc614a7aa003ae5f7273b20d2243246"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/dentready/index.html",
+  "bytes": 7673,
+  "md5": "cba871257c6ef4afae0c7416ecadca58"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/bandello/index.html",
+  "bytes": 7454,
+  "md5": "ccf856ac49290574628ec411485f7401"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/get/index.html",
+  "bytes": 1733,
+  "md5": "435dd21da20ad314b31c3975bcd6a190"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/images/jsm-mark-primary-on-dark-512.png",
+  "bytes": 11640,
+  "md5": "2d785705570d44877a4eec7c5dbfd562"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/images/apps/ace.png",
+  "bytes": 111379,
+  "md5": "588299ea8997de5a547debf47fadd11f"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/images/apps/amg.png",
+  "bytes": 11034,
+  "md5": "7bfe89d9326023f9592bfc3890f2458d"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/images/apps/forklift.png",
+  "bytes": 17842,
+  "md5": "19a6cbf78ddba77f6002d696beca187f"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/mirror/images/apps/pharmapass.png",
+  "bytes": 10795,
+  "md5": "57eb969678855847cc0e1a44cff52137"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/bundles.html",
+  "bytes": 27114,
+  "md5": "1a746f2df035f4e3b4b6895be82b28e8"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/contact.html",
+  "bytes": 19265,
+  "md5": "3e94645366ad0a1acf0e8a4f8f073fa1"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/cyber-security.html",
+  "bytes": 61553,
+  "md5": "d1da4ca24f67dd585bc8b553bc0d1896"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/dentready.html",
+  "bytes": 31011,
+  "md5": "af0e8a96e700b83a7591ffe3edc88113"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/digital-products.html",
+  "bytes": 66769,
+  "md5": "df86ad5238e84ad41c43ac634243d8c0"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/index.html",
+  "bytes": 76568,
+  "md5": "b6c9be12429a35c227b7765a20f4c70d"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/ndis-budget-tracker.html",
+  "bytes": 22819,
+  "md5": "d2743ddcddc40754ce4e0ed4faa1c0fe"
+ },
+ {
+  "dest": "goal/files/header-cta-fix-2026-12-16/livecheck/review-replies-waitlist.html",
+  "bytes": 17223,
+  "md5": "57089052f2d1d6a8e8cc5b57452a9a1b"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/LAUNCH-NOTE.md",
+  "bytes": 4301,
+  "md5": "4c33fc05016a2da1bff37c0beff90ddc"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/ai-audit-desktop.png",
+  "bytes": 280106,
+  "md5": "d983bad732deeadcc7c6aa37f120c796"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/ai-audit-mobile-390.png",
+  "bytes": 151187,
+  "md5": "ba500bf0435cd1e4e4769418da317621"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/home-mobile-360.png",
+  "bytes": 108685,
+  "md5": "ebe4faa5ce45cf58e95726153631f51a"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/home-services-desktop.png",
+  "bytes": 132970,
+  "md5": "738ec6cc67a60d60c2b8cd7135cfe75d"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/home-services-mobile-390.png",
+  "bytes": 59093,
+  "md5": "edb9af9745b78befa7fb1aa0f371ea96"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/pre-ai-audit-desktop.png",
+  "bytes": 280265,
+  "md5": "4695381f4157e2e376e5cd34aaeb83e7"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/pre-ai-audit-mobile-390.png",
+  "bytes": 150960,
+  "md5": "90624cbd247fc01a5f157f5ca10027a3"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/pre-home-mobile-360.png",
+  "bytes": 108685,
+  "md5": "ebe4faa5ce45cf58e95726153631f51a"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/pre-home-services-desktop.png",
+  "bytes": 133275,
+  "md5": "d15ef5ea411a38b551c85339842979ca"
+ },
+ {
+  "dest": "goal/files/services-launch-2026-12-16/pre-home-services-mobile-390.png",
+  "bytes": 58200,
+  "md5": "a3b59f0e19186936367a1b0aa3301cfe"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/NOTE.md",
+  "bytes": 2515,
+  "md5": "e0504810830243a2cf0edb66eeace55a"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/check.py",
+  "bytes": 3999,
+  "md5": "a078e6dccba38327d4cad31731a98745"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/live-checks.json",
+  "bytes": 1174,
+  "md5": "858281b25316b5d143b6862820c61f9c"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/live-home-360-services.png",
+  "bytes": 72069,
+  "md5": "359d509fdee393245c03f734e23ee94b"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/live-home-360-top.png",
+  "bytes": 109160,
+  "md5": "1db88b741e393982b85badae11787ec3"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/live-home-desktop-hero-services.png",
+  "bytes": 221778,
+  "md5": "5dc57a022f753ceab46ff178f10c6629"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/pre-checks.json",
+  "bytes": 1174,
+  "md5": "858281b25316b5d143b6862820c61f9c"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/pre-home-360-services.png",
+  "bytes": 72069,
+  "md5": "359d509fdee393245c03f734e23ee94b"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/pre-home-360-top.png",
+  "bytes": 109160,
+  "md5": "1db88b741e393982b85badae11787ec3"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/pre-home-desktop-hero-services.png",
+  "bytes": 221778,
+  "md5": "5dc57a022f753ceab46ff178f10c6629"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/work/bundles.html",
+  "bytes": 27190,
+  "md5": "b3741b09a35ad55d7b1daaf8506f0ac6"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/work/contact.html",
+  "bytes": 19341,
+  "md5": "4442844da3540f6f3319f597e99130b0"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/work/cyber-security.html",
+  "bytes": 61593,
+  "md5": "05a8760aaa276c302e731b4513b362e2"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/work/digital-products.html",
+  "bytes": 66845,
+  "md5": "835238fcd3fcfe38c05dac4fd85cd4ba"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/work/index.html",
+  "bytes": 80964,
+  "md5": "14eb924838e0c871b93c6c16d7c0ea3d"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/work/ndis-budget-tracker.html",
+  "bytes": 22895,
+  "md5": "4c58d2edeedbd1c28562cd873b3feaf2"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/CNAME",
+  "bytes": 14,
+  "md5": "322467c95f3814efc36eb5f3dddb9174"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/ace-privacy.html",
+  "bytes": 10936,
+  "md5": "f8327fc871f38918e251bfc8ddac79ad"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/ai-visibility-audit.html",
+  "bytes": 34533,
+  "md5": "ec622068b33c8c430606355525ba64cf"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/apple-touch-icon.png",
+  "bytes": 11006,
+  "md5": "39c04c660707525eea558529d20a20cf"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/australia-migration-guide-privacy.html",
+  "bytes": 13117,
+  "md5": "e2faf516a26cb497b08ef84c1770416d"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/bundles.html",
+  "bytes": 27190,
+  "md5": "b3741b09a35ad55d7b1daaf8506f0ac6"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/contact.html",
+  "bytes": 19341,
+  "md5": "4442844da3540f6f3319f597e99130b0"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/cyber-security.html",
+  "bytes": 61593,
+  "md5": "05a8760aaa276c302e731b4513b362e2"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/dentready-privacy.html",
+  "bytes": 5951,
+  "md5": "0605c907d196a39a0c850c63b356bff1"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/dentready-terms.html",
+  "bytes": 7352,
+  "md5": "85b27c198975f3b6c7846b8d1a4a0f98"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/dentready.html",
+  "bytes": 31011,
+  "md5": "af0e8a96e700b83a7591ffe3edc88113"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/digital-products.html",
+  "bytes": 66845,
+  "md5": "835238fcd3fcfe38c05dac4fd85cd4ba"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/favicon-16.png",
+  "bytes": 760,
+  "md5": "3a3dada65b3b939ca65ca11d2c9d6600"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/favicon-32.png",
+  "bytes": 1753,
+  "md5": "54e4420d8920c547ab02b7c08f7cf75c"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/favicon-48.png",
+  "bytes": 2665,
+  "md5": "11b96c4aea843fa4a9c888e5f431005f"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/favicon.ico",
+  "bytes": 5232,
+  "md5": "27d3bc931f506e631dc9fd89c259dad6"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/forklift-privacy.html",
+  "bytes": 6434,
+  "md5": "813203b1884ea6f6aa07891ce2ce9455"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/forklift-terms.html",
+  "bytes": 7240,
+  "md5": "05dfbe3b33c233639f6d3a1bcff11887"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/index.html",
+  "bytes": 80964,
+  "md5": "14eb924838e0c871b93c6c16d7c0ea3d"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/migration-privacy.html",
+  "bytes": 13101,
+  "md5": "4413dac310e023a1c168bbd01d98de53"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/migration-terms.html",
+  "bytes": 10575,
+  "md5": "1816594e6c490cbc5262aae278fa4649"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/ndis-budget-tracker.html",
+  "bytes": 22895,
+  "md5": "4c58d2edeedbd1c28562cd873b3feaf2"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/pharmapass-privacy.html",
+  "bytes": 6925,
+  "md5": "40753c665008dfd706e0508827ca57c3"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/pharmapass-terms.html",
+  "bytes": 8170,
+  "md5": "8a89b1bd4f9717e794a52710619aae81"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/review-replies-waitlist.html",
+  "bytes": 17223,
+  "md5": "57089052f2d1d6a8e8cc5b57452a9a1b"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/robots.txt",
+  "bytes": 111,
+  "md5": "b63367f3829467b1334504077ef94ab9"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/sitemap.xml",
+  "bytes": 1765,
+  "md5": "0c6bd2082500bc4aa878a0e52ded1791"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/images/jsm-mark-primary-on-dark-512.png",
+  "bytes": 11640,
+  "md5": "2d785705570d44877a4eec7c5dbfd562"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/images/apps/ace.png",
+  "bytes": 111379,
+  "md5": "588299ea8997de5a547debf47fadd11f"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/images/apps/amg.png",
+  "bytes": 11034,
+  "md5": "7bfe89d9326023f9592bfc3890f2458d"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/images/apps/forklift.png",
+  "bytes": 17842,
+  "md5": "19a6cbf78ddba77f6002d696beca187f"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/images/apps/pharmapass.png",
+  "bytes": 10795,
+  "md5": "57eb969678855847cc0e1a44cff52137"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/ace/index.html",
+  "bytes": 10201,
+  "md5": "32a502e67f3ba4c612bead6915786122"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/ace-app/dkt-privacy.html",
+  "bytes": 11097,
+  "md5": "98cece6d9b570275111efa40d101dc68"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/ace-app/privacy.html",
+  "bytes": 9554,
+  "md5": "e6b0e9f3625e72922cefe779b179c40e"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/amg/index.html",
+  "bytes": 10280,
+  "md5": "fd9572fdc0cb7a80102524b2b10da4d8"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/bandello/index.html",
+  "bytes": 7454,
+  "md5": "ccf856ac49290574628ec411485f7401"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/dentready/index.html",
+  "bytes": 7673,
+  "md5": "cba871257c6ef4afae0c7416ecadca58"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/forklift/index.html",
+  "bytes": 10892,
+  "md5": "9cc614a7aa003ae5f7273b20d2243246"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/get/index.html",
+  "bytes": 1733,
+  "md5": "435dd21da20ad314b31c3975bcd6a190"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/landing-archive/index.html",
+  "bytes": 17130,
+  "md5": "9a23c808251d682f105077b307d03ea6"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/landing-archive/migration-privacy.html",
+  "bytes": 10203,
+  "md5": "d06845e36ff7e16965f5a3e4515456ac"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/pharmapass/index.html",
+  "bytes": 10400,
+  "md5": "96fe84452b3b5e6b9097bf9775250e12"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/selectpath/delete-data/index.html",
+  "bytes": 5591,
+  "md5": "65067b0676e26d40aceef2c4c05f98f5"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/selectpath/privacy/index.html",
+  "bytes": 16977,
+  "md5": "08f0b2abfc6302b7cd254c2cbde8c574"
+ },
+ {
+  "dest": "goal/files/services-on-top-2026-12-16/mirror/selectpath/terms/index.html",
+  "bytes": 16037,
+  "md5": "549781a4fc2b798d789d41b50977b8d6"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/POLISH-NOTE.md",
+  "bytes": 9941,
+  "md5": "ea90cc6c2ccee96589c3e4ba70984c0e"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/after-ai-audit-desktop.png",
+  "bytes": 276009,
+  "md5": "049b0141e8ba839e670064f261821a94"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/after-contact-mobile-390.png",
+  "bytes": 76574,
+  "md5": "3fd6c737bde55416510c2ff4f1430b2d"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/after-cyber-desktop.png",
+  "bytes": 236796,
+  "md5": "8ca7732c87121f516da511d2934add6b"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/after-cyber-mobile-390.png",
+  "bytes": 101512,
+  "md5": "698572c8a44bffe6d4a671f80b7b513e"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/after-home-desktop.png",
+  "bytes": 222272,
+  "md5": "877e7063cd8230493cbf472d0c04d117"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/after-home-mobile-390.png",
+  "bytes": 111465,
+  "md5": "d165a1950c7bf736c4019b4b8bd2727b"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/after-home-mobile-menu-open-390.png",
+  "bytes": 46570,
+  "md5": "0c150bc20e78f2431b3ab115fb9ac784"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/before-cyber-mobile-390.png",
+  "bytes": 121911,
+  "md5": "0d45140866630122ba00ac7f96ea54fd"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/before-home-desktop.png",
+  "bytes": 221778,
+  "md5": "5dc57a022f753ceab46ff178f10c6629"
+ },
+ {
+  "dest": "goal/files/teams-polish-2026-12-16/before-home-mobile-390.png",
+  "bytes": 111758,
+  "md5": "9bc0b72bc1807bb8216109788575c653"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/01-palette-current.png",
+  "bytes": 228746,
+  "md5": "1be9d4115f9d3f942b0252a093b348de"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/01-palette-proposed.png",
+  "bytes": 233510,
+  "md5": "aea32c3090f69b0dc315cf6fbdc6da12"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/02-certs-current.png",
+  "bytes": 462949,
+  "md5": "341789ff82a04cef43bc0565f6efb8a6"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/02-certs-lightened.png",
+  "bytes": 164112,
+  "md5": "bcaaeb6476765685dd65feb5bbbb5de0"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/03-gst-wordings.png",
+  "bytes": 59912,
+  "md5": "c145d3e30f4c1dca15eeaf649a007f49"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/03-pricing-layout.png",
+  "bytes": 314908,
+  "md5": "f2847deb624445e8e8f831a9e3a06ea1"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/04-footer-current.png",
+  "bytes": 65567,
+  "md5": "3f4eb8b737616d3ef554ea4083c29e4e"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/04-footer-social.png",
+  "bytes": 71799,
+  "md5": "2cb1d7b853b5c15c3d4cbaff526cf166"
+ },
+ {
+  "dest": "goal/files/decision-pack-2026-12-17/05-form-diagram.png",
+  "bytes": 108625,
+  "md5": "c5303b4288109c0037990fadeee294fd"
+ },
+ {
+  "dest": "goal/files/price-gst-fix-2026-12-17/RELEASE-NOTE-2026-12-17.md",
+  "bytes": 2807,
+  "md5": "0b3fa2caa7120587c68eb4a4a3bce7e4"
+ },
+ {
+  "dest": "goal/files/price-gst-fix-2026-12-17/live-audit-hero-price.png",
+  "bytes": 266280,
+  "md5": "d2055fa9b02dd65c4d3b4240bb56dc9c"
+ },
+ {
+  "dest": "goal/files/price-gst-fix-2026-12-17/live-home-services-card.png",
+  "bytes": 120885,
+  "md5": "848dbdee271a7e7637fce5e31a1daccd"
+ },
+ {
+  "dest": "goal/files/cloud-waste-launch-2026-12-17/RELEASE-NOTE-2026-12-17.md",
+  "bytes": 3854,
+  "md5": "3d6d3a1f69e461a8edc6f70e841041cd"
+ },
+ {
+  "dest": "goal/files/cloud-waste-launch-2026-12-17/live-desktop-hero.png",
+  "bytes": 244054,
+  "md5": "12da023610af53241a8011cf97732c10"
+ },
+ {
+  "dest": "goal/files/cloud-waste-launch-2026-12-17/live-home-services-card.png",
+  "bytes": 221265,
+  "md5": "659727946ce6af0c3b9db89eaba627d6"
+ },
+ {
+  "dest": "goal/files/cloud-waste-launch-2026-12-17/live-mobile-390.png",
+  "bytes": 132270,
+  "md5": "fb3b174f5a2c58485f88514e39d37a4e"
+ },
+ {
+  "dest": "goal/audit-logs/audit-2026-12-13.md",
+  "bytes": 5501,
+  "md5": "6239768c1bced42e893546a335fa77cf"
+ },
+ {
+  "dest": "cloud-waste/access-howto.md",
+  "bytes": 11601,
+  "md5": "89b517d97a4f55ad7ae4a92a832b5107"
+ },
+ {
+  "dest": "cloud-waste/email-contacts.md",
+  "bytes": 9136,
+  "md5": "7d9395f5941870694a77f109d556aee6"
+ },
+ {
+  "dest": "cloud-waste/email-outreach-draft.md",
+  "bytes": 5707,
+  "md5": "34f9fbbf05e8a676842114da4e66eff7"
+ },
+ {
+  "dest": "cloud-waste/first-batch-candidates-v2.md",
+  "bytes": 26862,
+  "md5": "ff9cbee154bab7ad57290e9088071028"
+ },
+ {
+  "dest": "cloud-waste/first-batch-candidates.md",
+  "bytes": 25454,
+  "md5": "35bb67168e09ac2b4a66a56f66432e81"
+ },
+ {
+  "dest": "cloud-waste/linkedin-pack.md",
+  "bytes": 5225,
+  "md5": "f3900f47f97e061e897719a69622ee1c"
+ },
+ {
+  "dest": "cloud-waste/review-aws.md",
+  "bytes": 24399,
+  "md5": "0f7010688b8e09ab0640e5d4129c513d"
+ },
+ {
+  "dest": "cloud-waste/review-cloud.md",
+  "bytes": 24626,
+  "md5": "4eae2235a2e79178db696f5b9f2bf0d0"
+ },
+ {
+  "dest": "cloud-waste/review-devops.md",
+  "bytes": 30358,
+  "md5": "0265d9019a6bfd0d3c85aa400b5d40db"
+ },
+ {
+  "dest": "cloud-waste/review-technical.md",
+  "bytes": 25653,
+  "md5": "6f456fb65d962eb62ae8c95c0f847cbc"
+ },
+ {
+  "dest": "cloud-waste/service-page-draft.md",
+  "bytes": 11821,
+  "md5": "fc6a44d79c39cf025f1deb275f412e0b"
+ },
+ {
+  "dest": "cloud-waste/target-spec.md",
+  "bytes": 6575,
+  "md5": "8b46e6e4936b1cf9243f65f931bc6bea"
+ },
+ {
+  "dest": "cloud-waste/team-review.md",
+  "bytes": 117077,
+  "md5": "a3689abd14e5398d63b5867e364b1be0"
+ },
+ {
+  "dest": "cloud-waste/cloud-waste-fix-sprint-feasibility-2026-12-17.md",
+  "bytes": 8063,
+  "md5": "85aba70ed50651bc08bcc6caba2ef3aa"
+ },
+ {
+  "dest": "jsm-website-reports/AMG-DUPLICATE-PRIVACY-FIX-REPORT-2026-12-07.md",
+  "bytes": 4312,
+  "md5": "e18dd5ecba20c7627cfefbf249ecee4b"
+ },
+ {
+  "dest": "jsm-website-reports/CLEANUP-REPORT.md",
+  "bytes": 11322,
+  "md5": "5a95631ff18dbf3d08b97dbea09b1c26"
+ },
+ {
+  "dest": "jsm-website-reports/FIX-REPORT.md",
+  "bytes": 5597,
+  "md5": "61383387c310c5c47c83c1bf7ee12d0e"
+ },
+ {
+  "dest": "jsm-website-reports/MERCHANT-FIX-RELEASE-2026-12-10.md",
+  "bytes": 5667,
+  "md5": "2bd7d78b7d018f763fb60df2d94a6be9"
+ },
+ {
+  "dest": "jsm-website-reports/MERCHANT-LISTINGS-AUDIT-2026-12-10.md",
+  "bytes": 97930,
+  "md5": "6f4f4e2e8e67bfcdfc110408076941e1"
+ },
+ {
+  "dest": "jsm-website-reports/PHARMAPASS-PRIVACY-FIX-REPORT-2026-12-07.md",
+  "bytes": 2684,
+  "md5": "5122960c4758da0ede0dd84929b4bf65"
+ },
+ {
+  "dest": "jsm-website-reports/PHARMAPASS-TERMS-FIX-REPORT-2026-12-07.md",
+  "bytes": 2871,
+  "md5": "34f0fe58ddadba5ee257b14e81dc1591"
+ },
+ {
+  "dest": "jsm-website-reports/PRIVACY-FIX-REPORT-2026-12-05.md",
+  "bytes": 5879,
+  "md5": "d7a0bc52d67708743d80a9fcf051e99e"
+ },
+ {
+  "dest": "jsm-website-reports/QA-REVIEW.md",
+  "bytes": 13431,
+  "md5": "396ef5a9b54aaff99c59d4f40566bd10"
+ },
+ {
+  "dest": "jsm-website-reports/pharmapass-version.json",
+  "bytes": 369,
+  "md5": "d365e78c2ca785c87ae12085a41410c6"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/CNAME",
+  "bytes": 14,
+  "md5": "322467c95f3814efc36eb5f3dddb9174"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/ace-privacy.html",
+  "bytes": 10936,
+  "md5": "f8327fc871f38918e251bfc8ddac79ad"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/ai-visibility-audit.html",
+  "bytes": 34533,
+  "md5": "ec622068b33c8c430606355525ba64cf"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/australia-migration-guide-privacy.html",
+  "bytes": 13117,
+  "md5": "e2faf516a26cb497b08ef84c1770416d"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/bundles.html",
+  "bytes": 27183,
+  "md5": "caf93fb15e89ab3952838f8691ed727f"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/contact.html",
+  "bytes": 19334,
+  "md5": "c4d1dfbc24dac55261aca6cc47697e8d"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/cyber-security.html",
+  "bytes": 61593,
+  "md5": "94ad167657dca7b281f6684fdfdaf78f"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/dentready-privacy.html",
+  "bytes": 5951,
+  "md5": "0605c907d196a39a0c850c63b356bff1"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/dentready-terms.html",
+  "bytes": 7352,
+  "md5": "85b27c198975f3b6c7846b8d1a4a0f98"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/dentready.html",
+  "bytes": 31011,
+  "md5": "af0e8a96e700b83a7591ffe3edc88113"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/digital-products.html",
+  "bytes": 66838,
+  "md5": "d9607d7ed250f03dc7a454a3cc3ef8e2"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/forklift-privacy.html",
+  "bytes": 6434,
+  "md5": "813203b1884ea6f6aa07891ce2ce9455"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/forklift-terms.html",
+  "bytes": 7240,
+  "md5": "05dfbe3b33c233639f6d3a1bcff11887"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/index.html",
+  "bytes": 80964,
+  "md5": "7a7fb925a1bcc39f55718cfffc749bcc"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/migration-privacy.html",
+  "bytes": 13101,
+  "md5": "4413dac310e023a1c168bbd01d98de53"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/migration-terms.html",
+  "bytes": 10575,
+  "md5": "1816594e6c490cbc5262aae278fa4649"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/ndis-budget-tracker.html",
+  "bytes": 22888,
+  "md5": "f449b53ac074ef6057eb272c4bcb86aa"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/pharmapass-privacy.html",
+  "bytes": 6925,
+  "md5": "40753c665008dfd706e0508827ca57c3"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/pharmapass-terms.html",
+  "bytes": 8170,
+  "md5": "8a89b1bd4f9717e794a52710619aae81"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/review-replies-waitlist.html",
+  "bytes": 17223,
+  "md5": "57089052f2d1d6a8e8cc5b57452a9a1b"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/robots.txt",
+  "bytes": 111,
+  "md5": "b63367f3829467b1334504077ef94ab9"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/sitemap.xml",
+  "bytes": 1765,
+  "md5": "0c6bd2082500bc4aa878a0e52ded1791"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/ace-app/dkt-privacy.html",
+  "bytes": 11097,
+  "md5": "98cece6d9b570275111efa40d101dc68"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/ace-app/privacy.html",
+  "bytes": 9554,
+  "md5": "e6b0e9f3625e72922cefe779b179c40e"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/ace/index.html",
+  "bytes": 10201,
+  "md5": "32a502e67f3ba4c612bead6915786122"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/amg/index.html",
+  "bytes": 10280,
+  "md5": "fd9572fdc0cb7a80102524b2b10da4d8"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/bandello/index.html",
+  "bytes": 7454,
+  "md5": "ccf856ac49290574628ec411485f7401"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/dentready/index.html",
+  "bytes": 7673,
+  "md5": "cba871257c6ef4afae0c7416ecadca58"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/forklift/index.html",
+  "bytes": 10892,
+  "md5": "9cc614a7aa003ae5f7273b20d2243246"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/get/index.html",
+  "bytes": 1733,
+  "md5": "435dd21da20ad314b31c3975bcd6a190"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/landing-archive/index.html",
+  "bytes": 17130,
+  "md5": "9a23c808251d682f105077b307d03ea6"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/landing-archive/migration-privacy.html",
+  "bytes": 10203,
+  "md5": "d06845e36ff7e16965f5a3e4515456ac"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/pharmapass/index.html",
+  "bytes": 10400,
+  "md5": "96fe84452b3b5e6b9097bf9775250e12"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/selectpath/delete-data/index.html",
+  "bytes": 5591,
+  "md5": "65067b0676e26d40aceef2c4c05f98f5"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/selectpath/privacy/index.html",
+  "bytes": 16977,
+  "md5": "08f0b2abfc6302b7cd254c2cbde8c574"
+ },
+ {
+  "dest": "jsm-website-work/logo-swap-work/selectpath/terms/index.html",
+  "bytes": 16037,
+  "md5": "549781a4fc2b798d789d41b50977b8d6"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/AUDIT.md",
+  "bytes": 9641,
+  "md5": "e40e2464079aaf6ca0b4f7e426e37df1"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/claims-ledger.md",
+  "bytes": 3811,
+  "md5": "406bffd69a98e9bd6ea51559d1319426"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/frozen-hashes-before.txt",
+  "bytes": 629,
+  "md5": "87a6f7f512ea4ddb74434d1ca1a4b297"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/CNAME",
+  "bytes": 14,
+  "md5": "322467c95f3814efc36eb5f3dddb9174"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/ace-privacy.html",
+  "bytes": 10651,
+  "md5": "99c7a4691fe05f65730ccc094b563a1a"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/australia-migration-guide-privacy.html",
+  "bytes": 10467,
+  "md5": "bec0a2d7fc7a9cfe864fc4ad8bd6bdef"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/contact.html",
+  "bytes": 21607,
+  "md5": "f0c0baf62713d5993a63778aa88b3b22"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/forklift-privacy.html",
+  "bytes": 6149,
+  "md5": "8046e7c34c0b32ea368d5df92f6313f2"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/forklift-terms.html",
+  "bytes": 6955,
+  "md5": "578ba10716d4f6a6623551347ebf93ad"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/index.html",
+  "bytes": 18928,
+  "md5": "453803d6d5f2d3ddabeac5a87205a768"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/migration-privacy.html",
+  "bytes": 10451,
+  "md5": "bc2f4cb4dabf15b7375df507d212d044"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/pharmapass-privacy.html",
+  "bytes": 6387,
+  "md5": "1a11ba36ce9c784482a2cff238fe1ccd"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/pharmapass-terms.html",
+  "bytes": 7654,
+  "md5": "07ed691e0b90a168580b21171afbd279"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/before/get/index.html",
+  "bytes": 10505,
+  "md5": "95a76b88a0ac0cc6606eaf3f59d2a6cb"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/build/contact.html",
+  "bytes": 18148,
+  "md5": "7a715ffd895400ab274ef28b7c87d64f"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/build/index.html",
+  "bytes": 27093,
+  "md5": "ede0cb7e0c9e7cafe01aa913c983407c"
+ },
+ {
+  "dest": "jsm-website-work/redesign-2026-12-04/build/get/index.html",
+  "bytes": 10505,
+  "md5": "9ae61c3ca606308ad1c015f82dfebc3e"
+ },
+ {
+  "dest": "jsm-website-work/seo-deliverables-draft/SEO-WEB-DELIVERABLES-DRAFT.md",
+  "bytes": 38854,
+  "md5": "da4ad5d8068cfb9b28211c6f7541b32a"
+ },
+ {
+  "dest": "jsm-website-work/discoverability-fix-2026-12-05/bundles.html",
+  "bytes": 23053,
+  "md5": "270001fedd45a11fa2f84b6f224a9b56"
+ },
+ {
+  "dest": "jsm-website-work/discoverability-fix-2026-12-05/digital-products.html",
+  "bytes": 38352,
+  "md5": "4e2a12327b1c0bced815d876429fbdfe"
+ },
+ {
+  "dest": "jsm-website-work/discoverability-fix-2026-12-05/ndis-budget-tracker.html",
+  "bytes": 20487,
+  "md5": "de0e0b7ba519ef5ba73eb7838fd28ee3"
+ },
+ {
+  "dest": "jsm-website-work/discoverability-fix-2026-12-05/robots.txt",
+  "bytes": 67,
+  "md5": "9d38df76dc5bc707482214f576df6d72"
+ },
+ {
+  "dest": "jsm-website-work/discoverability-fix-2026-12-05/sitemap.xml",
+  "bytes": 823,
+  "md5": "afdb8dd1e2970d8f66cf480bc3936ed2"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/curl_verify.sh",
+  "bytes": 1830,
+  "md5": "18fb3b19b2f9dd087af74b25993e96c8"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/diffcheck.py",
+  "bytes": 1101,
+  "md5": "b430a7630d04fc53e51637124a959726"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/edit2.py",
+  "bytes": 1362,
+  "md5": "b8fec87f0ebc2b153df4aeb55ded4e42"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/edit3.py",
+  "bytes": 2276,
+  "md5": "e43be97736c617cad33cb3320499fb82"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/edit_site.py",
+  "bytes": 4073,
+  "md5": "b19a3c393faaadb0873a6e615e5b80fe"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/fetch_site.py",
+  "bytes": 898,
+  "md5": "07c67d86fd2f2a97a915502927a45296"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/live-index.html",
+  "bytes": 72753,
+  "md5": "f3acf201e9bab2dc25c7dbe001f1335f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/nettest.py",
+  "bytes": 1060,
+  "md5": "85f3c11a44cd78500d22446c068b26e3"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/nettest2.py",
+  "bytes": 888,
+  "md5": "c6e6872e2f78a78faae19191895e2682"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/publish.py",
+  "bytes": 2468,
+  "md5": "b4ad19c8e1d46a7ed7c7e47d6f259af8"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/publish2.py",
+  "bytes": 2997,
+  "md5": "bc20b54f56c01fbb1e12a84e962919a2"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/shots.py",
+  "bytes": 3248,
+  "md5": "fbdbdf5a12d7a524e3e1569bb059453f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/shots2.py",
+  "bytes": 1436,
+  "md5": "a5a4018efa3d39fff4d00cb98a3c67aa"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/verify_live.py",
+  "bytes": 5194,
+  "md5": "347c742c578843b623c9bfcdbf45ae89"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/apple-touch-icon.png",
+  "bytes": 11006,
+  "md5": "39c04c660707525eea558529d20a20cf"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/favicon-16.png",
+  "bytes": 760,
+  "md5": "3a3dada65b3b939ca65ca11d2c9d6600"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/favicon-32.png",
+  "bytes": 1753,
+  "md5": "54e4420d8920c547ab02b7c08f7cf75c"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/favicon-48.png",
+  "bytes": 2665,
+  "md5": "11b96c4aea843fa4a9c888e5f431005f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/favicon.ico",
+  "bytes": 5232,
+  "md5": "27d3bc931f506e631dc9fd89c259dad6"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/images/jsm-global-logo-primary-on-dark.svg",
+  "bytes": 4062,
+  "md5": "8f88d21d69adbdd3e8f834ef269af0fe"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/images/jsm-mark-primary-on-dark-512.png",
+  "bytes": 11640,
+  "md5": "2d785705570d44877a4eec7c5dbfd562"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/images/jsm-mark-primary-on-dark.svg",
+  "bytes": 648,
+  "md5": "3dc9e720ecb6d0a65775c62996bde1da"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/images/apps/ace.png",
+  "bytes": 111379,
+  "md5": "588299ea8997de5a547debf47fadd11f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/images/apps/amg.png",
+  "bytes": 11034,
+  "md5": "7bfe89d9326023f9592bfc3890f2458d"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/images/apps/forklift.png",
+  "bytes": 17842,
+  "md5": "19a6cbf78ddba77f6002d696beca187f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/assets/images/apps/pharmapass.png",
+  "bytes": 10795,
+  "md5": "57eb969678855847cc0e1a44cff52137"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/ai-visibility-audit.html",
+  "bytes": 34533,
+  "md5": "ec622068b33c8c430606355525ba64cf"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/apple-touch-icon.png",
+  "bytes": 11006,
+  "md5": "39c04c660707525eea558529d20a20cf"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/favicon-16.png",
+  "bytes": 760,
+  "md5": "3a3dada65b3b939ca65ca11d2c9d6600"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/favicon-32.png",
+  "bytes": 1753,
+  "md5": "54e4420d8920c547ab02b7c08f7cf75c"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/favicon-48.png",
+  "bytes": 2665,
+  "md5": "11b96c4aea843fa4a9c888e5f431005f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/favicon.ico",
+  "bytes": 5232,
+  "md5": "27d3bc931f506e631dc9fd89c259dad6"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/index.html",
+  "bytes": 80964,
+  "md5": "7a7fb925a1bcc39f55718cfffc749bcc"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/images/jsm-mark-primary-on-dark-512.png",
+  "bytes": 11640,
+  "md5": "2d785705570d44877a4eec7c5dbfd562"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/images/apps/ace.png",
+  "bytes": 111379,
+  "md5": "588299ea8997de5a547debf47fadd11f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/images/apps/amg.png",
+  "bytes": 11034,
+  "md5": "7bfe89d9326023f9592bfc3890f2458d"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/images/apps/forklift.png",
+  "bytes": 17842,
+  "md5": "19a6cbf78ddba77f6002d696beca187f"
+ },
+ {
+  "dest": "jsm-website-work/tmpwork/mirror/images/apps/pharmapass.png",
+  "bytes": 10795,
+  "md5": "57eb969678855847cc0e1a44cff52137"
+ },
+ {
+  "dest": "README.md",
+  "bytes": 1109,
+  "md5": "d7123318be0de0a16f5e65fbe625c25c"
+ }
+]

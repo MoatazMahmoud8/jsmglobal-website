@@ -1,0 +1,1771 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JSM Global Pty Ltd is an Australian app studio building focused study and guidance apps: ACE citizenship test prep, PharmaPass AU for the OPRA exam, MigrateAU and forklift licence prep." />
+  <meta property="og:title" content="JSM Global | Australian App Studio" />
+  <meta property="og:description" content="Focused Australian apps for citizenship, pharmacy exams, migration planning and licence prep — built in Queensland by JSM Global Pty Ltd." />
+  <meta property="og:url" content="https://jsmglobal.xyz" />
+  <meta property="og:type" content="website" />
+  <title>JSM Global | Australian App Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy-950: #060D1A;
+      --navy-900: #0A1930;
+      --navy-800: #0E2242;
+      --navy-700: #16305C;
+      --teal:     #00C4A7;
+      --teal-dark:#009E86;
+      --amber:    #F59E0B;
+      --ink:      #0C1B2E;
+      --slate:    #4A5A6E;
+      --slate-2:  #7186A0;
+      --paper:    #F6F9FB;
+      --white:    #FFFFFF;
+      --line:     #DFE9F0;
+      --radius:   20px;
+      --shadow:   0 18px 45px rgba(6, 22, 44, .10);
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── Nav ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(6, 13, 26, .92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner {
+      max-width: 1180px; margin: 0 auto; padding: 14px 24px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 11px; flex: none;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: #fff; font-weight: 900; font-size: 14px; letter-spacing: .4px;
+      display: grid; place-items: center;
+    }
+    .brand-name { color: #fff; font-weight: 800; font-size: 17px; line-height: 1.15; }
+    .brand-sub { color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: 1.6px; }
+    .nav-links { margin-left: auto; display: flex; align-items: center; gap: 30px; }
+    .nav-links a {
+      color: #C7D3E2; text-decoration: none; font-size: 14px; font-weight: 600;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-cta {
+      background: var(--teal); color: #04241D !important; padding: 9px 18px;
+      border-radius: 10px; font-weight: 700 !important;
+    }
+    .nav-cta:hover { background: #22D3B8; }
+    @media (max-width: 760px) { .nav-links a:not(.nav-cta) { display: none; } }
+
+    /* ── Hero ── */
+    .hero {
+      background:
+        radial-gradient(ellipse 75% 55% at 50% -5%, rgba(0,196,167,.20) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 40% at 88% 110%, rgba(245,158,11,.10) 0%, transparent 55%),
+        linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%);
+      color: #fff; text-align: center;
+      padding: 104px 24px 92px;
+    }
+    .hero-eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 2.2px;
+      color: var(--teal); border: 1px solid rgba(0,196,167,.45);
+      padding: 7px 16px; border-radius: 100px; margin-bottom: 28px;
+      background: rgba(0,196,167,.08);
+    }
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px); font-weight: 900; line-height: 1.07;
+      letter-spacing: -1.4px; max-width: 820px; margin: 0 auto 22px;
+    }
+    .hero h1 span { color: var(--teal); }
+    .hero-sub {
+      font-size: clamp(16px, 2.2vw, 19px); color: #B9C8DA;
+      max-width: 640px; margin: 0 auto 40px; line-height: 1.7;
+    }
+    .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 14px 26px; border-radius: 12px; text-decoration: none;
+      font-size: 15px; font-weight: 700; transition: transform .2s, box-shadow .2s, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-teal { background: var(--teal); color: #04241D; box-shadow: 0 8px 24px rgba(0,196,167,.30); }
+    .btn-teal:hover { background: #22D3B8; }
+    .btn-ghost { background: rgba(255,255,255,.06); color: #fff; border: 1px solid rgba(255,255,255,.22); }
+    .btn-ghost:hover { background: rgba(255,255,255,.12); }
+    .btn-navy { background: var(--navy-900); color: #fff; }
+    .btn-navy:hover { background: var(--navy-700); }
+    .btn-outline { background: transparent; color: var(--navy-900); border: 1.5px solid var(--navy-900); }
+    .btn-outline:hover { background: var(--navy-900); color: #fff; }
+    .trust-strip {
+      margin-top: 54px; display: flex; gap: 12px 34px; justify-content: center; flex-wrap: wrap;
+      color: #8FA5BF; font-size: 13.5px; font-weight: 600;
+    }
+    .trust-strip span::before { content: '✓'; color: var(--teal); font-weight: 800; margin-right: 8px; }
+
+    /* ── Sections ── */
+    section { padding: 92px 0; }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 56px; }
+    .section-eyebrow {
+      font-size: 12px; font-weight: 800; letter-spacing: 2px; color: var(--teal-dark);
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .section-head h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 900; letter-spacing: -.8px; line-height: 1.15; }
+    .section-head p { color: var(--slate); margin-top: 14px; font-size: 16.5px; }
+
+    /* ── Product cards ── */
+    .products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+    @media (max-width: 900px) { .products { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 560px) {
+      .card { padding: 26px 20px; }
+      .wrap { padding: 0 16px; }
+      .nav-inner { padding: 10px 14px; }
+      section { padding: 56px 0; }
+      .hero { padding: 64px 16px 56px; }
+    }
+    .card {
+      min-width: 0;
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 40px; box-shadow: 0 4px 18px rgba(6,22,44,.04);
+      display: flex; flex-direction: column;
+      transition: transform .25s, box-shadow .25s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .card.featured { grid-column: 1 / -1; background: linear-gradient(135deg, var(--navy-900), var(--navy-800)); color: #fff; border: none; }
+    .card-top { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 18px; flex-wrap: wrap; }
+    .card-top > div { min-width: 0; }
+    .card h3 { overflow-wrap: break-word; }
+    .app-icon {
+      width: 62px; height: 62px; border-radius: 16px; flex: none;
+      display: grid; place-items: center; color: #fff;
+      font-weight: 900; font-size: 19px; letter-spacing: .3px;
+    }
+    .icon-ace { background: linear-gradient(135deg, #0B6E4F, #0A5C43); }
+    .icon-pharma { background: #0A181C; color: var(--teal); border: 1px solid rgba(0,196,167,.5); }
+    .icon-migrate { background: linear-gradient(135deg, #002D62, #1A4A8A); color: #FFCD00; }
+    .icon-forklift { background: linear-gradient(135deg, #B45309, var(--amber)); }
+    .card h3 { font-size: 25px; font-weight: 900; letter-spacing: -.4px; line-height: 1.2; }
+    .card .tagline { font-size: 13px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; margin-top: 3px; }
+    .tag-ace { color: #0B6E4F; } .tag-pharma { color: var(--teal-dark); }
+    .tag-migrate { color: #1A4A8A; } .tag-forklift { color: #B45309; }
+    .featured .tagline { color: var(--teal); }
+    .status {
+      margin-left: auto; flex: none; font-size: 11.5px; font-weight: 800; letter-spacing: .6px;
+      padding: 6px 12px; border-radius: 100px; text-transform: uppercase;
+    }
+    .status-live { background: rgba(11,110,79,.12); color: #0B6E4F; border: 1px solid rgba(11,110,79,.35); }
+    .featured .status-live { background: rgba(0,196,167,.14); color: var(--teal); border-color: rgba(0,196,167,.45); }
+    .status-soon { background: rgba(245,158,11,.12); color: #92600A; border: 1px solid rgba(245,158,11,.45); }
+    .status-dev { background: rgba(26,74,138,.10); color: #1A4A8A; border: 1px solid rgba(26,74,138,.35); }
+    .card .desc { color: var(--slate); font-size: 15.5px; line-height: 1.7; margin-bottom: 22px; }
+    .featured .desc { color: #C2D2E4; }
+    .facts { list-style: none; display: flex; flex-direction: column; gap: 11px; margin-bottom: 28px; }
+    .facts li { display: flex; gap: 11px; font-size: 14.5px; color: var(--ink); align-items: baseline; }
+    .featured .facts li { color: #E6EEF7; }
+    .facts li::before { content: '✓'; color: var(--teal-dark); font-weight: 900; flex: none; }
+    .featured .facts li::before { color: var(--teal); }
+    .card-actions { margin-top: auto; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .store-btn {
+      display: inline-flex; align-items: center; gap: 9px; text-decoration: none;
+      background: var(--navy-950); color: #fff; padding: 11px 18px; border-radius: 11px;
+      font-size: 13.5px; font-weight: 700; transition: transform .2s, background .2s;
+    }
+    .store-btn:hover { transform: translateY(-2px); background: var(--navy-700); }
+    .store-btn svg { width: 19px; height: 19px; fill: currentColor; flex: none; }
+    .featured .store-btn { background: #fff; color: var(--navy-950); }
+    .featured .store-btn:hover { background: #DFF7F1; }
+    .legal-links { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); display: flex; gap: 20px; flex-wrap: wrap; }
+    .featured .legal-links { border-top-color: rgba(255,255,255,.14); }
+    .legal-links a { font-size: 13px; font-weight: 600; color: var(--slate-2); text-decoration: none; }
+    .legal-links a:hover { color: var(--teal-dark); text-decoration: underline; }
+    .featured .legal-links a:hover { color: var(--teal); }
+    .micro { font-size: 12.5px; color: var(--slate-2); margin-top: 14px; line-height: 1.6; }
+    .price-note { font-size: 14px; font-weight: 700; color: var(--ink); }
+    .featured .price-note { color: #fff; }
+
+    /* ── Standards ── */
+    .standards { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    @media (max-width: 900px) { .pillars { grid-template-columns: 1fr; } }
+    .pillar { padding: 8px 4px; }
+    .pillar .p-icon {
+      width: 50px; height: 50px; border-radius: 14px; margin-bottom: 18px;
+      background: rgba(0,196,167,.12); color: var(--teal-dark);
+      display: grid; place-items: center;
+    }
+    .pillar .p-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .pillar h3 { font-size: 18.5px; font-weight: 800; margin-bottom: 9px; }
+    .pillar p { color: var(--slate); font-size: 15px; line-height: 1.7; }
+
+    /* ── About ── */
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: start; }
+    @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } }
+    .about-grid h2 { font-size: clamp(27px, 3.6vw, 36px); font-weight: 900; letter-spacing: -.7px; line-height: 1.18; margin-bottom: 18px; }
+    .about-grid p { color: var(--slate); font-size: 16px; line-height: 1.75; margin-bottom: 16px; }
+    .about-facts { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; }
+    .about-facts dl { display: flex; flex-direction: column; gap: 16px; }
+    .about-facts dt { font-size: 11.5px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--slate-2); }
+    .about-facts dd { font-size: 16px; font-weight: 700; color: var(--ink); margin-top: 2px; }
+
+    /* ── CTA band ── */
+    .cta-band {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      border-radius: 26px; padding: 56px 40px; text-align: center; color: #fff;
+    }
+    .cta-band h2 { font-size: clamp(25px, 3.6vw, 34px); font-weight: 900; letter-spacing: -.6px; margin-bottom: 14px; }
+    .cta-band p { color: #B9C8DA; max-width: 520px; margin: 0 auto 30px; font-size: 16px; }
+
+    /* ── Footer ── */
+    footer { background: var(--navy-950); color: #A9BCD2; padding: 70px 0 0; margin-top: 92px; }
+    .footer-inner {
+      display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1fr; gap: 40px; padding-bottom: 48px;
+    }
+    @media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .footer-inner { grid-template-columns: 1fr; } }
+    footer h4 { color: #fff; font-size: 13px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 18px; }
+    .footer-col a { display: block; color: #A9BCD2; text-decoration: none; font-size: 14px; margin-bottom: 11px; }
+    .footer-col a:hover { color: var(--teal); }
+    .footer-brand p { font-size: 14px; line-height: 1.7; margin-top: 16px; max-width: 300px; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.09); padding: 22px 0;
+      font-size: 13px; color: #7288A3; display: flex; gap: 10px 26px; flex-wrap: wrap;
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jsmglobal.xyz/#org",
+      "name": "JSM Global",
+      "legalName": "JSM Global Pty Ltd",
+      "url": "https://jsmglobal.xyz/",
+      "email": "support@jsmglobal.xyz",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ABN",
+        "value": "42 692 719 789"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "QLD",
+        "addressCountry": "AU"
+      },
+      "sameAs": [
+        "https://jsmglobal.gumroad.com",
+        "https://www.etsy.com/au/shop/ZzAustralia"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "JSM Global products",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "ACE — Aus Citizenship",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Android, iOS",
+            "description": "Australian Citizenship Test prep app: 546 practice questions and 25 full mock exams built around the official Our Common Bond booklet.",
+            "brand": {
+              "@type": "Organization",
+              "name": "JSM Global",
+              "url": "https://jsmglobal.xyz/"
+            },
+            "offers": [
+              {
+                "@type": "Offer",
+                "price": "9.99",
+                "priceCurrency": "AUD",
+                "availability": "https://schema.org/InStock",
+                "priceValidUntil": "2027-06-30",
+                "url": "https://play.google.com/store/apps/details?id=xyz.jsmglobal.ace"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "PharmaPass AU",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Android, iOS",
+            "description": "OPRA exam preparation app for overseas pharmacists: 422 clinically audited practice questions, timed mock exams and calculation trainers.",
+            "brand": {
+              "@type": "Organization",
+              "name": "JSM Global",
+              "url": "https://jsmglobal.xyz/"
+            },
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Monthly subscription",
+                "price": "19.99",
+                "priceCurrency": "AUD",
+                "availability": "https://schema.org/InStock",
+                "priceValidUntil": "2027-06-30",
+                "url": "https://play.google.com/store/apps/details?id=com.jsmglobal.pharmapassau"
+              },
+              {
+                "@type": "Offer",
+                "name": "Exam Pass (3 months)",
+                "price": "44.99",
+                "priceCurrency": "AUD",
+                "availability": "https://schema.org/InStock",
+                "priceValidUntil": "2027-06-30",
+                "url": "https://play.google.com/store/apps/details?id=com.jsmglobal.pharmapassau"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "MigrateAU",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Android, iOS",
+            "description": "Australia Migration Guide: SkillSelect points calculator (189 / 190 / 491), state nomination tracking and change alerts.",
+            "brand": {
+              "@type": "Organization",
+              "name": "JSM Global",
+              "url": "https://jsmglobal.xyz/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Forklift Licence Test Prep AU",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Android, iOS",
+            "description": "Practice for the TLILIC0003 forklift licence assessment: safety-first question practice, critical-question drills and timed mock exams.",
+            "brand": {
+              "@type": "Organization",
+              "name": "JSM Global",
+              "url": "https://jsmglobal.xyz/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Product",
+            "name": "Australian Citizenship Test — Practice Workbook for Arabic Speakers (PDF)",
+            "description": "546 practice questions with explanations in English and Arabic, in the format of the real test — the PDF companion to the ACE app.",
+            "image": "https://jsmglobal.xyz/images/products/ace-citizenship-arabic.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "ace-citizenship-arabic",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/ace-citizenship-arabic",
+              "price": "24.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Product",
+            "name": "Support at Home Tracker",
+            "description": "Track Support at Home funding across all 8 classifications — quarterly budgets, care-management deduction, contributions and carry-over in one workbook.",
+            "image": "https://jsmglobal.xyz/images/products/nnoruo.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "nnoruo",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/nnoruo",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "Product",
+            "name": "NDIS Budget Tracker",
+            "description": "Plan funding, invoice log and burn-rate dashboard for self-managed and plan-managed NDIS participants — all 20 support categories built in.",
+            "image": "https://jsmglobal.xyz/images/products/ndis-budget-tracker.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "ndis-budget-tracker",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.etsy.com/au/listing/4632788233",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "Product",
+            "name": "Landlord EOFY Accountant Pack",
+            "description": "Hand your accountant a clean EOFY summary, not a shoebox — ATO rental-schedule categories, joint-owner split, CGT cost-base register and depreciation summary.",
+            "image": "https://jsmglobal.xyz/images/products/btzvl.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "btzvl",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/btzvl",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "Product",
+            "name": "Dog Grooming Forms Bundle",
+            "description": "10 ready-to-use, fillable PDF forms written for dog grooming businesses — intake, consent, matted coat release, report card and more, in A4 and US Letter.",
+            "image": "https://jsmglobal.xyz/images/products/qyxwcp.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "qyxwcp",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/qyxwcp",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "Product",
+            "name": "Trucking Bookkeeping Spreadsheet — Owner Operator",
+            "description": "Know your cost per mile before you say yes to the load — load log, expense log, cost-per-mile dashboard and IFTA summary for single-truck owner operators.",
+            "image": "https://jsmglobal.xyz/images/products/pirdfz.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "pirdfz",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/pirdfz",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "Product",
+            "name": "Reseller Inventory & Profit Tracker",
+            "description": "Log each item once; when it sells, the platform fee (eBay, Poshmark, Mercari, Etsy, Depop) is worked out automatically and your true net profit shows.",
+            "image": "https://jsmglobal.xyz/images/products/wotiy.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "wotiy",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/wotiy",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "Product",
+            "name": "PT / Online Coach Business Manager",
+            "description": "Clients, session packs and income in one spreadsheet — with automatic warnings before a client&rsquo;s pack expires or runs dry.",
+            "image": "https://jsmglobal.xyz/images/products/cliwon.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "cliwon",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/cliwon",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "Product",
+            "name": "Sourdough / Micro-Bakery Production & Order System",
+            "description": "Take the order, plan the bake, weigh the dough, know your profit — order log, bake-day planner with baker&rsquo;s percentages, and cost per loaf.",
+            "image": "https://jsmglobal.xyz/images/products/xtqnoj.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "xtqnoj",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/xtqnoj",
+              "price": "39.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "Product",
+            "name": "Airbnb & Vrbo Profit Tracker — Multi-Property",
+            "description": "Know exactly what each property really earns after platform fees and cleaning costs — booking log, per-property P&amp;L and occupancy dashboard.",
+            "image": "https://jsmglobal.xyz/images/products/wqmacm.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "wqmacm",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/wqmacm",
+              "price": "24.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "Product",
+            "name": "Cleaning Business Quote & Job Profit System",
+            "description": "Quote any residential cleaning job in under a minute, then log the real figures and see your actual profit — and profit-per-hour — on every job.",
+            "image": "https://jsmglobal.xyz/images/products/vivqrg.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "vivqrg",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/vivqrg",
+              "price": "24.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "Product",
+            "name": "Market Stallholder Profit System",
+            "description": "Log each market day once and see your real profit — per market, per month, and per hour — with stall fees, stock log and a best/worst market dashboard.",
+            "image": "https://jsmglobal.xyz/images/products/bvrude.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "bvrude",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/bvrude",
+              "price": "24.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "Product",
+            "name": "AU Electricity Plan Re-Player — TOU",
+            "description": "Replay your actual peak/shoulder/off-peak usage and solar exports against up to 3 plans and see the real cheapest plan for your household.",
+            "image": "https://jsmglobal.xyz/images/products/pemgqm.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "pemgqm",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://jsmglobal.gumroad.com/l/pemgqm",
+              "price": "29.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "Product",
+            "name": "Candle & Soap Maker Pricing Bundle",
+            "description": "Enter what you actually pay for wax, oils, fragrance, jars and packaging — get true costs per candle and per bar, and prices that leave a profit after fees.",
+            "image": "https://jsmglobal.xyz/images/products/candle-soap-maker-pricing-bundle.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "candle-soap-maker-pricing-bundle",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.etsy.com/au/listing/4630522584",
+              "price": "19.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "Product",
+            "name": "Medicare Safety Net Tracker Australia",
+            "description": "A running total of your family&rsquo;s out-of-pocket medical costs, showing how close you are to each Medicare Safety Net threshold.",
+            "image": "https://jsmglobal.xyz/images/products/medicare-safety-net-tracker.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "medicare-safety-net-tracker",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.etsy.com/au/listing/4630518609",
+              "price": "14.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "Product",
+            "name": "Small Business Operations Bundle — 4 Spreadsheet Systems",
+            "description": "Cleaning, Market Stallholder, Candle &amp; Soap Pricing and Reseller Tracker in one download. Bought separately: A$96.",
+            "image": "https://jsmglobal.xyz/images/products/small-business-operations-bundle.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "small-business-operations-bundle",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.etsy.com/au/listing/4632784605",
+              "price": "59.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "Product",
+            "name": "Aussie Tax & Money Admin Bundle — 4 Spreadsheets",
+            "description": "Landlord EOFY, Trucking Bookkeeping, Electricity Plan Re-Player and Medicare Safety Net Tracker in one download. Bought separately: A$101.",
+            "image": "https://jsmglobal.xyz/images/products/aussie-tax-money-admin-bundle.jpg",
+            "brand": {
+              "@type": "Brand",
+              "name": "JSM Global"
+            },
+            "sku": "aussie-tax-money-admin-bundle",
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.etsy.com/au/listing/4632786039",
+              "price": "69.00",
+              "priceCurrency": "AUD",
+              "availability": "https://schema.org/InStock",
+              "itemCondition": "https://schema.org/NewCondition",
+              "priceValidUntil": "2027-06-30",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {
+                  "@type": "MonetaryAmount",
+                  "value": "0",
+                  "currency": "AUD"
+                },
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "AU"
+                },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  },
+                  "transitTime": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 0,
+                    "maxValue": 0,
+                    "unitCode": "DAY"
+                  }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "AU",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Mobile fix 2026-12-16: no element may force horizontal scrolling; header fits 360px -->
+  <style>
+    html, body { overflow-x: hidden; }
+    img, svg, video, iframe, table { max-width: 100%; }
+    @media (max-width: 480px) {
+      .nav-inner { padding: 10px 14px; gap: 10px; }
+      .brand { gap: 8px; min-width: 0; }
+      .brand-name { font-size: 15px; white-space: nowrap; }
+      .brand-sub { font-size: 9px; letter-spacing: 1px; }
+      .nav-links { gap: 10px; }
+      .nav-cta { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+    }
+  </style>
+
+  <!-- Services section 2026-12-16 -->
+  <style>
+    .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    @media (max-width: 900px) { .services-grid { grid-template-columns: minmax(0, 1fr); } }
+    .service-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 32px 28px; display: flex; flex-direction: column; min-width: 0;
+    }
+    .service-card .s-icon {
+      width: 50px; height: 50px; border-radius: 14px; margin-bottom: 18px;
+      background: rgba(0,196,167,.12); color: var(--teal-dark);
+      display: grid; place-items: center;
+    }
+    .service-card .s-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .service-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 10px; letter-spacing: -.3px; }
+    .service-card p { color: var(--slate); font-size: 15px; line-height: 1.7; }
+    .service-card .s-includes { list-style: none; margin: 14px 0 4px; display: flex; flex-direction: column; gap: 7px; }
+    .service-card .s-includes li { color: var(--slate); font-size: 14.5px; padding-left: 22px; position: relative; }
+    .service-card .s-includes li::before { content: "\2713"; position: absolute; left: 0; color: var(--teal-dark); font-weight: 800; }
+    .service-price { margin-top: 18px; font-weight: 800; color: var(--navy-900); font-size: 15.5px; }
+    .service-cta { margin-top: 10px; color: var(--teal-dark); font-weight: 700; text-decoration: none; font-size: 15px; }
+    .service-cta:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="40" height="40" style="width:40px;height:40px;flex:none;display:block" />
+      <span>
+        <span class="brand-name">JSM Global</span><br />
+        <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#apps">Our Apps</a>
+      <a href="digital-products.html">Digital Products</a>
+      <a href="cyber-security.html">Cyber Security</a>
+      <a href="#standards">Our Standards</a>
+      <a href="#about">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="contact.html">Get a Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<header class="hero">
+  <span class="hero-eyebrow">JSM GLOBAL PTY LTD</span>
+  <h1>Focused apps for Australia&rsquo;s <span>big milestones</span></h1>
+  <p class="hero-sub">We&rsquo;re an Australian app studio building careful, well-audited study and guidance apps — for citizenship, professional exams, migration planning and licence preparation.</p>
+  <div class="hero-ctas">
+    <a class="btn btn-teal" href="#apps">Explore our apps</a>
+    <a class="btn btn-ghost" href="contact.html">Talk to us</a>
+  </div>
+  <div class="trust-strip">
+    <span>Live on the App Store &amp; Google Play</span>
+    <span>Built in Queensland, Australia</span>
+    <span>Content checked against official sources</span>
+  </div>
+</header>
+
+<!-- ── Services ── -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-eyebrow">Our Services</div>
+      <h2>Services for Australian businesses</h2>
+      <p>Alongside our apps, JSM Global provides hands-on services for businesses — security testing, cloud solutions, and a plain-English check of how AI platforms talk about your business.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/></svg></div>
+        <h3>Cyber Security Testing</h3>
+        <p>Authorised testing of your website, app, network or cloud environment — find out where your systems can be broken into, in a written report with findings ranked by risk.</p>
+        <ul class="s-includes">
+          <li>Penetration Testing</li>
+          <li>Vulnerability Scanning &amp; Verification</li>
+          <li>Cloud Penetration Testing</li>
+          <li>Retest / Fix Verification</li>
+        </ul>
+        <div class="service-price">Priced by quotation</div>
+        <a class="service-cta" href="cyber-security.html">Explore cyber security services &rarr;</a>
+      </article>
+
+      <article class="service-card">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 0 0 .4-8.98 6 6 0 0 0-11.7 1.62A4 4 0 0 0 7 19z"/></svg></div>
+        <h3>AWS Cloud Solutions</h3>
+        <p>Design, build and migration of AWS cloud solutions — accounts, networking, storage and applications structured properly from the start, delivered by an AWS Certified Solutions Architect &ndash; Associate.</p>
+        <div class="service-price">Priced by quotation</div>
+        <a class="service-cta" href="contact.html">Request a quote &rarr;</a>
+      </article>
+
+      <article class="service-card">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h3>AI Visibility Audit</h3>
+        <p>We ask ChatGPT, Google AI, Gemini and Perplexity 20 real buying questions for your industry and area, and show you whether your business — or your competitors — comes up. Written report and basic fixes included.</p>
+        <div class="service-price">A$590 one-off — no subscription</div>
+        <a class="service-cta" href="ai-visibility-audit.html">See how the audit works &rarr;</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ── Apps ── -->
+<section id="apps" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-eyebrow">Our Apps</div>
+      <h2>Four products, one standard: accuracy first</h2>
+      <p>Every JSM app is built around official source material and checked question by question before it reaches a store.</p>
+    </div>
+
+    <div class="products">
+
+      <!-- ACE — featured -->
+      <article class="card featured">
+        <div class="card-top">
+          <img src="/images/apps/ace.png" alt="ACE — Aus Citizenship app icon" width="62" height="62" style="width:62px;height:62px;border-radius:16px;flex:none;display:block;object-fit:cover" />
+          <div>
+            <div class="tagline">Australian Citizenship Test Prep</div>
+            <h3>ACE — Aus Citizenship</h3>
+          </div>
+          <span class="status status-live">Live now</span>
+        </div>
+        <p class="desc">The complete study companion for the Australian Citizenship Test, built around the official <em>Our Common Bond</em> booklet. Practise exam-style questions, sit full mock exams, and focus on the Australian values questions you must get right.</p>
+        <ul class="facts">
+          <li>546 practice questions across all four test categories</li>
+          <li>25 full mock exams in the real test format</li>
+          <li>Instant explanations and wrong-answer review</li>
+          <li>Works 100% offline after download</li>
+        </ul>
+        <div class="card-actions">
+          <a class="store-btn" href="https://apps.apple.com/au/app/id6767216706" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16.37 12.6c.02 2.86 2.5 3.8 2.53 3.82-.02.07-.4 1.36-1.3 2.7-.79 1.15-1.6 2.3-2.9 2.32-1.26.02-1.67-.75-3.12-.75s-1.9.73-3.1.77c-1.24.05-2.19-1.25-2.98-2.4-1.63-2.36-2.88-6.66-1.2-9.57a4.64 4.64 0 0 1 3.92-2.38c1.22-.02 2.37.82 3.12.82.74 0 2.14-1.02 3.6-.87.62.03 2.35.25 3.46 1.88-.09.06-2.07 1.21-2.03 3.66M13.98 4.9c.66-.8 1.1-1.9.98-3-.95.04-2.1.63-2.78 1.43-.61.7-1.15 1.84-1 2.92 1.06.08 2.14-.54 2.8-1.35"/></svg>
+            Download on the App Store
+          </a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=xyz.jsmglobal.ace" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+            Get it on Google Play
+          </a>
+          <span class="price-note">A$9.99 — one purchase, both stores</span>
+        </div>
+        <p class="micro">ACE is an independent study tool by JSM Global Pty Ltd. It is not affiliated with or endorsed by the Australian Government or the Department of Home Affairs.</p>
+        <div class="legal-links">
+          <a href="/ace-privacy.html">Privacy Policy</a>
+        </div>
+      </article>
+
+      <!-- PharmaPass AU -->
+      <article class="card">
+        <div class="card-top">
+          <img src="/images/apps/pharmapass.png" alt="PharmaPass AU app icon" width="62" height="62" style="width:62px;height:62px;border-radius:16px;flex:none;display:block;object-fit:cover" />
+          <div>
+            <div class="tagline tag-pharma">OPRA Exam Preparation</div>
+            <h3>PharmaPass AU</h3>
+          </div>
+          <span class="status status-live">Live now</span>
+        </div>
+        <p class="desc">Serious preparation for overseas pharmacists sitting the OPRA exam in Australia — a clinically audited question bank, full mock exams, and dose-calculation training built for exam practice.</p>
+        <ul class="facts">
+          <li>422 practice questions, every one clinically audited in December 2026</li>
+          <li>Timed 120-question mock exams in the real format</li>
+          <li>Calculation trainers with worked steps</li>
+          <li>Free to start — 50 questions included</li>
+        </ul>
+        <div class="card-actions">
+          <a class="store-btn" href="https://apps.apple.com/au/app/pharmapass-au-opra-exam-prep/id6843360559" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16.37 12.6c.02 2.86 2.5 3.8 2.53 3.82-.02.07-.4 1.36-1.3 2.7-.79 1.15-1.6 2.3-2.9 2.32-1.26.02-1.67-.75-3.12-.75s-1.9.73-3.1.77c-1.24.05-2.19-1.25-2.98-2.4-1.63-2.36-2.88-6.66-1.2-9.57a4.64 4.64 0 0 1 3.92-2.38c1.22-.02 2.37.82 3.12.82.74 0 2.14-1.02 3.6-.87.62.03 2.35.25 3.46 1.88-.09.06-2.07 1.21-2.03 3.66M13.98 4.9c.66-.8 1.1-1.9.98-3-.95.04-2.1.63-2.78 1.43-.61.7-1.15 1.84-1 2.92 1.06.08 2.14-.54 2.8-1.35"/></svg>
+            Download on the App Store
+          </a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.jsmglobal.pharmapassau" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+            Get it on Google Play
+          </a>
+          <span class="price-note">A$19.99/month · A$44.99 for 3 months</span>
+        </div>
+        <p class="micro">OPRA&reg; is a registered trade mark of the Australian Pharmacy Council Ltd (APC). PharmaPass AU is an independent educational app and is not affiliated with or endorsed by the APC or the Pharmacy Board of Australia.</p>
+        <div class="legal-links">
+          <a href="/pharmapass-privacy.html">Privacy Policy</a>
+          <a href="/pharmapass-terms.html">Terms &amp; Conditions</a>
+        </div>
+      </article>
+
+      <!-- Forklift -->
+      <article class="card">
+        <div class="card-top">
+          <img src="/images/apps/forklift.png" alt="Forklift Licence Test Prep AU app icon" width="62" height="62" style="width:62px;height:62px;border-radius:16px;flex:none;display:block;object-fit:cover" />
+          <div>
+            <div class="tagline tag-forklift">LF Licence Test Prep</div>
+            <h3>Forklift Licence Test Prep AU</h3>
+          </div>
+          <span class="status status-live">Live on Google Play</span>
+        </div>
+        <p class="desc">Practice for the TLILIC0003 forklift licence assessment — safety-first question practice, critical-question drills and timed mock exams, built for offline study.</p>
+        <ul class="facts">
+          <li>Modules for WHS, hazards, pre-start checks and stability</li>
+          <li>Critical safety question drills</li>
+          <li>Sequential and random practice modes</li>
+          <li>Timed mock exams with wrong-answer review</li>
+        </ul>
+        <div class="card-actions">
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.jsmglobal.forkliftlicenceau" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+            Get it on Google Play
+          </a>
+          <span class="price-note">A$19.99 — live on Google Play · iOS in review</span>
+        </div>
+        <div class="legal-links">
+          <a href="/forklift-privacy.html">Privacy Policy</a>
+          <a href="/forklift-terms.html">Terms &amp; Conditions</a>
+        </div>
+      </article>
+
+      <!-- MigrateAU — wide -->
+      <article class="card" id="migrate" style="grid-column: 1 / -1;">
+        <div class="card-top">
+          <img src="/images/apps/amg.png" alt="MigrateAU app icon" width="62" height="62" style="width:62px;height:62px;border-radius:16px;flex:none;display:block;object-fit:cover" />
+          <div>
+            <div class="tagline tag-migrate">Australian Skilled Migration Guide</div>
+            <h3>MigrateAU</h3>
+          </div>
+          <span class="status status-live">Live now</span>
+        </div>
+        <p class="desc">A practical guide to Australian skilled migration, built around a comprehensive migration database — with a points calculator for subclasses 189, 190 and 491, state nomination tracking across all eight states and territories, and alerts when official information changes.</p>
+        <ul class="facts">
+          <li>SkillSelect points calculator (189 / 190 / 491)</li>
+          <li>State nomination tracking for all 8 states &amp; territories</li>
+          <li>Change alerts when government information is updated</li>
+          <li>Invitation round history and trends</li>
+        </ul>
+        <div class="card-actions">
+          <a class="store-btn" href="https://apps.apple.com/au/app/id6771335489" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16.37 12.6c.02 2.86 2.5 3.8 2.53 3.82-.02.07-.4 1.36-1.3 2.7-.79 1.15-1.6 2.3-2.9 2.32-1.26.02-1.67-.75-3.12-.75s-1.9.73-3.1.77c-1.24.05-2.19-1.25-2.98-2.4-1.63-2.36-2.88-6.66-1.2-9.57a4.64 4.64 0 0 1 3.92-2.38c1.22-.02 2.37.82 3.12.82.74 0 2.14-1.02 3.6-.87.62.03 2.35.25 3.46 1.88-.09.06-2.07 1.21-2.03 3.66M13.98 4.9c.66-.8 1.1-1.9.98-3-.95.04-2.1.63-2.78 1.43-.61.7-1.15 1.84-1 2.92 1.06.08 2.14-.54 2.8-1.35"/></svg>
+            Download on the App Store
+          </a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.jsmglobal.migration_au" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+            Get it on Google Play
+          </a>
+          <span class="price-note">Free on both stores</span>
+        </div>
+        <p class="micro">MigrateAU provides general information only. It is not a registered migration agent and does not provide migration advice. Always check details with the Department of Home Affairs or a registered migration agent before making visa decisions.</p>
+        <div class="legal-links">
+          <a href="/australia-migration-guide-privacy.html">Privacy Policy</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Standards ── -->
+<section class="standards" id="standards">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-eyebrow">Our Standards</div>
+      <h2>Why people choose JSM apps</h2>
+      <p>Exam preparation is a trust business. These are the rules every JSM product is built and checked against.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="p-icon"><svg viewBox="0 0 24 24"><path d="M9 12.5l2 2 4.5-5"/><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/></svg></div>
+        <h3>Audited before release</h3>
+        <p>Question banks are reviewed item by item before publication — PharmaPass AU&rsquo;s 422 questions passed a full clinical audit, and ACE&rsquo;s bank was re-checked question by question against the current official material.</p>
+      </div>
+      <div class="pillar">
+        <div class="p-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+        <h3>Built on official sources</h3>
+        <p>Our content starts from the sources that set the exams: <em>Our Common Bond</em> for citizenship, the published OPRA blueprint for pharmacy, and published Home Affairs data for migration.</p>
+      </div>
+      <div class="pillar">
+        <div class="p-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Independent &amp; transparent</h3>
+        <p>We&rsquo;re an independent studio — never affiliated with the bodies that run the exams. Every app publishes its pricing up front and carries a plain-English privacy policy on this site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── About ── -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <div class="section-eyebrow">About JSM Global</div>
+        <h2>An Australian studio, focused on preparation</h2>
+        <p>JSM Global Pty Ltd is a Queensland-based software studio. We build a small number of apps properly rather than many apps quickly: deep question banks, honest pricing, and content that is re-checked whenever the official material changes.</p>
+        <p>Our catalogue serves people at turning points — becoming a citizen, qualifying as a pharmacist in Australia, planning a skilled migration, or earning a high-risk work licence. If an app of ours can&rsquo;t help you prepare properly, we&rsquo;d rather not ship it.</p>
+      </div>
+      <div class="about-facts">
+        <dl>
+          <div><dt>Company</dt><dd>JSM Global Pty Ltd</dd></div>
+          <div><dt>ABN</dt><dd>42 692 719 789</dd></div>
+          <div><dt>Based in</dt><dd>Queensland, Australia</dd></div>
+          <div><dt>Support</dt><dd>support@jsmglobal.xyz</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div style="height: 64px"></div>
+
+    <div class="cta-band">
+      <h2>Preparing for the citizenship test?</h2>
+      <p>ACE is live now on the App Store and Google Play — 546 practice questions and 25 mock exams, ready when you are.</p>
+      <a class="btn btn-teal" href="/get/">Get ACE</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="/">
+          <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="40" height="40" style="width:40px;height:40px;flex:none;display:block" />
+          <span>
+            <span class="brand-name">JSM Global</span><br />
+            <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+          </span>
+        </a>
+        <p>Focused Australian apps for citizenship, professional exams, migration planning and licence preparation.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Apps</h4>
+        <a href="#apps">ACE — Aus Citizenship</a>
+        <a href="#apps">PharmaPass AU</a>
+        <a href="#migrate">MigrateAU</a>
+        <a href="#apps">Forklift Licence Test Prep AU</a>
+        <a href="/digital-products.html">Digital Products &amp; Templates</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/ace-privacy.html">ACE Privacy Policy</a>
+        <a href="/pharmapass-privacy.html">PharmaPass AU Privacy Policy</a>
+        <a href="/pharmapass-terms.html">PharmaPass AU Terms</a>
+        <a href="/forklift-privacy.html">Forklift Privacy Policy</a>
+        <a href="/forklift-terms.html">Forklift Terms</a>
+        <a href="/australia-migration-guide-privacy.html">MigrateAU Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About JSM Global</a>
+        <a href="#services">Our Services</a>
+        <a href="ai-visibility-audit.html">AI Visibility Audit</a>
+        <a href="cyber-security.html">Cyber Security Services</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 JSM Global Pty Ltd · ABN 42 692 719 789</span>
+      <span>Independent apps — not affiliated with the Australian Government.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

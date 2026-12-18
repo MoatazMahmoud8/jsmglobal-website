@@ -1,0 +1,35 @@
+import asyncio, os, sys, json
+sys.path.insert(0, os.path.expanduser("~/.local/lib/python3.12/site-packages"))
+from playwright.async_api import async_playwright
+OUT=os.path.expanduser("~/workspace/goals/jsm-global-website-monthly-audit/files/live-logo-swap")
+os.makedirs(OUT, exist_ok=True)
+EXE=os.path.expanduser("~/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell")
+async def main():
+    async with async_playwright() as pw:
+        b=await pw.chromium.launch(executable_path=EXE, args=["--no-sandbox","--no-proxy-server"], env={**os.environ, "no_proxy":"*"})
+        ctx=await b.new_context(viewport={"width":1440,"height":900})
+        p=await ctx.new_page()
+        await p.goto("http://127.0.0.1:8899/index.html", wait_until="networkidle")
+        checks={}
+        checks["logo"]=await p.evaluate("""() => Array.from(document.querySelectorAll('img[src*=\"jsm-mark\"]')).map(i=>({complete:i.complete, natural:i.naturalWidth, box:[i.clientWidth,i.clientHeight]}))""")
+        checks["icons"]=await p.evaluate("""() => Array.from(document.querySelectorAll('img[src*=\"/images/apps/\"]')).map(i=>({src:i.getAttribute('src'), complete:i.complete, natural:i.naturalWidth, box:[i.clientWidth,i.clientHeight]}))""")
+        checks["broken"]=await p.evaluate("""() => Array.from(document.images).filter(i=>i.complete&&i.naturalWidth===0).map(i=>i.getAttribute('src'))""")
+        checks["slogan_visible"]=await p.evaluate("""() => { const e=document.querySelector('.brand-sub'); const r=e.getBoundingClientRect(); return {text:e.innerText, visible:r.width>0&&r.height>0} }""")
+        print(json.dumps(checks, indent=1), flush=True)
+        await p.screenshot(path=os.path.join(OUT,"live-homepage-desktop.png"))
+        await p.evaluate("""() => document.querySelector('#apps').scrollIntoView()"""); await p.wait_for_timeout(700)
+        await p.screenshot(path=os.path.join(OUT,"live-homepage-apps-desktop.png"))
+        mob=await b.new_context(viewport={"width":390,"height":844}, is_mobile=True, has_touch=True)
+        mp=await mob.new_page()
+        await mp.goto("http://127.0.0.1:8899/index.html", wait_until="networkidle")
+        mc={}
+        mc["logo"]=await mp.evaluate("""() => Array.from(document.querySelectorAll('img[src*=\"jsm-mark\"]')).map(i=>({complete:i.complete, natural:i.naturalWidth, box:[i.clientWidth,i.clientHeight]}))""")
+        mc["icons"]=await mp.evaluate("""() => Array.from(document.querySelectorAll('img[src*=\"/images/apps/\"]')).map(i=>({src:i.getAttribute('src'), complete:i.complete, natural:i.naturalWidth}))""")
+        mc["overflow_x"]=await mp.evaluate("""() => document.documentElement.scrollWidth > window.innerWidth""")
+        print("MOBILE", json.dumps(mc, indent=1), flush=True)
+        await mp.screenshot(path=os.path.join(OUT,"live-homepage-mobile.png"))
+        await mp.evaluate("""() => document.querySelector('#apps').scrollIntoView()"""); await mp.wait_for_timeout(700)
+        await mp.screenshot(path=os.path.join(OUT,"live-homepage-apps-mobile.png"))
+        with open(os.path.join(OUT,"render-checks.json"),"w") as f: json.dump({"desktop":checks,"mobile":mc},f,indent=1)
+        await b.close(); print("SHOTS DONE")
+asyncio.run(main())

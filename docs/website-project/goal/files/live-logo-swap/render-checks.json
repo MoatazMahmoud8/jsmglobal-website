@@ -1,0 +1,108 @@
+{
+ "desktop": {
+  "logo": [
+   {
+    "complete": true,
+    "natural": 512,
+    "box": [
+     40,
+     40
+    ]
+   },
+   {
+    "complete": true,
+    "natural": 512,
+    "box": [
+     40,
+     40
+    ]
+   }
+  ],
+  "icons": [
+   {
+    "src": "/images/apps/ace.png",
+    "complete": true,
+    "natural": 256,
+    "box": [
+     62,
+     62
+    ]
+   },
+   {
+    "src": "/images/apps/pharmapass.png",
+    "complete": true,
+    "natural": 256,
+    "box": [
+     62,
+     62
+    ]
+   },
+   {
+    "src": "/images/apps/forklift.png",
+    "complete": true,
+    "natural": 256,
+    "box": [
+     62,
+     62
+    ]
+   },
+   {
+    "src": "/images/apps/amg.png",
+    "complete": true,
+    "natural": 256,
+    "box": [
+     62,
+     62
+    ]
+   }
+  ],
+  "broken": [],
+  "slogan_visible": {
+   "text": "APPS. CLOUD. SECURITY.",
+   "visible": true
+  }
+ },
+ "mobile": {
+  "logo": [
+   {
+    "complete": true,
+    "natural": 512,
+    "box": [
+     40,
+     40
+    ]
+   },
+   {
+    "complete": true,
+    "natural": 512,
+    "box": [
+     40,
+     40
+    ]
+   }
+  ],
+  "icons": [
+   {
+    "src": "/images/apps/ace.png",
+    "complete": true,
+    "natural": 256
+   },
+   {
+    "src": "/images/apps/pharmapass.png",
+    "complete": true,
+    "natural": 256
+   },
+   {
+    "src": "/images/apps/forklift.png",
+    "complete": true,
+    "natural": 256
+   },
+   {
+    "src": "/images/apps/amg.png",
+    "complete": true,
+    "natural": 256
+   }
+  ],
+  "overflow_x": false
+ }
+}

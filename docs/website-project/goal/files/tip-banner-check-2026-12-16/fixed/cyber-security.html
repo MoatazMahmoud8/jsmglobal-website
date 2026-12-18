@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Authorised penetration testing, vulnerability scanning and retesting for Australian businesses — by a CompTIA PenTest+ certified tester. Request a quotation from JSM Global." />
+  <meta property="og:title" content="Penetration Testing & Security Services in Australia | JSM Global" />
+  <meta property="og:description" content="Authorised penetration testing, vulnerability scanning and retesting for Australian businesses — by a CompTIA PenTest+ certified tester. Request a quotation from JSM Global." />
+  <meta property="og:url" content="https://jsmglobal.xyz/cyber-security.html" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://jsmglobal.xyz/cyber-security.html" />
+  <title>Penetration Testing &amp; Security Services in Australia | JSM Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy-950: #060D1A;
+      --navy-900: #0A1930;
+      --navy-800: #0E2242;
+      --navy-700: #16305C;
+      --teal:     #00C4A7;
+      --teal-dark:#009E86;
+      --amber:    #F59E0B;
+      --ink:      #0C1B2E;
+      --slate:    #4A5A6E;
+      --slate-2:  #7186A0;
+      --paper:    #F6F9FB;
+      --white:    #FFFFFF;
+      --line:     #DFE9F0;
+      --radius:   20px;
+      --shadow:   0 18px 45px rgba(6, 22, 44, .10);
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── Nav (same as homepage) ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(6, 13, 26, .92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner {
+      max-width: 1180px; margin: 0 auto; padding: 14px 24px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 11px; flex: none;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: #fff; font-weight: 900; font-size: 14px; letter-spacing: .4px;
+      display: grid; place-items: center;
+    }
+    .brand-name { color: #fff; font-weight: 800; font-size: 17px; line-height: 1.15; }
+    .brand-sub { color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: 1.6px; }
+    .nav-links { margin-left: auto; display: flex; align-items: center; gap: 30px; }
+    .nav-links a {
+      color: #C7D3E2; text-decoration: none; font-size: 14px; font-weight: 600;
+      transition: color .2s;
+      position: relative;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a:not(.nav-cta)::after {
+      content: ''; position: absolute; left: 0; bottom: -5px; height: 2px; width: 100%;
+      background: var(--teal); transform: scaleX(0); transform-origin: left;
+      transition: transform .18s ease;
+    }
+    .nav-links a:not(.nav-cta):hover::after { transform: scaleX(1); }
+    .nav-cta {
+      background: var(--teal); color: #04241D !important; padding: 9px 18px;
+      border-radius: 10px; font-weight: 700 !important;
+    }
+    .nav-cta:hover { background: #22D3B8; }
+    @media (max-width: 760px) { .nav-links a:not(.nav-cta) { display: none; } }
+
+    /* ── Hero ── */
+    .hero {
+      background:
+        radial-gradient(ellipse 75% 55% at 50% -5%, rgba(0,196,167,.20) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 40% at 88% 110%, rgba(245,158,11,.10) 0%, transparent 55%),
+        linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%);
+      color: #fff; text-align: center;
+      padding: 104px 24px 92px;
+    }
+    .hero-eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 2.2px;
+      color: var(--teal); border: 1px solid rgba(0,196,167,.45);
+      padding: 7px 16px; border-radius: 100px; margin-bottom: 28px;
+      background: rgba(0,196,167,.08);
+    }
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px); font-weight: 900; line-height: 1.07;
+      letter-spacing: -1.4px; max-width: 860px; margin: 0 auto 22px;
+    }
+    .hero h1 span { color: var(--teal); }
+    .hero-sub {
+      font-size: clamp(16px, 2.2vw, 19px); color: #B9C8DA;
+      max-width: 700px; margin: 0 auto 18px; line-height: 1.7;
+    }
+    .hero-delivery { color: #8FA5BF; font-size: 15px; font-weight: 600; margin-bottom: 40px; }
+    .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 14px 26px; border-radius: 12px; text-decoration: none;
+      font-size: 15px; font-weight: 700; transition: transform .2s, box-shadow .2s, background .2s;
+      min-height: 48px;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-teal { background: var(--teal); color: #04241D; box-shadow: 0 8px 24px rgba(0,196,167,.30); }
+    .btn-teal:hover { background: #22D3B8; }
+    .btn-ghost { background: rgba(255,255,255,.06); color: #fff; border: 1px solid rgba(255,255,255,.22); }
+    .btn-ghost:hover { background: rgba(255,255,255,.12); }
+    .btn-navy { background: var(--navy-900); color: #fff; }
+    .btn-navy:hover { background: var(--navy-700); }
+    .hero-trust { margin-top: 34px; color: #8FA5BF; font-size: 13.5px; font-weight: 600; max-width: 640px; margin-left: auto; margin-right: auto; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-eyebrow, .hero h1, .hero-sub, .hero-delivery, .hero-ctas, .hero-trust {
+      animation: fadeUp .55s ease-out both;
+    }
+    .hero h1 { animation-delay: .08s; }
+    .hero-sub { animation-delay: .16s; }
+    .hero-delivery { animation-delay: .22s; }
+    .hero-ctas { animation-delay: .28s; }
+    .hero-trust { animation-delay: .34s; }
+
+    /* ── Sections ── */
+    section { padding: 92px 0; }
+    .section-head { text-align: center; max-width: 700px; margin: 0 auto 56px; }
+    .section-eyebrow {
+      font-size: 12px; font-weight: 800; letter-spacing: 2px; color: var(--teal-dark);
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .section-head h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 900; letter-spacing: -.8px; line-height: 1.15; }
+    .section-head p { color: var(--slate); margin-top: 14px; font-size: 16.5px; }
+    .section-white { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+    /* Scroll reveal — only hides content when JS is running (html.js) */
+    .js [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity .45s ease, transform .45s ease; }
+    .js [data-reveal].revealed { opacity: 1; transform: none; }
+
+    /* ── Service cards ── */
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    @media (max-width: 900px) { .services { grid-template-columns: 1fr; } }
+    .svc-card {
+      position: relative; background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 36px;
+      transition: transform .25s, border-color .25s;
+    }
+    .svc-card::after {
+      content: ''; position: absolute; inset: 0; border-radius: var(--radius);
+      box-shadow: var(--shadow); opacity: 0; transition: opacity .25s; pointer-events: none;
+    }
+    .svc-card:hover { transform: translateY(-5px); border-color: rgba(0,196,167,.55); }
+    .svc-card:hover::after { opacity: 1; }
+    .svc-icon {
+      width: 52px; height: 52px; border-radius: 14px; margin-bottom: 18px;
+      background: rgba(0,196,167,.12); color: var(--teal-dark);
+      display: grid; place-items: center; transition: transform .25s;
+    }
+    .svc-card:hover .svc-icon { transform: scale(1.03); }
+    .svc-icon svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-card h3 { font-size: 21px; font-weight: 900; letter-spacing: -.3px; margin-bottom: 10px; }
+    .svc-card p { color: var(--slate); font-size: 15.5px; line-height: 1.7; }
+
+    /* ── Steps ── */
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; }
+    @media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+    .step { padding: 6px 2px; }
+    .step-num {
+      width: 46px; height: 46px; border-radius: 50%; margin-bottom: 16px;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff;
+      display: grid; place-items: center; font-weight: 900; font-size: 17px;
+    }
+    .step h3 { font-size: 16.5px; font-weight: 800; margin-bottom: 8px; }
+    .step p { color: var(--slate); font-size: 14.5px; line-height: 1.65; }
+
+    /* ── Experience ── */
+    .exp-panel {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 40px; max-width: 860px; margin: 0 auto;
+    }
+    .exp-panel p { color: var(--slate); font-size: 16px; line-height: 1.75; margin-bottom: 18px; }
+    .exp-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .exp-list li { display: flex; gap: 11px; font-size: 15.5px; align-items: baseline; }
+    .exp-list li::before { content: '✓'; color: var(--teal-dark); font-weight: 900; flex: none; }
+    .exp-list .exp-note { color: var(--slate-2); font-size: 14px; }
+
+    /* ── Certifications (navy) ── */
+    .certs { background: linear-gradient(180deg, var(--navy-950), var(--navy-900)); color: #fff; }
+    .certs .section-head p { color: #B9C8DA; }
+    .certs .section-eyebrow { color: var(--teal); }
+    .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 1020px; margin: 0 auto; }
+    @media (max-width: 900px) { .cert-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .cert-grid { grid-template-columns: 1fr; } }
+    .cert-card {
+      background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.13);
+      border-radius: 16px; padding: 26px;
+    }
+    .cert-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
+    .cert-card p { color: #B9C8DA; font-size: 14px; line-height: 1.6; }
+    .cert-subhead { max-width: 1020px; margin: 44px auto 18px; text-align: left; }
+    .cert-subhead h3 { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
+    .cert-subhead p { color: #B9C8DA; font-size: 14px; line-height: 1.6; }
+    .cert-note { max-width: 860px; margin: 34px auto 0; color: #8FA5BF; font-size: 13px; line-height: 1.7; text-align: center; }
+
+    /* ── Quotation form ── */
+    .form-panel {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 40px; max-width: 860px; margin: 0 auto; box-shadow: 0 4px 18px rgba(6,22,44,.04);
+    }
+    @media (max-width: 560px) { .form-panel { padding: 26px 20px; } }
+    .form-intro { color: var(--slate); font-size: 15.5px; line-height: 1.7; margin-bottom: 8px; }
+    .form-important {
+      background: rgba(245,158,11,.10); border: 1px solid rgba(245,158,11,.45);
+      color: #7A5200; border-radius: 12px; padding: 13px 16px;
+      font-size: 14px; font-weight: 600; margin: 18px 0 26px; line-height: 1.6;
+    }
+    fieldset { border: 1px solid var(--line); border-radius: 14px; padding: 24px; margin-bottom: 24px; }
+    legend { font-size: 15px; font-weight: 800; padding: 0 8px; }
+    .fieldset-help { color: var(--slate); font-size: 14px; line-height: 1.65; margin-bottom: 18px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 700px) { .form-row { grid-template-columns: 1fr; } }
+    .form-group { margin-bottom: 18px; }
+    .form-group label, .group-label { display: block; font-size: 13.5px; font-weight: 700; margin-bottom: 7px; }
+    .form-group input[type="text"], .form-group input[type="email"], .form-group input[type="tel"],
+    .form-group select, .form-group textarea {
+      width: 100%; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 11px;
+      font: inherit; font-size: 15px; color: var(--ink); background: var(--white);
+      transition: border-color .18s;
+    }
+    .form-group textarea { min-height: 96px; resize: vertical; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none; border-color: var(--teal);
+    }
+    .check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 18px; margin-bottom: 18px; }
+    @media (max-width: 560px) { .check-grid { grid-template-columns: 1fr; } }
+    .check-item { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; min-height: 24px; }
+    .check-item input { width: 19px; height: 19px; margin-top: 2px; flex: none; accent-color: var(--teal-dark); }
+    .radio-row { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
+    .excluded-list { list-style: none; margin: 0 0 18px; display: flex; flex-direction: column; gap: 8px; }
+    .excluded-list li { font-size: 14.5px; color: var(--slate); display: flex; gap: 10px; align-items: baseline; }
+    .excluded-list li::before { content: '✕'; color: #B45309; font-weight: 900; flex: none; font-size: 12px; }
+    .gate-box { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 14px; }
+    .gate-box .check-item { font-size: 14.5px; line-height: 1.6; }
+    .submit-btn {
+      background: var(--teal); color: #04241D; border: none; cursor: pointer;
+      padding: 15px 30px; border-radius: 12px; font: inherit; font-size: 15.5px; font-weight: 800;
+      min-height: 52px; transition: background .2s, transform .2s; width: 100%;
+    }
+    .submit-btn:hover { background: #22D3B8; transform: translateY(-1px); }
+    .form-message { display: none; padding: 13px 16px; border-radius: 11px; font-size: 14px; font-weight: 600; margin-bottom: 18px; line-height: 1.6; }
+    .form-message.show { display: block; background: rgba(0,196,167,.12); color: #065F4D; border: 1px solid rgba(0,196,167,.4); }
+    .form-message.error { background: rgba(245,158,11,.14); color: #7A5200; border-color: rgba(245,158,11,.5); }
+    .form-note { font-size: 13px; color: var(--slate-2); margin-top: 16px; line-height: 1.6; }
+    .form-fallback { font-size: 14.5px; margin-top: 14px; }
+    .form-fallback a { color: var(--teal-dark); font-weight: 700; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+    /* ── FAQ ── */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .faq-item { border: 1px solid var(--line); border-radius: 14px; background: var(--white); overflow: hidden; }
+    .faq-item summary {
+      cursor: pointer; list-style: none; padding: 18px 20px; min-height: 48px;
+      font-size: 15.5px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '▾'; color: var(--teal-dark); font-weight: 900; flex: none; }
+    .faq-item .faq-answer { padding: 0 20px 18px; color: var(--slate); font-size: 14.5px; line-height: 1.7; }
+
+    /* ── CTA band ── */
+    .cta-band {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      border-radius: 26px; padding: 56px 40px; text-align: center; color: #fff;
+    }
+    .cta-band h2 { font-size: clamp(25px, 3.6vw, 34px); font-weight: 900; letter-spacing: -.6px; margin-bottom: 14px; }
+    .cta-band p { color: #B9C8DA; max-width: 540px; margin: 0 auto 30px; font-size: 16px; }
+    .cta-contact { margin-top: 22px; color: #B9C8DA; font-size: 15px; }
+    .cta-contact a { color: var(--teal); font-weight: 700; text-decoration: none; }
+    .page-date { text-align: center; color: var(--slate-2); font-size: 13px; margin-top: 28px; }
+
+    /* ── Footer (same as homepage) ── */
+    footer { background: var(--navy-950); color: #A9BCD2; padding: 70px 0 0; margin-top: 92px; }
+    .footer-inner {
+      display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1fr; gap: 40px; padding-bottom: 48px;
+    }
+    @media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .footer-inner { grid-template-columns: 1fr; } }
+    footer h4 { color: #fff; font-size: 13px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 18px; }
+    .footer-col a { display: block; color: #A9BCD2; text-decoration: none; font-size: 14px; margin-bottom: 11px; }
+    .footer-col a:hover { color: var(--teal); }
+    .footer-brand p { font-size: 14px; line-height: 1.7; margin-top: 16px; max-width: 300px; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.09); padding: 22px 0;
+      font-size: 13px; color: #7288A3; display: flex; gap: 10px 26px; flex-wrap: wrap;
+    }
+
+    /* ── Reduced motion (mandatory) ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jsmglobal.xyz/#org",
+      "name": "JSM Global Pty Ltd",
+      "url": "https://jsmglobal.xyz/",
+      "email": "support@jsmglobal.xyz"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://jsmglobal.xyz/cyber-security.html#pentest",
+      "name": "Penetration Testing",
+      "serviceType": "Penetration testing",
+      "provider": { "@id": "https://jsmglobal.xyz/#org" },
+      "areaServed": { "@type": "Country", "name": "Australia" },
+      "description": "We simulate a real attack against your website, app, network or cloud environment — within a scope you approve in advance — and show you exactly what we could access, how, and how to fix it. You receive a written report with findings ranked by risk and practical remediation steps."
+    },
+    {
+      "@type": "Service",
+      "name": "Vulnerability Scanning & Verification",
+      "serviceType": "Vulnerability scanning",
+      "provider": { "@id": "https://jsmglobal.xyz/#org" },
+      "areaServed": { "@type": "Country", "name": "Australia" },
+      "description": "We run technical vulnerability scans against the systems in scope and manually verify what the scanner finds, so your report lists real, confirmed issues — with evidence and severity — not raw scanner noise."
+    },
+    {
+      "@type": "Service",
+      "name": "Cloud Penetration Testing",
+      "serviceType": "Cloud penetration testing",
+      "provider": { "@id": "https://jsmglobal.xyz/#org" },
+      "areaServed": { "@type": "Country", "name": "Australia" },
+      "description": "Already running on AWS or Azure? We test your existing cloud environment in practice — within the agreed scope, we check what an attacker could actually reach or misuse. This is testing of a live environment, not architecture or design consulting."
+    },
+    {
+      "@type": "Service",
+      "name": "Retest / Fix Verification",
+      "serviceType": "Security retesting",
+      "provider": { "@id": "https://jsmglobal.xyz/#org" },
+      "areaServed": { "@type": "Country", "name": "Australia" },
+      "description": "Once you have fixed the issues from a test, we retest exactly those findings and confirm, in writing, which are closed and which are still open."
+    },
+    {
+      "@type": "Service",
+      "name": "AWS Cloud Solutions",
+      "serviceType": "Cloud architecture and migration (general IT)",
+      "provider": { "@id": "https://jsmglobal.xyz/#org" },
+      "areaServed": { "@type": "Country", "name": "Australia" },
+      "description": "Design, build and migration of AWS cloud solutions — accounts, networking, storage and applications structured properly from the start — delivered by an AWS Certified Solutions Architect – Associate. This is general cloud architecture work, offered separately from our security testing services."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jsmglobal.xyz/" },
+        { "@type": "ListItem", "position": 2, "name": "Cyber Security Services", "item": "https://jsmglobal.xyz/cyber-security.html" }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Mobile fix 2026-12-16: no element may force horizontal scrolling; header fits 360px -->
+  <style>
+    html, body { overflow-x: hidden; }
+    img, svg, video, iframe, table { max-width: 100%; }
+    @media (max-width: 480px) {
+      .nav-inner { padding: 10px 14px; gap: 10px; }
+      .brand { gap: 8px; min-width: 0; }
+      .brand-name { font-size: 15px; white-space: nowrap; }
+      .brand-sub { font-size: 9px; letter-spacing: 1px; }
+      .nav-links { gap: 10px; }
+      .nav-cta { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="40" height="40" style="width:40px;height:40px;flex:none;display:block" />
+      <span>
+        <span class="brand-name">JSM Global</span><br />
+        <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="/#apps">Our Apps</a>
+      <a href="digital-products.html">Digital Products</a>
+      <a href="cyber-security.html" aria-current="page">Cyber Security</a>
+      <a href="/#standards">Our Standards</a>
+      <a href="/#about">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="/get/">Get ACE</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<header class="hero">
+  <span class="hero-eyebrow">JSM GLOBAL — CYBER SECURITY SERVICES</span>
+  <h1>Penetration Testing &amp; <span>Cyber Security Services</span></h1>
+  <p class="hero-sub">Find out where your systems can be broken into — before someone else does. JSM Global offers authorised penetration testing, vulnerability scanning and verification, cloud penetration testing and fix retesting for Australian businesses, delivered by a certified penetration tester.</p>
+  <p class="hero-delivery">Based in Queensland, delivering remotely to clients across Australia.</p>
+  <div class="hero-ctas">
+    <a class="btn btn-teal" href="#quote">Request a quotation</a>
+    <a class="btn btn-ghost" href="#services">See our services</a>
+  </div>
+  <p class="hero-trust">Testing is only ever performed with the system owner&rsquo;s written authorisation, within an agreed scope and agreed testing window.</p>
+</header>
+
+<!-- ── Services ── -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Services</div>
+      <h2>What we do</h2>
+      <p>JSM Global provides penetration testing in Australia for websites, apps, networks and cloud environments. If you are comparing pen testing services in Australia, start with the quotation form below — tell us what you have, and we will tell you honestly what testing makes sense for it.</p>
+    </div>
+    <div class="services">
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h3>Penetration Testing</h3>
+        <p>We simulate a real attack against your website, app, network or cloud environment — within a scope you approve in advance — and show you exactly what we could access, how, and how to fix it. You receive a written report with findings ranked by risk and practical remediation steps.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/></svg></div>
+        <h3>Vulnerability Scanning &amp; Verification</h3>
+        <p>We run technical vulnerability scans against the systems in scope and manually verify what the scanner finds, so your report lists real, confirmed issues — with evidence and severity — not raw scanner noise.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 0 0 .4-8.98 6 6 0 0 0-11.7 1.62A4 4 0 0 0 7 19z"/></svg></div>
+        <h3>Cloud Penetration Testing</h3>
+        <p>Already running on AWS or Azure? We test your existing cloud environment in practice — within the agreed scope, we check what an attacker could actually reach or misuse. This is testing of a live environment, not architecture or design consulting.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></div>
+        <h3>Retest / Fix Verification</h3>
+        <p>Once you have fixed the issues from a test, we retest exactly those findings and confirm, in writing, which are closed and which are still open.</p>
+      </div>
+      <div class="svc-card" data-reveal>
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+        <h3>AWS Cloud Solutions</h3>
+        <p>Design, build and migration of AWS cloud solutions — accounts, networking, storage and applications structured properly from the start — delivered by an AWS Certified Solutions Architect – Associate. This is general cloud architecture work, offered separately from our security testing services.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── How it works ── -->
+<section class="section-white" id="process">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Process</div>
+      <h2>How an engagement works</h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal>
+        <div class="step-num">1</div>
+        <h3>Request a quotation</h3>
+        <p>Tell us what you have: your website, app, network or cloud environment, and what you want tested.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">2</div>
+        <h3>Scope &amp; written authorisation</h3>
+        <p>We agree exactly what is in scope, what is out of scope, and when testing will happen. Testing starts only after the system owner has authorised it in writing.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">3</div>
+        <h3>Testing</h3>
+        <p>We test within the agreed scope and window, and stop and contact you immediately if we find something critical.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">4</div>
+        <h3>Report &amp; fixes</h3>
+        <p>You receive a written report: what we found, how serious each issue is, and how to fix it.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-num">5</div>
+        <h3>Retest (optional)</h3>
+        <p>Once you have applied fixes, we can retest the same findings to confirm they are closed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Experience ── -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Track record</div>
+      <h2>Experience</h2>
+    </div>
+    <div class="exp-panel" data-reveal>
+      <p>Before JSM Global&rsquo;s own apps and services reach the public, they are security tested in-house. Penetration testing and security review have been performed across JSM Global&rsquo;s own product portfolio, including:</p>
+      <ul class="exp-list">
+        <li><span><strong>ACE — Aus Citizenship</strong> <span class="exp-note">(citizenship test preparation app)</span></span></li>
+        <li><span><strong>Australia Migration Guide (AMG)</strong> <span class="exp-note">(skilled migration guide app)</span></span></li>
+        <li><span><strong>PharmaPass AU</strong> <span class="exp-note">(OPRA exam preparation app)</span></span></li>
+        <li><span><strong>Bandello</strong> <span class="exp-note">(NSW Selective test practice app)</span></span></li>
+        <li><span><strong>Five Stars Mate</strong> <span class="exp-note">(business services platform)</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Certifications ── -->
+<section class="certs" id="certifications">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Credentials</div>
+      <h2>Certified expertise</h2>
+      <p>Security work by JSM Global is led by a certified penetration tester, holding:</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card" data-reveal>
+        <h3>CompTIA PenTest+</h3>
+        <p>Penetration testing — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>CompTIA CySA+</h3>
+        <p>Cybersecurity analysis — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>CompTIA Security+</h3>
+        <p>Security foundations — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>CompTIA SecAI+</h3>
+        <p>Held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>AWS Certified Solutions Architect – Associate</h3>
+        <p>Cloud architecture (earned August 2025) — held by JSM Global's lead security tester.</p>
+      </div>
+    </div>
+    <div class="cert-subhead" data-reveal>
+      <h3>CompTIA stackable certifications</h3>
+      <p>Stackable certifications awarded by CompTIA for holding the CompTIA certifications above in combination — they are not separate, independent certifications.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card" data-reveal>
+        <h3>CompTIA Security Analytics Professional (CSAP)</h3>
+        <p>Stackable certification, awarded for holding CompTIA Security+ and CompTIA CySA+ — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>CompTIA Network Vulnerability Assessment Professional (CNVP)</h3>
+        <p>Stackable certification, awarded for holding CompTIA Security+ and CompTIA PenTest+ — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>CompTIA Network Security Professional (CNSP)</h3>
+        <p>Stackable certification, awarded for holding CompTIA Security+, CompTIA PenTest+ and CompTIA CySA+ — held by JSM Global's lead security tester.</p>
+      </div>
+    </div>
+    <div class="cert-subhead" data-reveal>
+      <h3>Additional security &amp; technology credentials</h3>
+      <p>Further certifications and learning badges held by the same individual, each labelled with its type and level.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card" data-reveal>
+        <h3>Cisco CCNA</h3>
+        <p>Formal certification, networking — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</h3>
+        <p>Formal certification, fundamentals level — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3>
+        <p>Formal certification, fundamentals level — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>Microsoft Certified: Azure AI Fundamentals (AI-900)</h3>
+        <p>Formal certification, fundamentals level — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>AWS Certified Cloud Practitioner</h3>
+        <p>Formal certification, foundational level — renewed through the AWS Certified Solutions Architect – Associate listed above — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>Aviatrix Certified Engineer – Multi-Cloud Network Associate</h3>
+        <p>Associate certification — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>ISO/IEC 27001 Information Security Associate (SkillFront)</h3>
+        <p>Associate badge — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>Cisco Data Center Nexus Dashboard Essentials</h3>
+        <p>Cisco learning badge — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>Understanding Cisco Network Automation Essentials</h3>
+        <p>Cisco learning badge — held by JSM Global's lead security tester.</p>
+      </div>
+      <div class="cert-card" data-reveal>
+        <h3>AI Solutions on Cisco Infrastructure Essentials</h3>
+        <p>Cisco learning badge — held by JSM Global's lead security tester.</p>
+      </div>
+    </div>
+    <p class="cert-note">CompTIA, PenTest+, CySA+, Security+ and SecAI+ are trademarks/certifications of CompTIA. AWS and AWS Certified are trademarks/certifications of Amazon Web Services. Microsoft, Microsoft Certified, Azure, Cisco, Aviatrix and SkillFront names and credentials are trademarks/certifications of their respective owners. Listing these certifications and badges states that JSM Global's lead security tester holds them; it does not imply endorsement or partnership by CompTIA, AWS, Microsoft, Cisco, Aviatrix or SkillFront.</p>
+  </div>
+</section>
+
+<!-- ── Request a quotation ── -->
+<section class="section-white" id="quote">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Get started</div>
+      <h2>Request a quotation</h2>
+    </div>
+    <div class="form-panel" data-reveal>
+      <p class="form-intro">Tell us what you would like tested. The more accurately you describe your systems, the more accurate your quotation will be. We reply by email with next steps and, where the scope is clear, a quotation — or questions to clarify the scope first.</p>
+      <p class="form-important"><strong>Important:</strong> Only request testing for systems you own or are authorised to have tested. Testing cannot proceed without the system owner&rsquo;s written authorisation.</p>
+
+      <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+
+      <form id="quoteForm" novalidate>
+        <fieldset>
+          <legend>Your details</legend>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-name">Your name *</label>
+              <input type="text" id="q-name" name="name" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="q-business">Business / organisation name *</label>
+              <input type="text" id="q-business" name="business" autocomplete="organization" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-email">Business email *</label>
+              <input type="email" id="q-email" name="email" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="q-phone">Phone (optional)</label>
+              <input type="tel" id="q-phone" name="phone" autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="q-service">Service required *</label>
+            <select id="q-service" name="service" required>
+              <option value="">Select a service…</option>
+              <option value="Penetration Testing">Penetration Testing</option>
+              <option value="Vulnerability Scanning &amp; Verification">Vulnerability Scanning &amp; Verification</option>
+              <option value="Cloud Penetration Testing">Cloud Penetration Testing</option>
+              <option value="Retest / Fix Verification">Retest / Fix Verification</option>
+              <option value="AWS Cloud Solutions">AWS Cloud Solutions</option>
+              <option value="Not sure — advise me">Not sure — advise me</option>
+            </select>
+          </div>
+          <span class="group-label" id="q-targets-label">What is to be tested? *</span>
+          <div class="check-grid" role="group" aria-labelledby="q-targets-label">
+            <label class="check-item"><input type="checkbox" name="q-target" value="Website" /> Website</label>
+            <label class="check-item"><input type="checkbox" name="q-target" value="Web application" /> Web application</label>
+            <label class="check-item"><input type="checkbox" name="q-target" value="Mobile app" /> Mobile app</label>
+            <label class="check-item"><input type="checkbox" name="q-target" value="Internal network" /> Internal network</label>
+            <label class="check-item"><input type="checkbox" name="q-target" value="External network / servers" /> External network / servers</label>
+            <label class="check-item"><input type="checkbox" name="q-target" value="Cloud environment" /> Cloud environment</label>
+            <label class="check-item"><input type="checkbox" name="q-target" value="API" /> API</label>
+            <label class="check-item"><input type="checkbox" name="q-target" value="Other" /> Other</label>
+          </div>
+          <div class="form-group">
+            <label for="q-targets-detail">Targets in scope *</label>
+            <textarea id="q-targets-detail" name="targets_detail" placeholder="URLs, app names, IP ranges or cloud accounts — as much as you can list. The exact scope is agreed in writing before any testing." required></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-size">Approximate size (optional)</label>
+              <input type="text" id="q-size" name="size" placeholder="e.g. number of pages, endpoints, users, servers or accounts" />
+            </div>
+            <div class="form-group">
+              <label for="q-timeline">Preferred timeline</label>
+              <select id="q-timeline" name="timeline">
+                <option value="">Select…</option>
+                <option value="ASAP">ASAP</option>
+                <option value="Within 1 month">Within 1 month</option>
+                <option value="1–3 months">1–3 months</option>
+                <option value="Planning ahead">Planning ahead</option>
+              </select>
+            </div>
+          </div>
+          <span class="group-label" id="q-cloud-label">Cloud provider (if any)</span>
+          <div class="check-grid" role="group" aria-labelledby="q-cloud-label">
+            <label class="check-item"><input type="checkbox" name="q-cloud" value="AWS" /> AWS</label>
+            <label class="check-item"><input type="checkbox" name="q-cloud" value="Azure" /> Azure</label>
+            <label class="check-item"><input type="checkbox" name="q-cloud" value="Google Cloud" /> Google Cloud</label>
+            <label class="check-item"><input type="checkbox" name="q-cloud" value="Other" /> Other</label>
+            <label class="check-item"><input type="checkbox" name="q-cloud" value="None" /> None</label>
+          </div>
+          <span class="group-label" id="q-prev-label">Previous testing?</span>
+          <div class="radio-row" role="radiogroup" aria-labelledby="q-prev-label">
+            <label class="check-item"><input type="radio" name="q-prev" value="Never" /> Never</label>
+            <label class="check-item"><input type="radio" name="q-prev" value="Yes — within last 12 months" /> Yes — within last 12 months</label>
+            <label class="check-item"><input type="radio" name="q-prev" value="Yes — over 12 months ago" /> Yes — over 12 months ago</label>
+          </div>
+          <div class="form-group">
+            <label for="q-concerns">What concerns you most? *</label>
+            <textarea id="q-concerns" name="concerns" placeholder="In your words: an incident, a compliance requirement, a launch, a customer requirement, or a general check." required></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Scope — what we test</legend>
+          <p class="fieldset-help"><strong>Scope means: what exactly should we test — and what should we NOT touch?</strong> You do not need to know the technical terms. Choose from the options below, change anything you like, or pick &ldquo;Not sure — advise me&rdquo; and we will work it out with you.</p>
+          <div class="form-group">
+            <label for="q-scope-what">What should we test? *</label>
+            <select id="q-scope-what" name="scope_what" required>
+              <option value="">Select…</option>
+              <option value="Website only">Website only</option>
+              <option value="Website + web application">Website + web application</option>
+              <option value="Mobile app">Mobile app</option>
+              <option value="Cloud environment">Cloud environment</option>
+              <option value="Internal network">Internal network</option>
+              <option value="External servers">External servers</option>
+              <option value="API">API</option>
+              <option value="Combination">Combination</option>
+              <option value="Not sure — advise me">Not sure — advise me</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-scope-access">How should we log in to test?</label>
+              <select id="q-scope-access" name="scope_access">
+                <option value="">Select…</option>
+                <option value="No login (test from outside)">No login (test from outside)</option>
+                <option value="With a normal user login">With a normal user login</option>
+                <option value="With an admin login">With an admin login</option>
+                <option value="Not sure — advise me">Not sure — advise me</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="q-scope-subdomains">Subdomains / related systems</label>
+              <select id="q-scope-subdomains" name="scope_subdomains">
+                <option value="">Select…</option>
+                <option value="Include them">Include them</option>
+                <option value="Exclude them">Exclude them</option>
+                <option value="Not sure">Not sure</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="q-scope-out">Anything explicitly out of scope?</label>
+            <select id="q-scope-out" name="scope_out">
+              <option value="">Select…</option>
+              <option value="Nothing specific">Nothing specific</option>
+              <option value="Parts of the production/live system (named below)">Parts of the production/live system (named below)</option>
+              <option value="Third-party systems">Third-party systems</option>
+              <option value="Other (written below)">Other (written below)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="q-scope-notes">Anything else about what you want tested? Write it in your own words:</label>
+            <textarea id="q-scope-notes" name="scope_notes"></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Rules of Engagement — how we test</legend>
+          <p class="fieldset-help"><strong>Rules of Engagement means: how are we allowed to test, and when?</strong> Again, no technical knowledge needed — choose what suits you, or pick &ldquo;Not sure — advise me&rdquo;.</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-roe-window">When may we test?</label>
+              <select id="q-roe-window" name="roe_window">
+                <option value="">Select…</option>
+                <option value="Business hours">Business hours</option>
+                <option value="After hours">After hours</option>
+                <option value="Weekends only">Weekends only</option>
+                <option value="Any time">Any time</option>
+                <option value="Specific dates (written below)">Specific dates (written below)</option>
+                <option value="Not sure — advise me">Not sure — advise me</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="q-roe-techniques">What techniques are allowed?</label>
+              <select id="q-roe-techniques" name="roe_techniques">
+                <option value="">Select…</option>
+                <option value="Vulnerability scanning">Vulnerability scanning</option>
+                <option value="Attempt to exploit found vulnerabilities">Attempt to exploit found vulnerabilities</option>
+                <option value="Login testing">Login testing</option>
+                <option value="All of these">All of these</option>
+                <option value="Scanning only — do not exploit">Scanning only — do not exploit</option>
+                <option value="Not sure — advise me">Not sure — advise me</option>
+              </select>
+            </div>
+          </div>
+          <span class="group-label">Always excluded, unless separately agreed in writing:</span>
+          <ul class="excluded-list">
+            <li>Denial-of-service / disruption testing</li>
+            <li>Deleting or changing data</li>
+            <li>Social engineering of staff</li>
+            <li>Physical access testing</li>
+          </ul>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-roe-critical">If we find something critical</label>
+              <select id="q-roe-critical" name="roe_critical">
+                <option value="">Select…</option>
+                <option value="Stop and contact me immediately">Stop and contact me immediately</option>
+                <option value="Continue testing and report at the end">Continue testing and report at the end</option>
+                <option value="Not sure — advise me">Not sure — advise me</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="q-roe-contact">Best contact during testing</label>
+              <select id="q-roe-contact" name="roe_contact">
+                <option value="">Select…</option>
+                <option value="Email">Email</option>
+                <option value="Phone">Phone</option>
+                <option value="Both">Both</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="q-roe-notes">Anything else about how / when you want us to test? Write it in your own words:</label>
+            <textarea id="q-roe-notes" name="roe_notes"></textarea>
+          </div>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="q-ownwords">Tell us exactly what you want, in your own words:</label>
+          <textarea id="q-ownwords" name="own_words" placeholder="Anything the options above did not cover — describe the job in your own words."></textarea>
+        </div>
+
+        <div class="gate-box">
+          <label class="check-item"><input type="checkbox" id="q-auth" name="authorisation" value="Confirmed" /> <span>I confirm that I own the systems listed above, or I am authorised by the owner to arrange security testing of them. I understand testing can only proceed with the system owner&rsquo;s written authorisation. *</span></label>
+        </div>
+        <div class="gate-box">
+          <label class="check-item"><input type="checkbox" id="q-privacy" name="privacy_consent" value="Agreed" /> <span>I agree to JSM Global using this information to prepare my quotation and reply to me. *</span></label>
+        </div>
+
+        <div class="hp" aria-hidden="true">
+          <label>Leave this field empty<input type="text" id="q-hp" name="company_website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <button type="submit" class="submit-btn">Send quotation request</button>
+        <p class="form-note">* Required fields. Pressing Send opens your email app with the request addressed to support@jsmglobal.xyz, ready to send. These choices help us prepare your quotation — the final scope and Rules of Engagement are agreed and signed in writing before any testing starts.</p>
+        <p class="form-fallback">Problems with the form? Email us at <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a></p>
+        <p class="form-note">Information you send is used only to prepare your quotation and respond to you. It is not sold or shared for marketing.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">FAQ</div>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" data-reveal>
+        <summary>Do I need to authorise the test in writing?</summary>
+        <div class="faq-answer"><p>Yes. Penetration testing involves attempting to access systems in ways that are only lawful with the owner&rsquo;s permission. Before any testing, we agree a written scope and authorisation covering what will be tested, how, and when.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Will testing break my website or interrupt my business?</summary>
+        <div class="faq-answer"><p>Testing is planned around an agreed window and agreed methods, and we avoid actions intended to disrupt your service unless you specifically ask for that kind of testing and agree it in writing. No test can be guaranteed risk-free, which is why scope, timing and contacts are agreed before we start.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>What do I receive at the end?</summary>
+        <div class="faq-answer"><p>A written report describing each finding, its risk, the evidence for it, and recommended fixes — plus a summary you can share with your developer or IT provider.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>How is a quotation calculated?</summary>
+        <div class="faq-answer"><p>On scope: what is being tested, how large and complex it is, and how urgently you need it. That is why the quotation form asks what systems you have — a small single website and a multi-system cloud environment are very different amounts of work.</p></div>
+      </details>
+      <details class="faq-item" data-reveal>
+        <summary>Can you retest after we fix the issues?</summary>
+        <div class="faq-answer"><p>Yes. A focused retest of the original findings can be quoted as a follow-on engagement.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA band ── -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-band" data-reveal>
+      <h2>Not sure where your risks are?</h2>
+      <p>Start with a vulnerability scan, or request a quotation for a full penetration test. Tell us what you have — we will tell you honestly what testing makes sense for it.</p>
+      <a class="btn btn-teal" href="#quote">Request a quotation</a>
+      <p class="cta-contact">Prefer email? <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a></p>
+    </div>
+    <p class="page-date">Last updated: 13 December 2026</p>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="/">
+          <img src="/images/jsm-mark-primary-on-dark-512.png" alt="JSM Global" width="40" height="40" style="width:40px;height:40px;flex:none;display:block" />
+          <span>
+            <span class="brand-name">JSM Global</span><br />
+            <span class="brand-sub">APPS. CLOUD. SECURITY.</span>
+          </span>
+        </a>
+        <p>Focused Australian apps for citizenship, professional exams, migration planning and licence preparation.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Apps</h4>
+        <a href="/#apps">ACE — Aus Citizenship</a>
+        <a href="/#apps">PharmaPass AU</a>
+        <a href="/#migrate">MigrateAU</a>
+        <a href="/#apps">Forklift Licence Test Prep AU</a>
+        <a href="/digital-products.html">Digital Products &amp; Templates</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/ace-privacy.html">ACE Privacy Policy</a>
+        <a href="/pharmapass-privacy.html">PharmaPass AU Privacy Policy</a>
+        <a href="/pharmapass-terms.html">PharmaPass AU Terms</a>
+        <a href="/forklift-privacy.html">Forklift Privacy Policy</a>
+        <a href="/forklift-terms.html">Forklift Terms</a>
+        <a href="/australia-migration-guide-privacy.html">MigrateAU Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/#about">About JSM Global</a>
+        <a href="cyber-security.html">Cyber Security Services</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="mailto:support@jsmglobal.xyz">support@jsmglobal.xyz</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 JSM Global Pty Ltd · ABN 42 692 719 789</span>
+      <span>Independent apps — not affiliated with the Australian Government.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal — skipped entirely for reduced-motion users; content is
+  // visible without JS because the hidden state requires the html.js class
+  // AND this observer to have run (elements start visible if JS fails after
+  // the class is added only when IntersectionObserver exists).
+  (function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var items = document.querySelectorAll('[data-reveal]');
+    if (reduce || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('revealed'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+    document.addEventListener('focusin', function (e) {
+      var el = e.target.closest ? e.target.closest('[data-reveal]') : null;
+      if (el) { el.classList.add('revealed'); io.unobserve(el); }
+    });
+  })();
+
+  // Quotation form: validates, then composes a pre-addressed email in the
+  // visitor's mail app (same pattern as the site's contact form).
+  document.getElementById('quoteForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var box = document.getElementById('formMessage');
+    function fail(msg) {
+      box.textContent = msg;
+      box.className = 'form-message show error';
+      box.scrollIntoView({ block: 'center' });
+    }
+    function val(id) { return document.getElementById(id).value.trim(); }
+    function checked(name) {
+      var out = [];
+      document.querySelectorAll('input[name="' + name + '"]:checked').forEach(function (i) { out.push(i.value); });
+      return out;
+    }
+    function radio(name) {
+      var el = document.querySelector('input[name="' + name + '"]:checked');
+      return el ? el.value : '';
+    }
+
+    // Honeypot: real visitors never fill this field.
+    if (val('q-hp')) { return; }
+
+    var name = val('q-name'), business = val('q-business'), email = val('q-email');
+    var service = val('q-service'), targetsDetail = val('q-targets-detail'), concerns = val('q-concerns');
+    var targets = checked('q-target');
+
+    if (!name || !business || !email || !service || !targetsDetail || !concerns || !val('q-scope-what')) {
+      fail('Please complete all required fields (marked *) before sending.');
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      fail('Please enter a valid business email address.');
+      return;
+    }
+    if (!targets.length) {
+      fail('Please tick at least one option under “What is to be tested?”.');
+      return;
+    }
+    // Authorisation + privacy gates: the form cannot submit without both.
+    if (!document.getElementById('q-auth').checked) {
+      fail('Please confirm that you own the systems listed, or are authorised by the owner to arrange testing of them. Testing can only proceed with the system owner’s written authorisation.');
+      document.getElementById('q-auth').focus();
+      return;
+    }
+    if (!document.getElementById('q-privacy').checked) {
+      fail('Please agree to JSM Global using this information to prepare your quotation and reply to you.');
+      document.getElementById('q-privacy').focus();
+      return;
+    }
+
+    var lines = [
+      'QUOTATION REQUEST — Cyber Security Services',
+      '',
+      'Name: ' + name,
+      'Business / organisation: ' + business,
+      'Email: ' + email,
+      'Phone: ' + (val('q-phone') || '—'),
+      'Service required: ' + service,
+      '',
+      'What is to be tested: ' + targets.join(', '),
+      'Targets in scope: ' + targetsDetail,
+      'Approximate size: ' + (val('q-size') || '—'),
+      'Cloud provider: ' + (checked('q-cloud').join(', ') || '—'),
+      'Preferred timeline: ' + (val('q-timeline') || '—'),
+      'Previous testing: ' + (radio('q-prev') || '—'),
+      'What concerns you most: ' + concerns,
+      '',
+      'SCOPE (guided choices)',
+      'What to test: ' + val('q-scope-what'),
+      'Access level: ' + (val('q-scope-access') || '—'),
+      'Subdomains / related systems: ' + (val('q-scope-subdomains') || '—'),
+      'Explicitly out of scope: ' + (val('q-scope-out') || '—'),
+      'Scope — in their own words: ' + (val('q-scope-notes') || '—'),
+      '',
+      'RULES OF ENGAGEMENT (guided choices)',
+      'Testing window: ' + (val('q-roe-window') || '—'),
+      'Techniques allowed: ' + (val('q-roe-techniques') || '—'),
+      'If a critical issue is found: ' + (val('q-roe-critical') || '—'),
+      'Best contact during testing: ' + (val('q-roe-contact') || '—'),
+      'Rules of Engagement — in their own words: ' + (val('q-roe-notes') || '—'),
+      '',
+      'In their own words: ' + (val('q-ownwords') || '—'),
+      '',
+      'Authorisation confirmation: Confirmed — I own the systems listed, or I am authorised by the owner to arrange security testing of them.',
+      'Privacy consent: Agreed — JSM Global may use this information to prepare my quotation and reply to me.'
+    ];
+    var href = 'mailto:support@jsmglobal.xyz'
+      + '?subject=' + encodeURIComponent('Quotation request — ' + service + ' — ' + business)
+      + '&body=' + encodeURIComponent(lines.join('\n'));
+
+    box.textContent = 'Opening your email app — your quotation request is addressed to support@jsmglobal.xyz and ready to send. Problems with the form? Email us at support@jsmglobal.xyz';
+    box.className = 'form-message show';
+    // Exposed for automated testing of the composed request.
+    document.getElementById('quoteForm').dispatchEvent(new CustomEvent('quote:composed', { detail: { href: href } }));
+    window.location.href = href;
+  });
+</script>
+
+</body>
+</html>

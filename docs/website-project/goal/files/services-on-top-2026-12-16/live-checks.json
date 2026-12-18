@@ -1,0 +1,58 @@
+{
+ "index.html@360": {
+  "clientWidth": 360,
+  "scrollWidth": 360,
+  "offenders": []
+ },
+ "index.html@390": {
+  "clientWidth": 390,
+  "scrollWidth": 390,
+  "offenders": []
+ },
+ "index.html@412": {
+  "clientWidth": 412,
+  "scrollWidth": 412,
+  "offenders": []
+ },
+ "index.html@430": {
+  "clientWidth": 430,
+  "scrollWidth": 430,
+  "offenders": []
+ },
+ "cyber-security.html@360": {
+  "clientWidth": 360,
+  "scrollWidth": 360,
+  "offenders": [
+   "DIV.hp right=-9973 left=-9974",
+   "LABEL. right=-9793 left=-9974",
+   "INPUT. right=-9793 left=-9974"
+  ]
+ },
+ "cyber-security.html@390": {
+  "clientWidth": 390,
+  "scrollWidth": 390,
+  "offenders": [
+   "DIV.hp right=-9973 left=-9974",
+   "LABEL. right=-9793 left=-9974",
+   "INPUT. right=-9793 left=-9974"
+  ]
+ },
+ "cyber-security.html@412": {
+  "clientWidth": 412,
+  "scrollWidth": 412,
+  "offenders": [
+   "DIV.hp right=-9973 left=-9974",
+   "LABEL. right=-9793 left=-9974",
+   "INPUT. right=-9793 left=-9974"
+  ]
+ },
+ "cyber-security.html@430": {
+  "clientWidth": 430,
+  "scrollWidth": 430,
+  "offenders": [
+   "DIV.hp right=-9973 left=-9974",
+   "LABEL. right=-9793 left=-9974",
+   "INPUT. right=-9793 left=-9974"
+  ]
+ }
+}

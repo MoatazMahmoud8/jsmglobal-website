@@ -1,0 +1,574 @@
+{
+ "index.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 238,
+    "right": 346,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 268,
+    "right": 376,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 290,
+    "right": 398,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 308,
+    "right": 416,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  }
+ },
+ "contact.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 238,
+    "right": 346,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 268,
+    "right": 376,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 290,
+    "right": 398,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 308,
+    "right": 416,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  }
+ },
+ "cyber-security.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 238,
+    "right": 346,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 268,
+    "right": 376,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 290,
+    "right": 398,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 308,
+    "right": 416,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  }
+ },
+ "bundles.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 238,
+    "right": 346,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 268,
+    "right": 376,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 290,
+    "right": 398,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 308,
+    "right": 416,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  }
+ },
+ "digital-products.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 238,
+    "right": 346,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 268,
+    "right": 376,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 290,
+    "right": 398,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 308,
+    "right": 416,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  }
+ },
+ "ndis-budget-tracker.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 238,
+    "right": 346,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 268,
+    "right": 376,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 290,
+    "right": 398,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 308,
+    "right": 416,
+    "text": "Get a Quote",
+    "href": "contact.html"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  }
+ },
+ "dentready.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 212,
+    "right": 346,
+    "text": "Join the waitlist",
+    "href": "#waitlist"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "https://jsmglobal.xyz/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 242,
+    "right": 376,
+    "text": "Join the waitlist",
+    "href": "#waitlist"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "https://jsmglobal.xyz/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 264,
+    "right": 398,
+    "text": "Join the waitlist",
+    "href": "#waitlist"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "https://jsmglobal.xyz/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": {
+    "left": 282,
+    "right": 416,
+    "text": "Join the waitlist",
+    "href": "#waitlist"
+   },
+   "brand": {
+    "left": 14,
+    "right": 192,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "https://jsmglobal.xyz/"
+   }
+  }
+ },
+ "review-replies-waitlist.html": {
+  "360": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": null,
+   "brand": {
+    "left": 14,
+    "right": 198,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": null,
+   "brand": {
+    "left": 14,
+    "right": 198,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "412": {
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": null,
+   "brand": {
+    "left": 14,
+    "right": 198,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  },
+  "430": {
+   "clientWidth": 430,
+   "scrollWidth": 430,
+   "offenders": [],
+   "offenderCount": 0,
+   "cta": null,
+   "brand": {
+    "left": 14,
+    "right": 198,
+    "text": "JSM Global\nAPPS. CLOUD. SECURI",
+    "href": "/"
+   }
+  }
+ }
+}
