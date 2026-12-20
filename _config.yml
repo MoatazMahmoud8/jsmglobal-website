@@ -1,0 +1,5 @@
+# Exclude the archived project-document tree (added 18 Dec 2026) from the
+# Jekyll/Pages build: it is a document archive, not site content, and its
+# markdown/HTML snapshots stall and error the legacy Pages build.
+exclude:
+  - docs/
