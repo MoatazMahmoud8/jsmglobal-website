@@ -3,21 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DentReady AU — Join the Waitlist</title>
-<meta name="description" content="DentReady AU — ADC exam preparation. Launching soon: join the waitlist.">
+<title>DentReady AU — Live on Google Play</title>
+<meta name="description" content="DentReady AU — ADC exam preparation for overseas-trained dentists. Live now on Google Play: Monthly A$19.99, Sitting Pass A$79.99.">
 <meta property="og:title" content="DentReady AU — ADC Exam Prep">
-<meta property="og:description" content="ADC exam preparation for overseas-trained dentists. Launching soon — join the waitlist.">
+<meta property="og:description" content="ADC exam preparation for overseas-trained dentists. Live now on Google Play — Monthly A$19.99, Sitting Pass A$79.99.">
 <meta property="og:url" content="https://jsmglobal.xyz/dentready/">
 <meta property="og:type" content="website">
 
 <!-- ============================================================
      DENTREADY AU SMART LINK  —  https://jsmglobal.xyz/dentready/
 
-     JSM smart-link standard (ACE /get/ pattern). DentReady is not
-     on the stores yet: every visitor is counted in GA4, then sent
-     to the waitlist page https://jsmglobal.xyz/dentready.html
-     RE-POINT AT LAUNCH: swap this page for the store version of
-     the template (App Store + Google Play) when the app ships.
+     JSM smart-link standard (ACE pattern). DentReady AU launched
+     on Google Play on 26 December 2026 (package
+     com.jsmglobal.dentreadyau), so this page is now the store
+     version: Android phones are counted in GA4, then sent
+     straight to Google Play with source attribution attached.
+     Desktop and iPhone visitors get the Google Play button, the
+     prices and a QR code (the iPhone app is not on the App Store
+     yet, so iOS is never auto-redirected to Google Play).
+
+     Prices (AUD, Google Play): free download with in-app
+     purchases — Monthly A$19.99, Sitting Pass A$79.99.
 
      SHARING: always add a source tag per channel, e.g.
        https://jsmglobal.xyz/dentready/?utm_source=facebook
@@ -66,12 +72,14 @@
        border:1px solid var(--line);color:var(--fg);background:transparent;font-size:1rem}
   .btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
   .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .btn svg{width:22px;height:22px;flex:none;fill:currentColor}
+  .prices{font-size:.95rem;color:var(--fg)}
   .qr{display:grid;gap:10px;justify-items:center;padding-top:8px;border-top:1px solid var(--line)}
   .qr canvas{width:160px;height:160px;border-radius:8px;background:#fff;padding:8px}
   .qr p{font-size:.85rem}
   .note{font-size:.85rem}
   .disclaimer{font-size:.75rem;color:var(--muted)}
-  body.redirecting .stores, body.redirecting .qr, body.redirecting .disclaimer, body.redirecting p.blurb{display:none}
+  body.redirecting .stores, body.redirecting .qr, body.redirecting .disclaimer, body.redirecting p.blurb, body.redirecting .prices{display:none}
 </style>
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -83,18 +91,20 @@
 <main class="card">
   <div class="logo" aria-hidden="true">DR</div>
   <h1>DentReady AU</h1>
-  <p class="blurb">ADC exam preparation for overseas-trained dentists. DentReady launches on 23 January 2027 — join the waitlist for launch updates.</p>
+  <p class="blurb">ADC exam preparation for overseas-trained dentists. DentReady AU is live now on Google Play.</p>
+  <p class="prices">Free to download · Monthly A$19.99 · Sitting Pass A$79.99</p>
   <p id="status" class="note" hidden></p>
 
   <div class="stores">
-    <a id="waitlist" class="btn primary" href="https://jsmglobal.xyz/dentready.html" rel="noopener">
-      Join the waitlist
+    <a id="android" class="btn primary" href="https://play.google.com/store/apps/details?id=com.jsmglobal.dentreadyau" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.37-.2-.6-.6-.6-1.1V3.4c0-.5.23-.9.6-1.1m11.3 10.7 3-2.8 3.6 2.1c.9.5.9 1.4 0 1.9l-3.6 2.1-3-2.8M5.2 2.1 15.5 11l2.4-2.3L6.4 2.1c-.4-.2-.8-.2-1.2 0m0 19.8c.4.2.8.2 1.2 0l11.5-6.6-2.4-2.3L5.2 21.9"/></svg>
+      Get it on Google Play
     </a>
   </div>
 
   <div class="qr" id="qr" hidden>
     <canvas id="qrcanvas" width="256" height="256" aria-label="QR code linking to this page"></canvas>
-    <p>Scan with your phone to join the waitlist.</p>
+    <p>Scan with your phone to open Google Play.</p>
   </div>
 
   <p class="disclaimer">Independent study tool by JSM Global Pty Ltd. Not affiliated with the Australian Dental Council.</p>
@@ -103,7 +113,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
 <script>
 (function(){
-  var DEST = 'https://jsmglobal.xyz/dentready.html';
+  var PLAY_ID = 'com.jsmglobal.dentreadyau';
 
   var q = new URLSearchParams(location.search);
   var refHost = '';
@@ -112,6 +122,12 @@
   var medium   = q.get('utm_medium')   || 'social';
   var campaign = q.get('utm_campaign') || 'smartlink';
   var content  = q.get('utm_content')  || '';
+
+  var playRef = 'utm_source=' + source + '&utm_medium=' + medium + '&utm_campaign=' + campaign + (content ? '&utm_content=' + content : '');
+  var playUrl = 'https://play.google.com/store/apps/details?id=' + PLAY_ID + '&referrer=' + encodeURIComponent(playRef);
+
+  var btn = document.getElementById('android');
+  btn.href = playUrl;
 
   var ua = navigator.userAgent || '';
   var isAndroid = /Android/i.test(ua);
@@ -124,23 +140,25 @@
     try { gtag('event', name, params); } catch(e){}
   }
   track('smartlink_view', platform);
+  btn.addEventListener('click', function(){ track('store_click', 'google'); });
 
-  var btn = document.getElementById('waitlist');
-  btn.addEventListener('click', function(){ track('store_click', 'waitlist'); });
-
-  // ---- Phones: beacon the click, then go to the waitlist page -------
+  // ---- Android phones: beacon the click, then go to Google Play -----
   var status = document.getElementById('status');
-  if (isIOS || isAndroid) {
+  if (isAndroid) {
     document.body.classList.add('redirecting');
-    status.textContent = 'Opening the waitlist\u2026';
+    status.textContent = 'Opening Google Play\u2026';
     status.hidden = false;
-    track('store_click', 'waitlist');
-    setTimeout(function(){ location.replace(DEST); }, 350);
+    track('store_click', 'google');
+    setTimeout(function(){ location.replace(playUrl); }, 350);
     setTimeout(function(){ document.body.classList.remove('redirecting'); status.textContent = 'Didn\u2019t open? Tap the button below.'; }, 3000);
     return;
   }
 
-  // ---- Desktop: QR code pointing at this same tagged link -----------
+  // ---- iPhone / desktop: show the button and QR (no auto-redirect) --
+  if (isIOS) {
+    status.textContent = 'On iPhone? DentReady is on Android first — tap below to see it on Google Play.';
+    status.hidden = false;
+  }
   var qr = document.getElementById('qr');
   function drawQR(){
     if (!window.QRCode) return;
