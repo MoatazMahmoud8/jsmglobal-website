@@ -36,3 +36,8 @@ Privacy/Terms content and URLs untouched — the commit's tree change touched on
 - **No real payment was made** and no live checkout was completed.
 - **The Stripe → form redirect was not exercised end-to-end**: it fires only after a real (live) or test payment. The redirect is already set on the Stripe links (per the Stripe setup task); Mo will run the test payment himself on the TEST link to prove the full loop.
 - No form submission was sent through the live page in this release check (the form's fields and upload field were verified present on the live form; the submission-to-resume@ email path was verified separately in the Zoho setup task, free-plan route: notification email without attachment, CV retrieved from Zoho Forms entries).
+
+## Archive (Repo + OneDrive rule)
+
+- **GitHub:** this note, the published page copy and the screenshots archived under `docs/website-project/goal/files/australian-cv-launch-2026-12-31/` — docs commit `966e3bd1b43784ddd5ba4a4bb488376336ff2cbd`, read back from GitHub (9 files present). Screenshots are stored there as JPG copies (the Git Data API helper's per-argument limit rejects the larger PNG payloads); the PNG originals are on OneDrive.
+- **OneDrive:** same 9 evidence files (PNG originals) in `Business tasks/JSM Global Website/goal/files/australian-cv-launch-2026-12-31/` — verified by `rclone check --one-way`: 9 matching files, 0 differences.
