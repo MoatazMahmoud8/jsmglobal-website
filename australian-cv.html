@@ -33,17 +33,17 @@
       --navy-900: #0A1930;
       --navy-800: #0E2242;
       --navy-700: #16305C;
+      --brand:    #081F4C;
       --teal:     #00C4A7;
-      --teal-dark:#009E86;
-      --amber:    #F59E0B;
+      --teal-dark:#065F4D;
       --ink:      #0C1B2E;
+      --body-2:   #33475E;
       --slate:    #4A5A6E;
-      --slate-2:  #7186A0;
+      --caption:  #52677F;
       --paper:    #F6F9FB;
       --white:    #FFFFFF;
       --line:     #DFE9F0;
-      --radius:   20px;
-      --shadow:   0 18px 45px rgba(6, 22, 44, .10);
+      --line-paper: #D3E0EA;
     }
 
     html { scroll-behavior: smooth; scroll-padding-top: 84px; }
@@ -56,6 +56,9 @@
     }
     a { color: inherit; }
     .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--teal); outline-offset: 2px;
+    }
 
     /* ── Nav (same as homepage) ── */
     nav {
@@ -71,7 +74,7 @@
     .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
     .brand-mark {
       width: 40px; height: 40px; border-radius: 11px; flex: none;
-      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      background: linear-gradient(135deg, var(--teal), #009E86);
       color: #fff; font-weight: 900; font-size: 14px; letter-spacing: .4px;
       display: grid; place-items: center;
     }
@@ -96,166 +99,162 @@
     }
     .nav-cta:hover { background: #22D3B8; }
 
+    /* ══ Australian CV Rewrite — redesign 2026-12-31 ("The Typeset Document", 5-team consensus) ══
+       Closed type sizes: 12/14/15/16/17/18/19/20/24/25/30/32/33/44. Weights: max 700 in the body.
+       Closed spacing: 4/8/12/14/16/20/24/28/32/36/40/48/56/64/96.
+       Turquoise #00C4A7 appears ONLY as the folio segment and focus outlines. No gradients,
+       no shadows, no pills, no centred text between nav and footer. */
+
+    /* ── Buttons (one system) ── */
+    .cv-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 52px; padding: 15px 28px;
+      font-size: 15px; font-weight: 700; line-height: 1.3; text-align: center;
+      background: var(--navy-800); color: #fff;
+      border: 1px solid var(--navy-800); border-radius: 4px;
+      text-decoration: none;
+      transition: background-color .15s ease, border-color .15s ease;
+    }
+    .cv-btn:hover { background: var(--navy-700); border-color: var(--navy-700); }
+    .cv-btn:active { background: var(--navy-950); border-color: var(--navy-950); }
+    .cv-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
 
     /* ── Hero ── */
-    .hero {
-      background:
-        radial-gradient(ellipse 75% 55% at 50% -5%, rgba(0,196,167,.20) 0%, transparent 60%),
-        radial-gradient(ellipse 55% 40% at 88% 110%, rgba(245,158,11,.10) 0%, transparent 55%),
-        linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%);
-      color: #fff; text-align: center;
-      padding: 104px 24px 92px;
+    .cv-hero { background: var(--white); padding-bottom: 56px; }
+    .cv-hero-grid {
+      display: grid; grid-template-columns: minmax(0, 660px) 300px;
+      justify-content: space-between; gap: 48px;
+      padding-top: 72px; padding-bottom: 48px;
     }
-    .hero-eyebrow {
-      display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 2.2px;
-      color: var(--teal); border: 1px solid rgba(0,196,167,.45);
-      padding: 7px 16px; border-radius: 100px; margin-bottom: 28px;
-      background: rgba(0,196,167,.08);
+    .cv-kicker {
+      font-size: 12px; font-weight: 700; letter-spacing: 1.8px;
+      text-transform: uppercase; color: var(--teal-dark); margin-bottom: 16px;
     }
-    .hero h1 {
-      font-size: clamp(38px, 6vw, 64px); font-weight: 900; line-height: 1.07;
-      letter-spacing: -1.4px; max-width: 860px; margin: 0 auto 22px;
+    .cv-hero h1 {
+      font-size: 44px; font-weight: 700; line-height: 1.12; letter-spacing: -1px;
+      color: var(--navy-900); margin-bottom: 20px;
     }
-    .hero h1 span { color: var(--teal); }
-    .hero-sub {
-      font-size: clamp(16px, 2.2vw, 19px); color: #B9C8DA;
-      max-width: 700px; margin: 0 auto 18px; line-height: 1.7;
+    .cv-hero-sub { font-size: 18px; line-height: 1.65; color: var(--body-2); max-width: 620px; margin-bottom: 16px; }
+    .cv-hero-sub strong { font-weight: 600; color: var(--ink); }
+    .cv-hero-delivery { font-size: 16px; font-weight: 600; line-height: 1.6; color: var(--ink); margin-bottom: 28px; }
+    .cv-hero-trust { margin-top: 24px; font-size: 15px; line-height: 1.65; color: var(--slate); max-width: 620px; }
+    .cv-hero-trust a { color: var(--teal-dark); font-weight: 700; white-space: nowrap; }
+    .cv-contents a {
+      display: flex; gap: 16px; align-items: baseline;
+      padding: 12px 0; border-top: 1px solid var(--line);
+      text-decoration: none; font-size: 15px; font-weight: 600; color: var(--ink);
     }
-    .hero-delivery { color: #8FA5BF; font-size: 15px; font-weight: 600; margin-bottom: 40px; }
-    .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
-      padding: 14px 26px; border-radius: 12px; text-decoration: none;
-      font-size: 15px; font-weight: 700; transition: transform .2s, box-shadow .2s, background .2s;
-      min-height: 48px;
+    .cv-contents a:last-child { border-bottom: 1px solid var(--line); }
+    .cv-contents a span {
+      font-size: 12px; font-weight: 700; letter-spacing: 1px;
+      color: var(--teal-dark); font-variant-numeric: tabular-nums; flex: none;
     }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-teal { background: var(--teal); color: #04241D; box-shadow: 0 8px 24px rgba(0,196,167,.30); }
-    .btn-teal:hover { background: #22D3B8; }
-    .btn-ghost { background: rgba(255,255,255,.06); color: #fff; border: 1px solid rgba(255,255,255,.22); }
-    .btn-ghost:hover { background: rgba(255,255,255,.12); }
-    .btn-navy { background: var(--navy-900); color: #fff; }
-    .btn-navy:hover { background: var(--navy-700); }
-    .hero-trust { margin-top: 34px; color: #8FA5BF; font-size: 13.5px; font-weight: 600; max-width: 640px; margin-left: auto; margin-right: auto; }
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(14px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    .hero-eyebrow, .hero h1, .hero-sub, .hero-delivery, .hero-ctas, .hero-trust {
-      animation: fadeUp .55s ease-out both;
-    }
-    .hero h1 { animation-delay: .08s; }
-    .hero-sub { animation-delay: .16s; }
-    .hero-delivery { animation-delay: .22s; }
-    .hero-ctas { animation-delay: .28s; }
-    .hero-trust { animation-delay: .34s; }
+    .cv-contents a:hover { color: var(--teal-dark); }
+    .cv-doublerule { border-top: 3px solid var(--brand); }
+    .cv-doublerule span { display: block; border-top: 1px solid var(--brand); margin-top: 3px; }
 
-    /* ── Sections ── */
-    section { padding: 92px 0; }
-    .section-head { text-align: center; max-width: 700px; margin: 0 auto 56px; }
-    .section-eyebrow {
-      font-size: 12px; font-weight: 800; letter-spacing: 2px; color: #065F4D;
-      text-transform: uppercase; margin-bottom: 12px;
+    /* ── Sections + folio heads ── */
+    .cv-sec { padding: 96px 0; }
+    .cv-sec--white { background: var(--white); }
+    .cv-shead { border-top: 1px solid var(--line-paper); padding-top: 16px; margin-bottom: 48px; }
+    .cv-sec--white .cv-shead { border-top-color: var(--line); }
+    .cv-folio {
+      font-size: 12px; font-weight: 700; letter-spacing: 1.8px;
+      text-transform: uppercase; color: var(--teal-dark);
     }
-    .section-head h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 900; letter-spacing: -.8px; line-height: 1.15; }
-    .section-head p { color: var(--slate); margin-top: 14px; font-size: 16.5px; }
-    .section-white { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .cv-folio::before {
+      content: ''; display: block; width: 40px; height: 3px;
+      background: var(--teal); margin-bottom: 16px;
+    }
+    .cv-shead h2 {
+      font-size: 30px; font-weight: 700; line-height: 1.2; letter-spacing: -0.6px;
+      color: var(--navy-900); margin-top: 14px;
+    }
+    .cv-shead-intro { margin-top: 16px; font-size: 16px; line-height: 1.7; color: var(--slate); max-width: 680px; }
+    .cv-shead-intro strong { color: var(--ink); font-weight: 600; }
 
-    /* Scroll reveal — only hides content when JS is running (html.js) */
-    .js [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity .45s ease, transform .45s ease; }
-    .js [data-reveal].revealed { opacity: 1; transform: none; }
+    /* ── Package ledger ── */
+    .cv-ledger {
+      background: var(--white); border: 1px solid var(--line-paper);
+      border-top: 2px solid var(--brand);
+      display: grid; grid-template-columns: 1fr 1fr;
+    }
+    .cv-ledger-col { padding: 40px; display: flex; flex-direction: column; }
+    .cv-ledger-col + .cv-ledger-col { border-left: 1px solid var(--line); }
+    .cv-ledger-col h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.2px; line-height: 1.35; color: var(--ink); margin-bottom: 8px; }
+    .cv-list { list-style: none; margin-bottom: 28px; }
+    .cv-list li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.65; color: var(--ink); }
+    .cv-list li:first-child { border-top: none; padding-top: 4px; }
+    .cv-list li strong { font-weight: 600; }
+    .cv-col-cta { margin-top: auto; }
 
-    /* ── Service cards ── */
-    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-    @media (max-width: 900px) { .services { grid-template-columns: 1fr; } }
-    .svc-card {
-      position: relative; background: var(--white); border: 1px solid var(--line);
-      border-radius: var(--radius); padding: 32px;
-      transition: transform .25s, border-color .25s;
+    /* ── Honest expectations ── */
+    .cv-honest {
+      margin-top: 40px; border-top: 2px solid var(--brand); padding-top: 24px;
+      display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px;
     }
-    .svc-card::after {
-      content: ''; position: absolute; inset: 0; border-radius: var(--radius);
-      box-shadow: var(--shadow); opacity: 0; transition: opacity .25s; pointer-events: none;
-    }
-    .svc-card:hover { transform: translateY(-5px); border-color: rgba(0,196,167,.55); }
-    .svc-card:hover::after { opacity: 1; }
-    .svc-icon {
-      width: 50px; height: 50px; border-radius: 14px; margin-bottom: 18px;
-      background: rgba(0,196,167,.12); color: var(--teal-dark);
-      display: grid; place-items: center; transition: transform .25s;
-    }
-    .svc-card:hover .svc-icon { transform: scale(1.03); }
-    .svc-icon svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-    .svc-card h3 { font-size: 21px; font-weight: 900; letter-spacing: -.3px; margin-bottom: 10px; }
-    .svc-card p { color: var(--slate); font-size: 15.5px; line-height: 1.7; }
-    .svc-card p + p { margin-top: 12px; }
-    .svc-card a { color: #065F4D; font-weight: 700; }
+    .cv-honest h3 { font-size: 18px; font-weight: 700; color: var(--ink); }
+    .cv-honest p { font-size: 16px; line-height: 1.7; color: var(--slate); max-width: 680px; }
+    .cv-honest p strong { color: var(--ink); font-weight: 600; }
 
-    /* ── Steps ── */
-    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
-    .steps-3 { grid-template-columns: repeat(3, 1fr); }
-    @media (max-width: 1000px) { .steps, .steps-3 { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .steps, .steps-3 { grid-template-columns: 1fr; } }
-    .step { padding: 6px 2px; }
-    .step-num {
-      width: 46px; height: 46px; border-radius: 50%; margin-bottom: 16px;
-      background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #04241D;
-      display: grid; place-items: center; font-weight: 900; font-size: 17px;
+    /* ── Steps index ── */
+    .cv-step {
+      display: grid; grid-template-columns: 96px 260px minmax(0, 1fr);
+      gap: 24px; padding: 28px 0; border-top: 1px solid var(--line);
     }
-    .step h3 { font-size: 16.5px; font-weight: 800; margin-bottom: 8px; }
-    .step p { color: var(--slate); font-size: 14.5px; line-height: 1.65; }
-
-    /* ── Experience / long-form panels ── */
-    .exp-panel {
-      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
-      padding: 40px; max-width: 860px; margin: 0 auto;
+    .cv-step:last-child { border-bottom: 1px solid var(--line); }
+    .cv-step-num {
+      font-size: 30px; font-weight: 700; line-height: 1; padding-top: 2px;
+      color: var(--navy-900); font-variant-numeric: tabular-nums;
     }
-    .exp-panel + .exp-panel { margin-top: 28px; }
-    .exp-panel h3 { font-size: 19px; font-weight: 900; letter-spacing: -.3px; margin-bottom: 12px; }
-    .exp-panel p { color: var(--slate); font-size: 16px; line-height: 1.75; margin-bottom: 18px; }
-    .exp-panel p:last-child { margin-bottom: 0; }
-    .exp-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    .exp-list li { display: flex; gap: 11px; font-size: 15.5px; align-items: baseline; }
-    .exp-list li::before { content: '✓'; color: var(--teal-dark); font-weight: 900; flex: none; }
-    .exp-list .exp-note { color: var(--slate-2); font-size: 14px; }
-    .panel-stack { max-width: 860px; margin: 56px auto 0; }
+    .cv-step h3 { font-size: 17px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+    .cv-step p { font-size: 16px; line-height: 1.7; color: var(--slate); max-width: 620px; }
+    .cv-step p strong { color: var(--ink); font-weight: 600; }
 
-    /* ── Never list ── */
-    .excluded-list { list-style: none; margin: 0; display: flex; flex-direction: column; gap: 12px; }
-    .excluded-list li { font-size: 15.5px; color: var(--slate); display: flex; gap: 10px; align-items: baseline; line-height: 1.7; }
-    .excluded-list li::before { content: '✕'; color: #B45309; font-weight: 900; flex: none; font-size: 12px; }
-
-    /* ── Price panel ── */
-    .price-panel {
-      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
-      border-radius: 26px; padding: 48px 40px; text-align: center; color: #fff;
-      max-width: 860px; margin: 0 auto;
+    /* ── Price tariff ── */
+    .cv-tariff {
+      background: var(--white); border: 1px solid var(--line-paper);
+      border-top: 2px solid var(--brand);
+      padding: 8px 32px 32px;
     }
-    .price-panel .price-big { font-size: clamp(34px, 5vw, 48px); font-weight: 900; letter-spacing: -1px; margin-bottom: 14px; }
-    .price-panel .price-big span { color: var(--teal); }
-    .price-panel p { color: #B9C8DA; max-width: 640px; margin: 0 auto; font-size: 16px; line-height: 1.75; }
+    .cv-tariff-rows { border-bottom: 2px solid var(--ink); }
+    .cv-tariff-row { display: flex; justify-content: space-between; align-items: baseline; gap: 32px; padding: 24px 0; }
+    .cv-tariff-row + .cv-tariff-row { border-top: 1px solid var(--line); }
+    .cv-tariff-label { font-size: 17px; font-weight: 600; color: var(--ink); }
+    .cv-tariff-fig {
+      font-size: 32px; font-weight: 700; line-height: 1.1; letter-spacing: -0.5px;
+      color: var(--navy-900); font-variant-numeric: tabular-nums; text-align: right;
+    }
+    .cv-tariff-fig span { display: block; font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--caption); margin-top: 4px; }
+    .cv-tariff-note { margin-top: 24px; font-size: 16px; line-height: 1.75; color: var(--slate); max-width: 640px; }
+    .cv-tariff-note strong { color: var(--ink); font-weight: 600; }
+    .cv-tariff .cv-ctas { margin-top: 28px; }
 
     /* ── FAQ ── */
-    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
-    .faq-item { border: 1px solid var(--line); border-radius: 14px; background: var(--white); overflow: hidden; }
-    .faq-item summary {
-      cursor: pointer; list-style: none; padding: 18px 20px; min-height: 48px;
-      font-size: 15.5px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    .cv-faq { }
+    .cv-faq-item { border-top: 1px solid var(--line); }
+    .cv-faq-item:last-child { border-bottom: 1px solid var(--line); }
+    .cv-faq-item summary {
+      cursor: pointer; list-style: none; padding: 20px 40px 20px 0; min-height: 56px;
+      font-size: 17px; font-weight: 600; color: var(--ink);
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
     }
-    .faq-item summary::-webkit-details-marker { display: none; }
-    .faq-item summary::after { content: '▾'; color: #065F4D; font-weight: 900; flex: none; }
-    .faq-item .faq-answer { padding: 0 20px 18px; color: var(--slate); font-size: 14.5px; line-height: 1.7; }
+    .cv-faq-item summary::-webkit-details-marker { display: none; }
+    .cv-faq-item summary::after { content: '+'; font-size: 20px; font-weight: 400; color: var(--teal-dark); flex: none; }
+    .cv-faq-item[open] summary::after { content: '−'; }
+    .cv-faq-answer { padding: 0 48px 24px 0; font-size: 16px; line-height: 1.7; color: var(--slate); max-width: 720px; }
 
-    /* ── CTA band ── */
-    .cta-band {
-      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
-      border-radius: 26px; padding: 56px 40px; text-align: center; color: #fff;
+    /* ── Form frame ── */
+    .cv-form-frame {
+      background: var(--white); border: 1px solid var(--line-paper);
+      border-top: 2px solid var(--brand);
+      padding: 32px;
     }
-    .cta-band h2 { font-size: clamp(25px, 3.6vw, 34px); font-weight: 900; letter-spacing: -.6px; margin-bottom: 14px; }
-    .cta-band p { color: #B9C8DA; max-width: 540px; margin: 0 auto 30px; font-size: 16px; }
-    .cta-contact { margin-top: 22px; color: #B9C8DA; font-size: 15px; }
-    .cta-contact a { color: var(--teal); font-weight: 700; text-decoration: none; }
-    .page-date { text-align: center; color: var(--slate-2); font-size: 13px; margin-top: 28px; }
+    .cv-form-frame iframe { display: block; max-width: 100%; }
+    .cv-form-fallback { margin-top: 16px; font-size: 15px; line-height: 1.6; color: var(--slate); }
+    .cv-form-fallback a { color: var(--teal-dark); font-weight: 700; display: inline-flex; align-items: center; min-height: 48px; padding: 12px 4px; }
+    .cv-colophon { margin-top: 24px; font-size: 14px; color: var(--caption); }
+    .cv-endrule { margin-top: 48px; }
 
     /* ── Footer (same as homepage) ── */
     footer { background: var(--navy-950); color: #A9BCD2; padding: 70px 0 0; margin-top: 0; }
@@ -281,7 +280,6 @@
         transition-duration: .01ms !important;
         scroll-behavior: auto !important;
       }
-      [data-reveal] { opacity: 1 !important; transform: none !important; }
     }
 
     /* ── Mobile menu (teams polish 2026-12-16) ── */
@@ -299,15 +297,42 @@
     /* ── Footer tap targets (teams polish 2026-12-16) ── */
     .footer-col a { padding-top: 10px; padding-bottom: 10px; }
 
-    /* ── Mobile rhythm (teams polish 2026-12-16) ── */
+    /* ── Redesign responsive ── */
+    @media (max-width: 1023px) {
+      .cv-contents { display: none; }
+      .cv-hero-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .cv-ledger { grid-template-columns: 1fr; }
+      .cv-ledger-col + .cv-ledger-col { border-left: none; border-top: 1px solid var(--line); }
+      .cv-ledger-col .cv-btn { width: 100%; }
+      .cv-honest { grid-template-columns: 1fr; gap: 12px; }
+    }
+    @media (max-width: 720px) {
+      .cv-sec { padding: 56px 0; }
+      .cv-shead { margin-bottom: 36px; }
+      .cv-hero { padding-bottom: 40px; }
+      .cv-hero-grid { padding-top: 48px; padding-bottom: 40px; }
+      .cv-hero h1 { font-size: 33px; letter-spacing: -0.6px; }
+      .cv-shead h2 { font-size: 25px; }
+      .cv-ctas { flex-direction: column; }
+      .cv-ctas .cv-btn { width: 100%; }
+      .cv-btn { font-size: 14px; padding: 15px 16px; }
+      .cv-ledger-col .cv-btn { padding-left: 8px; padding-right: 8px; min-height: 68px; }
+      .cv-ledger-col { padding: 28px 20px; }
+      .cv-step { grid-template-columns: 44px minmax(0, 1fr); gap: 8px 16px; padding: 24px 0; }
+      .cv-step-num { font-size: 24px; grid-row: 1 / span 2; }
+      .cv-step h3, .cv-step p { grid-column: 2; }
+      .cv-tariff { padding: 8px 20px 24px; }
+      .cv-tariff-row { gap: 16px; padding: 20px 0; }
+      .cv-tariff-label { font-size: 16px; }
+      .cv-tariff-fig { text-align: right; font-size: 28px; flex: none; }
+      .cv-tariff-fig span { display: block; margin-top: 4px; margin-left: 0; }
+      .cv-form-frame { padding: 16px 12px 20px; }
+      .cv-faq-answer { padding-right: 0; }
+    }
     @media (max-width: 560px) {
-      section { padding: 56px 0; }
-      .hero, .page-hero { padding: 64px 16px 56px; }
       .wrap { padding: 0 16px; }
-      .cta-band { padding: 36px 20px; }
-      .price-panel { padding: 36px 20px; }
-      .svc-card, .panel, .exp-panel, .form-panel { padding: 24px 20px; }
-      .cert-card { padding: 20px; }
     }
   </style>
   <script type="application/ld+json">
@@ -423,76 +448,90 @@
 </nav>
 
 <!-- ── Hero ── -->
-<header class="hero">
-  <span class="hero-eyebrow">AUSTRALIAN CV REWRITE &middot; FIXED PRICE</span>
-  <h1>Australian CV Rewrite — <span>done for you</span></h1>
-  <p class="hero-sub">Recruiters and applicant tracking systems (ATS) in Australia expect a specific format — and a CV written for another country, or another decade, often gets filtered out before a human ever reads it. We rewrite your CV in <strong>Australian format, ATS-friendly and matched to the job you actually want</strong>.</p>
-  <p class="hero-delivery">CV only A$99 (incl. GST). CV + Cover Letter + LinkedIn polish A$179 (incl. GST). No hourly rate. No lock-in.</p>
-  <div class="hero-ctas">
-    <a class="btn btn-teal" href="https://buy.stripe.com/4gM4gygWhdkI572792bo400">Buy CV Rewrite — A$99</a>
-    <a class="btn btn-ghost" href="https://buy.stripe.com/28E6oG35rbcA0QMdxqbo401">Buy CV + Cover Letter + LinkedIn — A$179</a>
+<header class="cv-hero">
+  <div class="wrap cv-hero-grid">
+    <div class="cv-hero-main">
+      <p class="cv-kicker">Australian CV Rewrite &middot; Fixed Price</p>
+      <h1>Australian CV Rewrite — done for you</h1>
+      <p class="cv-hero-sub">Recruiters and applicant tracking systems (ATS) in Australia expect a specific format — and a CV written for another country, or another decade, often gets filtered out before a human ever reads it. We rewrite your CV in <strong>Australian format, ATS-friendly and matched to the job you actually want</strong>.</p>
+      <p class="cv-hero-delivery">CV only A$99 (incl. GST). CV + Cover Letter + LinkedIn polish A$179 (incl. GST). No hourly rate. No lock-in.</p>
+      <div class="cv-ctas">
+        <a class="cv-btn" href="https://buy.stripe.com/4gM4gygWhdkI572792bo400">Buy CV Rewrite — A$99</a>
+        <a class="cv-btn" href="https://buy.stripe.com/28E6oG35rbcA0QMdxqbo401">Buy CV + Cover Letter + LinkedIn — A$179</a>
+      </div>
+      <p class="cv-hero-trust">Pay securely on Stripe — straight after payment you are redirected to our upload form to send us your current CV, and then we get to work. Prefer to read first? <a href="#how">See how it works</a>.</p>
+    </div>
+    <div class="cv-contents" role="navigation" aria-label="On this page">
+      <a href="#what"><span>01</span>What do you get?</a>
+      <a href="#how"><span>02</span>How does it work?</a>
+      <a href="#price"><span>03</span>How much does it cost?</a>
+      <a href="#faq"><span>04</span>Common questions</a>
+      <a href="#apply"><span>05</span>Upload your CV — after payment</a>
+    </div>
   </div>
-  <p class="hero-trust">Pay securely on Stripe — straight after payment you are redirected to our upload form to send us your current CV, and then we get to work. Prefer to read first? <a href="#how" style="color:var(--teal);font-weight:700;">See how it works</a>.</p>
+  <div class="wrap">
+    <div class="cv-doublerule" aria-hidden="true"><span></span></div>
+  </div>
 </header>
 
 <!-- ── What you get ── -->
-<section id="what">
+<section class="cv-sec" id="what">
   <div class="wrap">
-    <div class="section-head" data-reveal>
-      <div class="section-eyebrow">What You Get</div>
+    <div class="cv-shead">
+      <p class="cv-folio">01 — What You Get</p>
       <h2>What do you get?</h2>
     </div>
-    <div class="panel-stack">
-      <div class="exp-panel" data-reveal>
+    <div class="cv-ledger">
+      <div class="cv-ledger-col">
         <h3>CV Rewrite — A$99 (incl. GST)</h3>
-        <ul class="exp-list">
+        <ul class="cv-list">
           <li><span>Your CV rewritten in <strong>Australian format</strong> — the structure, length and wording Australian recruiters expect.</span></li>
           <li><span><strong>ATS-friendly</strong>: clean formatting and the keywords from your target role, so screening software can actually read and rank it.</span></li>
           <li><span>Delivered by email as <strong>Word + PDF</strong> — editable by you, ready to upload anywhere.</span></li>
         </ul>
-        <p style="margin-top:20px;"><a class="btn btn-navy" href="https://buy.stripe.com/4gM4gygWhdkI572792bo400">Buy CV Rewrite — A$99</a></p>
+        <p class="cv-col-cta"><a class="cv-btn" href="https://buy.stripe.com/4gM4gygWhdkI572792bo400">Buy CV Rewrite — A$99</a></p>
       </div>
-      <div class="exp-panel" data-reveal>
+      <div class="cv-ledger-col">
         <h3>CV + Cover Letter + LinkedIn Polish — A$179 (incl. GST)</h3>
-        <ul class="exp-list">
+        <ul class="cv-list">
           <li><span>Everything in the CV Rewrite, plus a <strong>cover letter matched to your target job</strong>.</span></li>
           <li><span>A <strong>polish of your LinkedIn profile</strong> — headline, summary and experience wording aligned with your new CV, so recruiters see one consistent story.</span></li>
         </ul>
-        <p style="margin-top:20px;"><a class="btn btn-navy" href="https://buy.stripe.com/28E6oG35rbcA0QMdxqbo401">Buy CV + Cover Letter + LinkedIn — A$179</a></p>
+        <p class="cv-col-cta"><a class="cv-btn" href="https://buy.stripe.com/28E6oG35rbcA0QMdxqbo401">Buy CV + Cover Letter + LinkedIn — A$179</a></p>
       </div>
-      <div class="exp-panel" data-reveal>
-        <h3>Honest expectations</h3>
-        <p>This is a <strong>CV writing service only</strong>. A strong, well-formatted CV helps your application get read properly — but we do <strong>not</strong> guarantee a job, an interview, employer sponsorship or any visa outcome. Anyone who promises you that is not being straight with you.</p>
-      </div>
+    </div>
+    <div class="cv-honest">
+      <h3>Honest expectations</h3>
+      <p>This is a <strong>CV writing service only</strong>. A strong, well-formatted CV helps your application get read properly — but we do <strong>not</strong> guarantee a job, an interview, employer sponsorship or any visa outcome. Anyone who promises you that is not being straight with you.</p>
     </div>
   </div>
 </section>
 
 <!-- ── How it works ── -->
-<section class="section-white" id="how">
+<section class="cv-sec cv-sec--white" id="how">
   <div class="wrap">
-    <div class="section-head" data-reveal>
-      <div class="section-eyebrow">The Process</div>
+    <div class="cv-shead">
+      <p class="cv-folio">02 — The Process</p>
       <h2>How does it work?</h2>
     </div>
-    <div class="steps">
-      <div class="step" data-reveal>
-        <div class="step-num">1</div>
+    <div class="cv-steps">
+      <div class="cv-step">
+        <div class="cv-step-num">01</div>
         <h3>Choose your package &amp; pay online</h3>
         <p>Pick <strong>CV only (A$99)</strong> or <strong>CV + Cover Letter + LinkedIn polish (A$179)</strong> and pay securely online on <strong>Stripe</strong>. Fixed prices, both incl. GST — no payment is taken on this website itself.</p>
       </div>
-      <div class="step" data-reveal>
-        <div class="step-num">2</div>
+      <div class="cv-step">
+        <div class="cv-step-num">02</div>
         <h3>Upload your CV</h3>
         <p>Straight after payment, Stripe <strong>redirects you to our upload form</strong>. Fill in your name, email and the job or role you are targeting (plus a link to the job ad if you have one), tell us the <strong>email you paid with</strong> so we can match your payment, and <strong>upload or drag &amp; drop your current CV</strong> (PDF or Word). Your submission goes to <strong>resume@jsmglobal.xyz</strong>.</p>
       </div>
-      <div class="step" data-reveal>
-        <div class="step-num">3</div>
+      <div class="cv-step">
+        <div class="cv-step-num">03</div>
         <h3>We rewrite it</h3>
         <p>We rewrite your CV in Australian format, ATS-friendly and matched to your target role — plus your cover letter and LinkedIn polish if you chose the A$179 option.</p>
       </div>
-      <div class="step" data-reveal>
-        <div class="step-num">4</div>
+      <div class="cv-step">
+        <div class="cv-step-num">04</div>
         <h3>Delivered by email</h3>
         <p>Your finished documents arrive by email <strong>from resume@jsmglobal.xyz</strong> as <strong>Word + PDF within 3 business days of payment</strong>.</p>
       </div>
@@ -501,68 +540,78 @@
 </section>
 
 <!-- ── Price ── -->
-<section id="price">
+<section class="cv-sec" id="price">
   <div class="wrap">
-    <div class="section-head" data-reveal>
-      <div class="section-eyebrow">Price</div>
+    <div class="cv-shead">
+      <p class="cv-folio">03 — Price</p>
       <h2>How much does it cost?</h2>
     </div>
-    <div class="price-panel" data-reveal>
-      <div class="price-big">A$99 <span>incl. GST — CV only</span></div>
-      <p>Or <strong>A$179 incl. GST</strong> for CV + Cover Letter + LinkedIn profile polish. Fixed prices, tax invoice provided with your Stripe payment. Pay online on Stripe, and you are sent straight to the upload form for your current CV.</p>
-      <div class="hero-ctas" style="margin-top:28px;">
-        <a class="btn btn-teal" href="https://buy.stripe.com/4gM4gygWhdkI572792bo400">Buy CV Rewrite — A$99</a>
-        <a class="btn btn-ghost" href="https://buy.stripe.com/28E6oG35rbcA0QMdxqbo401">Buy the A$179 package</a>
+    <div class="cv-tariff">
+      <div class="cv-tariff-rows">
+        <div class="cv-tariff-row">
+          <div class="cv-tariff-label">CV Rewrite</div>
+          <div class="cv-tariff-fig">A$99<span>incl. GST</span></div>
+        </div>
+        <div class="cv-tariff-row">
+          <div class="cv-tariff-label">CV + Cover Letter + LinkedIn Profile Polish</div>
+          <div class="cv-tariff-fig">A$179<span>incl. GST</span></div>
+        </div>
+      </div>
+      <p class="cv-tariff-note">Or <strong>A$179 incl. GST</strong> for CV + Cover Letter + LinkedIn profile polish. Fixed prices, tax invoice provided with your Stripe payment. Pay online on Stripe, and you are sent straight to the upload form for your current CV.</p>
+      <div class="cv-ctas">
+        <a class="cv-btn" href="https://buy.stripe.com/4gM4gygWhdkI572792bo400">Buy CV Rewrite — A$99</a>
+        <a class="cv-btn" href="https://buy.stripe.com/28E6oG35rbcA0QMdxqbo401">Buy the A$179 package</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ── FAQ ── -->
-<section class="section-white" id="faq">
+<section class="cv-sec cv-sec--white" id="faq">
   <div class="wrap">
-    <div class="section-head" data-reveal>
-      <div class="section-eyebrow">FAQ</div>
+    <div class="cv-shead">
+      <p class="cv-folio">04 — FAQ</p>
       <h2>Common questions</h2>
     </div>
-    <div class="faq-list">
-      <details class="faq-item" data-reveal>
+    <div class="cv-faq">
+      <details class="cv-faq-item">
         <summary>How do I get started?</summary>
-        <div class="faq-answer"><p>Choose your package on this page and pay online on Stripe — A$99 for CV only, or A$179 with cover letter + LinkedIn polish. Straight after payment, Stripe redirects you to our upload form: fill in your details and upload or drag &amp; drop your current CV (PDF or Word), including the email you paid with so we can match your payment. Your finished CV is then emailed to you from resume@jsmglobal.xyz as Word + PDF within 3 business days of payment.</p></div>
+        <div class="cv-faq-answer"><p>Choose your package on this page and pay online on Stripe — A$99 for CV only, or A$179 with cover letter + LinkedIn polish. Straight after payment, Stripe redirects you to our upload form: fill in your details and upload or drag &amp; drop your current CV (PDF or Word), including the email you paid with so we can match your payment. Your finished CV is then emailed to you from resume@jsmglobal.xyz as Word + PDF within 3 business days of payment.</p></div>
       </details>
-      <details class="faq-item" data-reveal>
+      <details class="cv-faq-item">
         <summary>How long does it take?</summary>
-        <div class="faq-answer"><p>Your rewritten CV is delivered by email as Word + PDF within 3 business days of payment.</p></div>
+        <div class="cv-faq-answer"><p>Your rewritten CV is delivered by email as Word + PDF within 3 business days of payment.</p></div>
       </details>
-      <details class="faq-item" data-reveal>
+      <details class="cv-faq-item">
         <summary>What is the difference between the A$99 and A$179 options?</summary>
-        <div class="faq-answer"><p>A$99 (incl. GST) is the CV rewrite on its own. A$179 (incl. GST) adds a matching cover letter and a polish of your LinkedIn profile, so all three tell the same story to employers.</p></div>
+        <div class="cv-faq-answer"><p>A$99 (incl. GST) is the CV rewrite on its own. A$179 (incl. GST) adds a matching cover letter and a polish of your LinkedIn profile, so all three tell the same story to employers.</p></div>
       </details>
-      <details class="faq-item" data-reveal>
+      <details class="cv-faq-item">
         <summary>Do you guarantee I will get a job or an interview?</summary>
-        <div class="faq-answer"><p>No. This is a CV writing service only. A strong, well-formatted CV helps your application get read properly, but we cannot guarantee a job, an interview, employer sponsorship or any visa outcome — anyone who promises that is not being straight with you.</p></div>
+        <div class="cv-faq-answer"><p>No. This is a CV writing service only. A strong, well-formatted CV helps your application get read properly, but we cannot guarantee a job, an interview, employer sponsorship or any visa outcome — anyone who promises that is not being straight with you.</p></div>
       </details>
-      <details class="faq-item" data-reveal>
+      <details class="cv-faq-item">
         <summary>What format do I receive?</summary>
-        <div class="faq-answer"><p>You receive your CV by email from resume@jsmglobal.xyz in both Word and PDF, so you can edit it yourself later and upload it anywhere. The A$179 option also includes your cover letter in Word + PDF and your updated LinkedIn profile text.</p></div>
+        <div class="cv-faq-answer"><p>You receive your CV by email from resume@jsmglobal.xyz in both Word and PDF, so you can edit it yourself later and upload it anywhere. The A$179 option also includes your cover letter in Word + PDF and your updated LinkedIn profile text.</p></div>
       </details>
     </div>
   </div>
 </section>
 
 <!-- ── Intake form (Zoho Forms embed) ── -->
-<section id="apply" style="padding-top:0;">
+<section class="cv-sec" id="apply">
   <div class="wrap">
-    <div class="section-head" data-reveal>
-      <div class="section-eyebrow">Start Here</div>
+    <div class="cv-shead">
+      <p class="cv-folio">05 — Start Here</p>
       <h2>Upload your CV — after payment</h2>
-      <p>Already paid? Stripe sends you straight here after checkout. Use the form below to tell us the job you are targeting and <strong>upload or drag &amp; drop your current CV</strong> (PDF or Word) — and include the <strong>email you paid with</strong> so we can match your payment. Your submission goes to <strong>resume@jsmglobal.xyz</strong>, and your finished CV is emailed back to you from that address within 3 business days of payment.</p>
+      <p class="cv-shead-intro">Already paid? Stripe sends you straight here after checkout. Use the form below to tell us the job you are targeting and <strong>upload or drag &amp; drop your current CV</strong> (PDF or Word) — and include the <strong>email you paid with</strong> so we can match your payment. Your submission goes to <strong>resume@jsmglobal.xyz</strong>, and your finished CV is emailed back to you from that address within 3 business days of payment.</p>
     </div>
-    <div class="form-panel" data-reveal>
+    <div class="cv-form-frame">
       <iframe aria-label='Australian CV Rewrite — Request' frameborder="0" style="height:500px;width:99%;border:none;" src='https://forms.zohopublic.com.au/supportfivest1/form/AustralianCVRewriteRequest/formperma/2FX9n4RVOeFvMhg18nhAjBofKWwQTMj0hWdVqfZI2w4'></iframe>
-      <p style="margin-top:16px;color:var(--slate);font-size:14.5px;">Form not loading? <a href="https://forms.zohopublic.com.au/supportfivest1/form/AustralianCVRewriteRequest/formperma/2FX9n4RVOeFvMhg18nhAjBofKWwQTMj0hWdVqfZI2w4" target="_blank" rel="noopener"><strong>Open the upload form</strong></a> in a new tab instead.</p>
+      <p class="cv-form-fallback">Form not loading? <a href="https://forms.zohopublic.com.au/supportfivest1/form/AustralianCVRewriteRequest/formperma/2FX9n4RVOeFvMhg18nhAjBofKWwQTMj0hWdVqfZI2w4" target="_blank" rel="noopener"><strong>Open the upload form</strong></a> in a new tab instead.</p>
     </div>
-    <p class="page-date">Last updated: 31 December 2026</p>
+    <p class="cv-colophon">Last updated: 31 December 2026</p>
+    <div class="cv-doublerule cv-endrule" aria-hidden="true"><span></span></div>
   </div>
 </section>
 
@@ -615,34 +664,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-  // Scroll reveal — skipped entirely for reduced-motion users; content is
-  // visible without JS because the hidden state requires the html.js class
-  // AND this observer to have run (elements start visible if JS fails after
-  // the class is added only when IntersectionObserver exists).
-  (function () {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var items = document.querySelectorAll('[data-reveal]');
-    if (reduce || !('IntersectionObserver' in window)) {
-      items.forEach(function (el) { el.classList.add('revealed'); });
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('revealed');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    items.forEach(function (el) { io.observe(el); });
-    document.addEventListener('focusin', function (e) {
-      var el = e.target.closest ? e.target.closest('[data-reveal]') : null;
-      if (el) { el.classList.add('revealed'); io.unobserve(el); }
-    });
-  })();
-</script>
 
 <script>
 (function(){var t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-links');if(!t||!m)return;t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');t.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');t.setAttribute('aria-expanded','false');}});})();
